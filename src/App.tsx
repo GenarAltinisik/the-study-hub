@@ -3,6 +3,7 @@ import { AmbientCanvas } from './visual/AmbientCanvas';
 import { EXAM_WORDS } from './data/dictionary';
 import type { ThemePalette } from './data/types';
 import { useStudyProgress } from './hooks/useStudyProgress';
+import { usePwaInstall } from './hooks/usePwaInstall';
 import { ReadingModule } from './modules/ReadingModule';
 import { DictionaryModule } from './modules/DictionaryModule';
 import { GrammarModule } from './modules/GrammarModule';
@@ -11,6 +12,7 @@ import { QuizModule } from './modules/QuizModule';
 import { ProsodyModule } from './modules/ProsodyModule';
 import {
   IconBook,
+  IconDownload,
   IconLayers,
   IconPen,
   IconSpark,
@@ -49,6 +51,9 @@ export const App: React.FC = () => {
   const [tab, setTab] = useState<TabId>('reading');
   const [celebrateSignal, setCelebrateSignal] = useState(0);
   const [glitchSignal, setGlitchSignal] = useState(0);
+  const [showIosInstallTip, setShowIosInstallTip] = useState(false);
+
+  const { canNativeInstall, canShowIosGuide, promptInstall } = usePwaInstall();
 
   const { visual } = progress;
 
@@ -56,6 +61,11 @@ export const App: React.FC = () => {
     document.body.classList.remove('theme-emerald', 'theme-crimson');
     if (visual.palette === 'emerald') document.body.classList.add('theme-emerald');
     if (visual.palette === 'crimson') document.body.classList.add('theme-crimson');
+
+    const themeHex =
+      visual.palette === 'emerald' ? '#060d0b' : visual.palette === 'crimson' ? '#0f070b' : '#09090c';
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute('content', themeHex);
   }, [visual.palette]);
 
   useEffect(() => {
@@ -164,8 +174,45 @@ export const App: React.FC = () => {
             <span className="pill-tag pill-exam" style={{ fontSize: 11, padding: '3px 7px' }}>
               ★ {finalMastered}/{EXAM_WORDS.length}
             </span>
+
+            {(canNativeInstall || canShowIosGuide) && (
+              <button
+                type="button"
+                className="fun-btn pwa-install-btn"
+                style={{ padding: '4px 9px', fontSize: 11.5 }}
+                onClick={async () => {
+                  if (canNativeInstall) {
+                    const res = await promptInstall();
+                    if (res === 'accepted') celebrate();
+                  } else {
+                    setShowIosInstallTip((v) => !v);
+                  }
+                }}
+                title="TheStudyHub’ı uygulama olarak cihazına yükle (çevrimdışı da çalışır)"
+              >
+                <IconDownload size={13} />
+                <span>Yükle</span>
+              </button>
+            )}
           </div>
         </header>
+
+        {showIosInstallTip && (
+          <div className="pwa-ios-toast view-enter" role="status">
+            <span>
+              <strong>iPhone / iPad’e Yükle:</strong> Safari alt menüden <strong>Paylaş</strong> simgesine dokunup{' '}
+              <strong>“Ana Ekrana Ekle”</strong> seçeneğini seç.
+            </span>
+            <button
+              type="button"
+              className="fun-btn subtle"
+              style={{ padding: '3px 8px', fontSize: 11 }}
+              onClick={() => setShowIosInstallTip(false)}
+            >
+              Tamam
+            </button>
+          </div>
+        )}
 
         <main className="hub-main">
           {tab === 'reading' && (

@@ -27,6 +27,7 @@ interface ChipRect {
 
 interface ComputedArc {
   link: SyntaxLink;
+  pillText: string;
   d: string;
   labelX: number;
   labelY: number;
@@ -37,6 +38,29 @@ interface ComputedArc {
   showLabel: boolean;
   isHot: boolean;
   isDimmed: boolean;
+}
+
+function shortArcLabel(link: SyntaxLink): string {
+  switch (link.type) {
+    case 'artikel_isim':
+      return 'Artikel';
+    case 'tamlayan':
+      return 'Tamlayan (-in)';
+    case 'ozne_yuklem':
+      return 'Özne → Fiil';
+    case 'yuklem_nesne':
+      return 'Nesne';
+    case 'mastar':
+      return 'Mastar';
+    case 'sifat_isim':
+      if (link.label.startsWith('Yüklem')) return 'Yüklem sıfatı';
+      if (link.label.startsWith('Ortaç')) return 'Ortaç';
+      return 'Sıfat';
+    case 'kalip':
+      return link.label.replace(' kalıbı', '').replace(' (hem…hem)', '').replace(' (ne…ne)', '');
+    default:
+      return link.label;
+  }
 }
 
 const ANIM_STEP_ROLES: Record<number, ClauseRole[]> = {
@@ -216,10 +240,10 @@ export const SentenceXRay: React.FC<Props> = ({
     return () => ro.disconnect();
   }, [analysis.sentence.id]);
 
-  // Görünür bağları hesapla ve çakışmasız SVG Bezier yaylarına dönüştür
+  // Görünür bağları hesapla ve matematiksel olarak %100 çakışmasız SVG Bezier yaylarına dönüştür
   const computedArcs: ComputedArc[] = useMemo(() => {
     const visible = analysis.links.filter((l) => linkVisibleInLens(l, lens, animStep, activeIdx));
-    // Kısa yaylar önce (daha alçak katman), uzun yaylar üstte kavis alsın!
+    // Kısa yaylar önce (iç kavis), uzun yaylar sonra (dış kavis)
     const sorted = [...visible].sort((a, b) => {
       const spanA = Math.abs(a.to - a.from);
       const spanB = Math.abs(b.to - b.from);
@@ -229,6 +253,16 @@ export const SentenceXRay: React.FC<Props> = ({
     const placedLabels: { x: number; y: number; w: number; h: number }[] = [];
     const upperSlots: { rowY: number; x1: number; x2: number; level: number }[] = [];
     const lowerSlots: { rowY: number; x1: number; x2: number; level: number }[] = [];
+    const anchorHits: Record<string, number> = {};
+
+    const nextAnchorOffset = (tokenIdx: number, side: 'top' | 'bottom') => {
+      const key = `${tokenIdx}_${side}`;
+      const n = anchorHits[key] || 0;
+      anchorHits[key] = n + 1;
+      if (n === 0) return 0;
+      const mag = Math.ceil(n / 2) * 8;
+      return n % 2 === 1 ? mag : -mag;
+    };
 
     const arcs: ComputedArc[] = [];
 
@@ -239,11 +273,28 @@ export const SentenceXRay: React.FC<Props> = ({
 
       const isHot = activeIdx !== null && (link.from === activeIdx || link.to === activeIdx);
       const isDimmed = activeIdx !== null && !isHot;
+      const pillText = shortArcLabel(link);
+      const estW = Math.max(54, pillText.length * 6.5 + 18);
+      const estH = 21;
 
-      const sameRow = Math.abs(ra.cy - rb.cy) < 28;
-      // Alt şerit (aşağı bakan yay) vs Üst şerit (yukarı bakan yay)
+      const eligible =
+        isHot ||
+        (activeIdx === null &&
+          (link.type === 'kalip' ||
+            link.type === 'tamlayan' ||
+            link.type === 'sifat_isim' ||
+            link.type === 'mastar' ||
+            (lens === 'art_adj' && Math.abs(link.to - link.from) > 1) ||
+            (lens === 'kalip_edat' && link.type === 'edat_hal')));
+
+      const sameRow = Math.abs(ra.cy - rb.cy) < 30;
+      // Üst şerit: Kalıp, Sıfat, Mastar · Alt şerit: Artikel, Tamlayan, Özne→Fiil, Nesne, Edat
       const preferBottom =
-        link.type === 'yuklem_nesne' || link.type === 'edat_hal' || link.type === 'tamlayan';
+        link.type === 'artikel_isim' ||
+        link.type === 'tamlayan' ||
+        link.type === 'ozne_yuklem' ||
+        link.type === 'yuklem_nesne' ||
+        link.type === 'edat_hal';
 
       let d = '';
       let startX = ra.cx;
@@ -251,39 +302,68 @@ export const SentenceXRay: React.FC<Props> = ({
       let endX = rb.cx;
       let endY = rb.top;
       let labelX = (ra.cx + rb.cx) / 2;
-      let labelY = ra.top - 24;
+      let labelY = ra.top - 26;
+      let showLabel = false;
 
       if (sameRow) {
         const x1 = Math.min(ra.cx, rb.cx);
         const x2 = Math.max(ra.cx, rb.cx);
         const slots = preferBottom ? lowerSlots : upperSlots;
+        const side = preferBottom ? 'bottom' : 'top';
+        const dir = preferBottom ? 1 : -1;
 
         let level = 0;
         for (const s of slots) {
-          if (Math.abs(s.rowY - ra.cy) < 28 && !(x2 < s.x1 + 6 || x1 > s.x2 - 6)) {
+          if (Math.abs(s.rowY - ra.cy) < 30 && !(x2 < s.x1 + 8 || x1 > s.x2 - 8)) {
             level = Math.max(level, s.level + 1);
           }
         }
+
+        const offA = nextAnchorOffset(link.from, side);
+        const offB = nextAnchorOffset(link.to, side);
+        const hasFloatingBelow = preferBottom && lens !== 'roles' && lens !== 'anim' && isHot;
+        const bottomStartPad = hasFloatingBelow ? 26 : 3;
+        startX = Math.max(ra.left + 8, Math.min(ra.right - 8, ra.cx + offA));
+        endX = Math.max(rb.left + 8, Math.min(rb.right - 8, rb.cx + offB));
+        startY = preferBottom ? ra.bottom + bottomStartPad : ra.top - 2;
+        endY = preferBottom ? rb.bottom + bottomStartPad : rb.top - 2;
+
+        const baseY = preferBottom ? Math.max(startY, endY) : Math.min(ra.top, rb.top);
+        const midX = (startX + endX) / 2;
+        const clampX = Math.max(estW / 2 + 6, Math.min(stageSize.w - estW / 2 - 6, midX));
+
+        // Alt şerit doğrudan rol rozetinin altından başlar; üst şerit çipin üstünden kavis alır
+        const baseApex = preferBottom ? (hasFloatingBelow ? 22 : 34) : 26;
+        const tierStep = 26;
+
+        // Etiket başka bir etiketle çakışıyorsa, yayı bir kademe daha aç — ASLA üst üste binmesin!
+        let apex = baseApex + level * tierStep;
+        if (eligible) {
+          for (let tries = 0; tries < 5; tries++) {
+            const candY = baseY + dir * apex;
+            const collides = placedLabels.some(
+              (b) => Math.abs(b.x - clampX) < (b.w + estW) / 2 + 6 && Math.abs(b.y - candY) < estH + 5
+            );
+            if (!collides) break;
+            level++;
+            apex = baseApex + level * tierStep;
+          }
+        }
+
         slots.push({ rowY: ra.cy, x1, x2, level });
 
-        const spanPx = Math.abs(rb.cx - ra.cx);
-        const lift = Math.min(54, 18 + Math.min(16, spanPx * 0.055) + level * 14);
-        const dir = preferBottom ? 1 : -1;
-
-        startX = ra.cx + (rb.cx > ra.cx ? 4 : -4);
-        endX = rb.cx + (rb.cx > ra.cx ? -4 : 4);
-        startY = preferBottom ? ra.bottom + 2 : ra.top - 2;
-        endY = preferBottom ? rb.bottom + 2 : rb.top - 2;
-
-        const midX = (startX + endX) / 2;
-        const ctrlY = (preferBottom ? Math.max(ra.bottom, rb.bottom) : Math.min(ra.top, rb.top)) + dir * lift * 1.45;
+        // Quadratic Bezier: ctrlY = baseY + dir * 2 * apex -> t=0.5 tepe noktası TAM baseY + dir * apex!
+        const ctrlY = baseY + dir * (apex * 2);
         d = `M ${startX.toFixed(1)} ${startY.toFixed(1)} Q ${midX.toFixed(1)} ${ctrlY.toFixed(1)} ${endX.toFixed(1)} ${endY.toFixed(1)}`;
+        labelX = clampX;
+        labelY = baseY + dir * apex;
 
-        // Quadratic Bezier t=0.5 tepe noktası
-        labelX = midX;
-        labelY = 0.25 * startY + 0.5 * ctrlY + 0.25 * endY + dir * 2;
+        if (eligible) {
+          showLabel = true;
+          placedLabels.push({ x: labelX, y: labelY, w: estW, h: estH });
+        }
       } else {
-        // Satırlar arası zarif S-yay (ör. satır 1'deki μὲν ile satır 2'deki δέ!)
+        // Satırlar arası zarif S-yay
         const upper = ra.cy < rb.cy ? ra : rb;
         const lower = ra.cy < rb.cy ? rb : ra;
         const aIsUpper = ra.cy < rb.cy;
@@ -296,41 +376,30 @@ export const SentenceXRay: React.FC<Props> = ({
         const midY = (upper.bottom + lower.top) / 2;
         d = `M ${startX.toFixed(1)} ${startY.toFixed(1)} C ${startX.toFixed(1)} ${midY.toFixed(1)}, ${endX.toFixed(1)} ${midY.toFixed(1)}, ${endX.toFixed(1)} ${endY.toFixed(1)}`;
 
-        labelX = (startX + endX) / 2;
-        // Üstteki kelimenin altında açılan rol etiketine değmemesi için alt yarıya hafifçe konumlandır
-        labelY = upper.bottom + (lower.top - upper.bottom) * 0.68;
-      }
+        const clampX = Math.max(estW / 2 + 6, Math.min(stageSize.w - estW / 2 - 6, (startX + endX) / 2));
+        labelX = clampX;
+        labelY = upper.bottom + (lower.top - upper.bottom) * 0.65;
 
-      // Etiket çakışma denetimi (etiketler asla üst üste binmez!)
-      const estW = Math.max(66, link.label.length * 6.8 + 16);
-      const estH = 19;
-      const clampX = Math.max(estW / 2 + 6, Math.min(stageSize.w - estW / 2 - 6, labelX));
-
-      let showLabel = false;
-      const eligible =
-        isHot ||
-        (activeIdx === null &&
-          (link.type === 'kalip' ||
-            link.type === 'tamlayan' ||
-            link.type === 'sifat_isim' ||
-            link.type === 'mastar' ||
-            (lens === 'art_adj' && Math.abs(link.to - link.from) > 1) ||
-            (lens === 'kalip_edat' && link.type === 'edat_hal')));
-
-      if (eligible) {
-        const collides = placedLabels.some(
-          (b) => Math.abs(b.x - clampX) < (b.w + estW) / 2 + 4 && Math.abs(b.y - labelY) < (b.h + estH) / 2 + 2
-        );
-        if (!collides || isHot) {
-          showLabel = true;
-          placedLabels.push({ x: clampX, y: labelY, w: estW, h: estH });
+        if (eligible) {
+          const collides = placedLabels.some(
+            (b) => Math.abs(b.x - labelX) < (b.w + estW) / 2 + 6 && Math.abs(b.y - labelY) < estH + 4
+          );
+          if (!collides) {
+            showLabel = true;
+            placedLabels.push({ x: labelX, y: labelY, w: estW, h: estH });
+          } else if (isHot) {
+            labelY += 24;
+            showLabel = true;
+            placedLabels.push({ x: labelX, y: labelY, w: estW, h: estH });
+          }
         }
       }
 
       arcs.push({
         link,
+        pillText,
         d,
-        labelX: clampX,
+        labelX,
         labelY,
         startX,
         startY,
@@ -342,7 +411,7 @@ export const SentenceXRay: React.FC<Props> = ({
       });
     }
 
-    // Sıcak (hover/seçili) yaylar her zaman en üst katmanda çizilsin!
+    // Sıcak yaylar en üst katmanda çizilsin!
     arcs.sort((a, b) => Number(a.isHot) - Number(b.isHot));
     return arcs;
   }, [analysis.links, rects, lens, animStep, activeIdx, stageSize.w]);
@@ -433,7 +502,7 @@ export const SentenceXRay: React.FC<Props> = ({
         {/* Floating Pill Labels (drawn strictly ON TOP of all curves!) */}
         {computedArcs.map((arc) => {
           if (!arc.showLabel || arc.isDimmed) return null;
-          const estW = Math.max(68, arc.link.label.length * 6.7 + 18);
+          const estW = Math.max(54, arc.pillText.length * 6.5 + 18);
           return (
             <g
               key={`lbl_${arc.link.id}`}
@@ -461,7 +530,7 @@ export const SentenceXRay: React.FC<Props> = ({
                 fontWeight={900}
                 fontFamily="Nunito, Noto Sans, sans-serif"
               >
-                {arc.link.label}
+                {arc.pillText}
               </text>
             </g>
           );
@@ -517,7 +586,6 @@ export const SentenceXRay: React.FC<Props> = ({
                 e.stopPropagation();
                 onSelectToken(selectedIdx === tok.idx ? null : tok.idx);
               }}
-              title={`${tok.lemma} — ${tok.meaningTr}`}
             >
               {showMorphBlocks ? (
                 <span className="morph-row">

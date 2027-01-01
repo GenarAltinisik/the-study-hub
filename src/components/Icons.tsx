@@ -162,3 +162,19 @@ export const IconSidebar: React.FC<IconProps> = ({ size = 15, className }) => (
     <line x1="9" y1="4" x2="9" y2="20" />
   </svg>
 );
+
+export const IconWave: React.FC<IconProps> = ({ size = 15, className }) => (
+  <svg {...base(size, className)}>
+    <path d="M2 12h3l2.5-6 4 12 3-8 2.5 2H22" />
+  </svg>
+);
+
+export const IconScissors: React.FC<IconProps> = ({ size = 15, className }) => (
+  <svg {...base(size, className)}>
+    <circle cx="6" cy="6" r="3" />
+    <circle cx="6" cy="18" r="3" />
+    <line x1="20" y1="4" x2="8.12" y2="15.88" />
+    <line x1="14.47" y1="14.48" x2="20" y2="20" />
+    <line x1="8.12" y1="8.12" x2="12" y2="12" />
+  </svg>
+);

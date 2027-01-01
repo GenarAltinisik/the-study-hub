@@ -8,21 +8,24 @@ import { DictionaryModule } from './modules/DictionaryModule';
 import { GrammarModule } from './modules/GrammarModule';
 import { TransliterationModule } from './modules/TransliterationModule';
 import { QuizModule } from './modules/QuizModule';
+import { ProsodyModule } from './modules/ProsodyModule';
 import {
   IconBook,
   IconLayers,
   IconPen,
   IconSpark,
   IconTrophy,
+  IconWave,
   IconXRay,
 } from './components/Icons';
 
-type TabId = 'reading' | 'dict' | 'grammar' | 'translit' | 'quiz';
+type TabId = 'reading' | 'dict' | 'grammar' | 'prosody' | 'translit' | 'quiz';
 
 const TABS: { id: TabId; Icon: React.FC<{ size?: number }>; label: string }[] = [
   { id: 'reading', Icon: IconXRay, label: 'Metinler' },
   { id: 'dict', Icon: IconBook, label: 'Sözlük' },
   { id: 'grammar', Icon: IconLayers, label: 'Dersler' },
+  { id: 'prosody', Icon: IconWave, label: 'Ton & Hece' },
   { id: 'translit', Icon: IconPen, label: 'Yazım' },
   { id: 'quiz', Icon: IconTrophy, label: 'Pratik' },
 ];
@@ -68,7 +71,7 @@ export const App: React.FC = () => {
       ) {
         return;
       }
-      if (e.key >= '1' && e.key <= '5' && !e.ctrlKey && !e.altKey && !e.metaKey) {
+      if (e.key >= '1' && e.key <= '6' && !e.ctrlKey && !e.altKey && !e.metaKey) {
         const t = TABS[Number(e.key) - 1];
         if (t) setTab(t.id);
       }
@@ -128,10 +131,10 @@ export const App: React.FC = () => {
             })}
           </nav>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexShrink: 0 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 5, flexShrink: 0 }}>
             <button
               className="fun-btn subtle"
-              style={{ padding: '5px 9px', fontSize: 12 }}
+              style={{ padding: '4px 8px', fontSize: 11.5 }}
               onClick={cyclePalette}
               title="Karanlık tema tonunu değiştir (Obsidyen / Zümrüt / Bordo)"
             >
@@ -149,17 +152,16 @@ export const App: React.FC = () => {
 
             <button
               className="fun-btn subtle"
-              style={{ padding: '5px 9px', fontSize: 12 }}
+              style={{ padding: '4px 8px', fontSize: 11.5 }}
               onClick={() =>
                 updateVisual({ greekStyle: visual.greekStyle === 'serif' ? 'sans' : 'serif' })
               }
-              title="Yunanca yazı tipini değiştir (Alegreya / Noto Sans)"
+              title={`Yunanca yazı tipi: ${visual.greekStyle === 'serif' ? 'Alegreya (Klasik)' : 'Noto Sans (Modern)'} — değiştirmek için tıkla`}
             >
-              <span className="greek" style={{ fontSize: 14 }}>Αα</span>
-              <span>{visual.greekStyle === 'serif' ? 'Klasik' : 'Modern'}</span>
+              <span className="greek" style={{ fontSize: 13.5 }}>Αα</span>
             </button>
 
-            <span className="pill-tag pill-exam" style={{ fontSize: 11, padding: '3px 8px' }}>
+            <span className="pill-tag pill-exam" style={{ fontSize: 11, padding: '3px 7px' }}>
               ★ {finalMastered}/{EXAM_WORDS.length}
             </span>
           </div>
@@ -188,6 +190,10 @@ export const App: React.FC = () => {
           )}
 
           {tab === 'grammar' && <GrammarModule />}
+
+          {tab === 'prosody' && (
+            <ProsodyModule onCelebrate={celebrate} onGlitch={glitch} />
+          )}
 
           {tab === 'translit' && (
             <TransliterationModule onCelebrate={celebrate} onGlitch={glitch} />

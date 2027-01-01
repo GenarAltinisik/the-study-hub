@@ -1,449 +1,515 @@
-import { READING_TEXTS } from './readings';
+export type LetterAccent = 'none' | 'acutus' | 'gravis' | 'circumflexus';
+export type LetterSpiritus = 'none' | 'asper' | 'lenis';
 
-export type AccentKind = 'acutus' | 'gravis' | 'circumflexus' | 'aton' | 'double';
-export type SpiritusKind = 'asper' | 'lenis' | 'none';
-export type SyllablePos = 'ultima' | 'paenultima' | 'antepaenultima' | 'none';
-
-export interface WordProsodyInfo {
-  surface: string;
-  clean: string;
-  accent: AccentKind;
-  spiritus: SpiritusKind;
-  syllablePos: SyllablePos;
-  syllableCount: number;
-  hasIotaSub: boolean;
-  hasElisio: boolean;
-  /** Klasik teknik ad (Oxytone, Paroxytone vb.) */
-  greekName: string;
+export interface LetterMarks {
+  accent: LetterAccent;
+  spiritus: LetterSpiritus;
+  iotaSub: boolean;
 }
 
-const GREEK_VOWELS = new Set(['α', 'ε', 'η', 'ι', 'ο', 'υ', 'ω']);
+export interface ParsedGreekLetter {
+  /** İşaretsiz saf harf (ör. "α", "Ο", "ρ") */
+  base: string;
+  /** Hedef (doğru) işaretler */
+  target: LetterMarks;
+  /** Ünlü harf mi? */
+  isVowel: boolean;
+  /** Kelime başındaki ρ (rho) mu? (῾ alabilir) */
+  isInitialRho: boolean;
+  /** Iota subscriptum alabilen uzun ünlü mü (α/η/ω)? */
+  canIotaSub: boolean;
+  /** Spiritus alabilir mi? (kelime başı ünlü / ilk diftong 2. ünlüsü / başlangıç ρ) */
+  canSpiritus: boolean;
+  /** Kullanıcı tarafından tıklanıp işaretlenebilir mi? */
+  editable: boolean;
+}
+
+const VOWELS_LOWER = new Set(['α', 'ε', 'η', 'ι', 'ο', 'υ', 'ω']);
+const IOTA_SUB_BASES = new Set(['α', 'η', 'ω']);
 const REAL_DIPHTHONGS = new Set(['αι', 'ει', 'οι', 'αυ', 'ευ', 'ου', 'υι', 'ηυ']);
 
-export function cleanGreekToken(raw: string): string {
-  return raw.replace(/^[“"'(]+|[.,;·”"')]+$/g, '');
+export const EMPTY_MARKS: LetterMarks = {
+  accent: 'none',
+  spiritus: 'none',
+  iotaSub: false,
+};
+
+export function marksEqual(a: LetterMarks, b: LetterMarks): boolean {
+  return a.accent === b.accent && a.spiritus === b.spiritus && a.iotaSub === b.iotaSub;
+}
+
+export function hasAnyMark(m: LetterMarks): boolean {
+  return m.accent !== 'none' || m.spiritus !== 'none' || m.iotaSub;
 }
 
 /**
- * Herhangi bir politonik Eski Yunanca kelimenin tüm tonlama (accentus),
- * soluk (spiritus), iota subscriptum, elisio ve hece konumunu
- * Unicode NFD birleştirici işaretlerinden %100 kesinlikle çözer!
+ * Bir saf Yunanca harfi seçilen tonlama + soluk + iota subscriptum ile
+ * geçerli NFC politonik Unicode karakterine birleştirir!
  */
-export function inspectWordProsody(surface: string): WordProsodyInfo {
-  const clean = cleanGreekToken(surface);
-  const nfd = clean.normalize('NFD');
+export function composeGreekLetter(base: string, marks: LetterMarks): string {
+  let seq = base;
+  if (marks.spiritus === 'lenis') seq += '\u0313';
+  else if (marks.spiritus === 'asper') seq += '\u0314';
 
-  const acutes = (nfd.match(/\u0301/g) || []).length;
-  const graves = (nfd.match(/\u0300/g) || []).length;
-  const circums = (nfd.match(/\u0342/g) || []).length;
-  const hasAsper = /\u0314/.test(nfd);
-  const hasLenis = /\u0313/.test(nfd);
-  const hasIotaSub = /\u0345/.test(nfd);
-  const hasElisio = /[’']/.test(clean);
+  if (marks.accent === 'acutus') seq += '\u0301';
+  else if (marks.accent === 'gravis') seq += '\u0300';
+  else if (marks.accent === 'circumflexus') seq += '\u0342';
 
-  let accent: AccentKind = 'aton';
-  const totalAcc = acutes + graves + circums;
-  if (totalAcc >= 2) accent = 'double';
-  else if (circums === 1) accent = 'circumflexus';
-  else if (graves === 1) accent = 'gravis';
-  else if (acutes === 1) accent = 'acutus';
-
-  const spiritus: SpiritusKind = hasAsper ? 'asper' : hasLenis ? 'lenis' : 'none';
-
-  // Harf küme (base + combining marks) listesi
-  interface CharCluster {
-    base: string;
-    marks: string;
+  if (marks.iotaSub && IOTA_SUB_BASES.has(base.toLowerCase())) {
+    seq += '\u0345';
   }
-  const clusters: CharCluster[] = [];
+  return seq.normalize('NFC');
+}
+
+/**
+ * Politonik bir Yunanca kelimeyi tek tek harflere ayırır;
+ * her harfin saf (işaretsiz) hâlini ve hedef (doğru) işaretlerini çıkarır.
+ */
+export function parseWordLetters(surface: string): ParsedGreekLetter[] {
+  const nfd = surface.normalize('NFD');
+  const rawClusters: { base: string; marks: string }[] = [];
+
   for (const ch of nfd) {
     if (/[\u0300-\u036f]/.test(ch)) {
-      if (clusters.length > 0) clusters[clusters.length - 1].marks += ch;
+      if (rawClusters.length > 0) {
+        rawClusters[rawClusters.length - 1].marks += ch;
+      }
     } else {
-      clusters.push({ base: ch.toLowerCase(), marks: '' });
+      rawClusters.push({ base: ch, marks: '' });
     }
   }
 
-  // Ünlü çekirdeklerini (hece sayısını) ve vurgulu hece indeksini bul
-  // Not: gerçek diftonglar tek hece çekirdeğidir (ancak 1. ünlüde vurgu/diaeresis varsa ayrılır).
-  interface Nucleus {
-    hasAccent: boolean;
-  }
-  const nuclei: Nucleus[] = [];
-  for (let i = 0; i < clusters.length; i++) {
-    const cur = clusters[i];
-    if (!GREEK_VOWELS.has(cur.base)) continue;
+  // Kelime içindeki ilk harf indeksini bul (tırnak/parantez varsa atla)
+  const firstLetterIdx = rawClusters.findIndex((c) => /[α-ωΑ-Ω]/.test(c.base));
+  const secondLetterIdx =
+    firstLetterIdx >= 0 && firstLetterIdx + 1 < rawClusters.length && /[α-ωΑ-Ω]/.test(rawClusters[firstLetterIdx + 1].base)
+      ? firstLetterIdx + 1
+      : -1;
 
-    const curHasAcc = /[\u0300\u0301\u0342]/.test(cur.marks);
-    const curHasIotaSub = /\u0345/.test(cur.marks);
-    const nxt = clusters[i + 1];
+  const firstPairIsDiphthong =
+    firstLetterIdx >= 0 &&
+    secondLetterIdx >= 0 &&
+    REAL_DIPHTHONGS.has(
+      rawClusters[firstLetterIdx].base.toLowerCase() + rawClusters[secondLetterIdx].base.toLowerCase()
+    );
 
-    if (
-      nxt &&
-      GREEK_VOWELS.has(nxt.base) &&
-      !curHasAcc &&
-      !curHasIotaSub &&
-      !/\u0308/.test(nxt.marks) &&
-      REAL_DIPHTHONGS.has(cur.base + nxt.base)
-    ) {
-      const nxtHasAcc = /[\u0300\u0301\u0342]/.test(nxt.marks);
-      nuclei.push({ hasAccent: curHasAcc || nxtHasAcc });
-      i++; // 2. ünlüyü tek diftong olarak tüket
-    } else {
-      nuclei.push({ hasAccent: curHasAcc });
-    }
-  }
+  return rawClusters.map((c, idx) => {
+    const low = c.base.toLowerCase();
+    const isVowel = VOWELS_LOWER.has(low);
+    const isInitialRho = idx === firstLetterIdx && low === 'ρ';
+    const canIotaSub = IOTA_SUB_BASES.has(low);
 
-  const syllableCount = Math.max(1, nuclei.length);
-  // İlk (ana) vurgunun sondan kaçıncı hecede olduğunu hesapla
-  const firstAccIdx = nuclei.findIndex((n) => n.hasAccent);
-  let syllablePos: SyllablePos = 'none';
-  if (firstAccIdx >= 0) {
-    const fromEnd = nuclei.length - firstAccIdx;
-    if (fromEnd === 1) syllablePos = 'ultima';
-    else if (fromEnd === 2) syllablePos = 'paenultima';
-    else syllablePos = 'antepaenultima';
-  }
+    let accent: LetterAccent = 'none';
+    if (c.marks.includes('\u0342')) accent = 'circumflexus';
+    else if (c.marks.includes('\u0300')) accent = 'gravis';
+    else if (c.marks.includes('\u0301')) accent = 'acutus';
 
-  let greekName = 'Aton / Proklitik';
-  if (accent === 'double') greekName = 'Çift Vurgu (Enklitik Etkisi)';
-  else if (accent === 'gravis') greekName = 'Gravis (Barytone)';
-  else if (accent === 'acutus') {
-    if (syllablePos === 'ultima') greekName = 'Oxytone (Son hece ´)';
-    else if (syllablePos === 'paenultima') greekName = 'Paroxytone (Sondan 2. ´)';
-    else greekName = 'Proparoxytone (Sondan 3. ´)';
-  } else if (accent === 'circumflexus') {
-    if (syllablePos === 'ultima') greekName = 'Perispomenon (Son hece ῀)';
-    else greekName = 'Properispomenon (Sondan 2. ῀)';
-  }
+    let spiritus: LetterSpiritus = 'none';
+    if (c.marks.includes('\u0314')) spiritus = 'asper';
+    else if (c.marks.includes('\u0313')) spiritus = 'lenis';
 
-  return {
-    surface,
-    clean,
-    accent,
-    spiritus,
-    syllablePos,
-    syllableCount,
-    hasIotaSub,
-    hasElisio,
-    greekName,
-  };
+    const iotaSub = c.marks.includes('\u0345');
+
+    const canSpiritus =
+      isInitialRho ||
+      (isVowel && idx === firstLetterIdx) ||
+      (isVowel && idx === secondLetterIdx && firstPairIsDiphthong) ||
+      spiritus !== 'none';
+
+    const editable = isVowel || isInitialRho || hasAnyMark({ accent, spiritus, iotaSub });
+
+    return {
+      base: c.base,
+      target: { accent, spiritus, iotaSub },
+      isVowel,
+      isInitialRho,
+      canIotaSub,
+      canSpiritus,
+      editable,
+    };
+  });
 }
-
-export const ACCENT_LABELS: Record<AccentKind, { label: string; symbol: string; desc: string }> = {
-  acutus: { label: 'Acutus', symbol: '´', desc: 'Yüksek ton (son 3 hecede olabilir)' },
-  gravis: { label: 'Gravis', symbol: '`', desc: 'Alçak ton (yalnızca son hecede, başka kelime önünde)' },
-  circumflexus: { label: 'Circumflexus', symbol: '῀', desc: 'Yükselip alçalan ton (yalnızca uzun ünlü · son 2 hece)' },
-  aton: { label: 'Tonsuz (Proklitik)', symbol: '∅', desc: 'Hiç vurgu almayan 10 küçük kelimeden biri' },
-  double: { label: 'Çift Vurgu', symbol: '´…´', desc: 'Enklitik yüzünden son heceye ek acutus almış!' },
-};
-
-export const SPIRITUS_LABELS: Record<SpiritusKind, { label: string; symbol: string }> = {
-  asper: { label: 'Spiritus Asper (h sesi)', symbol: '῾' },
-  lenis: { label: 'Spiritus Lenis (sessiz)', symbol: '᾿' },
-  none: { label: 'Yok (Ünsüz başlangıç)', symbol: '—' },
-};
-
-export const SYL_POS_LABELS: Record<SyllablePos, { label: string; short: string }> = {
-  antepaenultima: { label: 'Sondan 3. (Antepaenultima)', short: 'Sondan 3.' },
-  paenultima: { label: 'Sondan 2. (Paenultima)', short: 'Sondan 2.' },
-  ultima: { label: 'Son Hece (Ultima)', short: 'Son Hece' },
-  none: { label: 'Vurgu Yok (Aton)', short: 'Yok' },
-};
 
 /* ============================================================
-   MENÜ 1: KELİME TON & İŞARET BİLME HAVUZU
+   MENÜ 1: KELİMEYE İŞARET KOY (DOĞRUDAN HARFE TIKLAYARAK!)
    ============================================================ */
-export interface WordMarkQuestion {
+export type WordPlaceCategory = 'all' | 'nouns' | 'verbs' | 'adjs' | 'particles' | 'special';
+
+export interface WordPlacementExercise {
   id: string;
-  word: string;
-  syllables: string[];
-  meaningTr: string;
+  /** Doğru işaretli hedef kelime (makronsuz saf politonik) */
+  targetWord: string;
+  /** Anlam + gramer ipucu (hangi kuralın beklendiğini netleştirir) */
+  clue: string;
+  /** Hangi kategoride */
+  category: Exclude<WordPlaceCategory, 'all'>;
+  /** Kontrol sonrası Athena'nın kural açıklaması */
   ruleExplanation: string;
+  /** İsteğe bağlı: cümle bağlamı (ör. gravis için "… καλός" veya enklitik için "… ἐστίν") */
+  contextAfter?: string;
+  /** Kök sözlük maddesi (kontrol sonrası gösterilir) */
+  lemma?: string;
+  /** Gramer biçim etiketi (ör. "gen. sg.", "3. çoğul", "dişil yalın") */
+  formTag?: string;
 }
 
-export const WORD_MARK_QUESTIONS: WordMarkQuestion[] = [
+export const CURATED_WORD_EXERCISES: WordPlacementExercise[] = [
+  // TEMEL TONLAMA & SOLUK
   {
-    id: 'wm1',
-    word: 'ἄνθρωπος',
-    syllables: ['ἄν', 'θρω', 'πος'],
-    meaningTr: 'insan, adam',
-    ruleExplanation: 'Son hece (-ος) kısa olduğu için acutus sondan 3. hecede (ἄν-) durabilir. Başta spiritus lenis (᾿) var, h okunmaz.',
+    id: 'wp1',
+    targetWord: 'ἄνθρωπος',
+    clue: 'insan (yalın hâl · -ος kısa · h sesi yok)',
+    category: 'special',
+    lemma: 'ἄνθρωπος, ὁ',
+    formTag: 'nom. sg.',
+    ruleExplanation: 'Son hece (-ος) kısa olduğu için acutus sondan 3. hecededir (ἄν-). Başta h sesi olmadığı için spiritus lenis (᾿) alır.',
   },
   {
-    id: 'wm2',
-    word: 'ἀνθρώπου',
-    syllables: ['ἀν', 'θρώ', 'που'],
-    meaningTr: 'insanın (gen.)',
-    ruleExplanation: 'Son hece (-ου) UZUN olduğu için ἄνθρωπος’taki acutus bir hece sağa (sondan 2. heceye) kaydı!',
+    id: 'wp2',
+    targetWord: 'πόνος',
+    clue: 'iş, emek (sondan 2. hece vurgulu)',
+    category: 'special',
+    lemma: 'πόνος, ὁ',
+    formTag: 'nom. sg.',
+    ruleExplanation: 'Ünsüzle başladığı için spiritus yok; kısa ο üzerinde sondan 2. hecede acutus (´): πόνος.',
   },
   {
-    id: 'wm3',
-    word: 'οἶκος',
-    syllables: ['οἶ', 'κος'],
-    meaningTr: 'ev',
-    ruleExplanation: 'οἶ gerçek diftongdur; işaretler 2. ünlüye (ι) konur! Son hece (-ος) kısa olduğu için circumflexus (῀) spiritus lenis’in ÜSTÜNDE durur.',
+    id: 'wp3',
+    targetWord: 'οἶκος',
+    clue: 'ev (gerçek diftong οι · uzun + son hece kısa · h sesi yok)',
+    category: 'special',
+    lemma: 'οἶκος, ὁ',
+    formTag: 'nom. sg.',
+    ruleExplanation: 'Gerçek diftongda (οι) tüm işaretler 2. ünlüye (ι) konur! Uzun diftong + kısa son hece → circumflexus (῀) + spiritus lenis (᾿): οἶκος.',
   },
   {
-    id: 'wm4',
-    word: 'Ὅμηρος',
-    syllables: ['Ὅ', 'μη', 'ρος'],
-    meaningTr: 'Homeros',
-    ruleExplanation: 'Büyük ünlüde spiritus asper (῾ → h sesi!) ve acutus harfin SOLUNA konur: Homēros.',
+    id: 'wp4',
+    targetWord: 'δῆμος',
+    clue: 'halk (η uzun + son hece -ος kısa)',
+    category: 'special',
+    lemma: 'δῆμος, ὁ',
+    formTag: 'nom. sg.',
+    ruleExplanation: 'Sondan 2. hece uzun (η), son hece kısa (-ος) → sondan 2. hecede circumflexus (῀): δῆμος.',
   },
   {
-    id: 'wm5',
-    word: 'ποταμὸς',
-    syllables: ['πο', 'τα', 'μὸς'],
-    meaningTr: 'ırmak (cümle içi)',
-    ruleExplanation: 'Tek başına ποταμός (acutus) iken, arkasından noktalama olmadan yeni kelime gelince son hecedeki acutus gravis’e (`) döner!',
+    id: 'wp5',
+    targetWord: 'πλοῖον',
+    clue: 'gemi (οι diftong + son hece -ον kısa)',
+    category: 'special',
+    lemma: 'πλοῖον, τό',
+    formTag: 'nom. sg.',
+    ruleExplanation: 'Gerçek diftong οι’nin 2. harfi ι üzerinde circumflexus (῀): πλοῖον.',
   },
   {
-    id: 'wm6',
-    word: 'γεωργεῖ',
-    syllables: ['γε', 'ωρ', 'γεῖ'],
-    meaningTr: 'toprağı işliyor',
-    ruleExplanation: 'γεωργέ-ει kaynaşması (contractio) sonucu son hecede circumflexus (῀) oluştu (Perispomenon).',
+    id: 'wp6',
+    targetWord: 'δοῦλος',
+    clue: 'köle (ου diftong + son hece -ος kısa)',
+    category: 'special',
+    lemma: 'δοῦλος, ὁ',
+    formTag: 'nom. sg.',
+    ruleExplanation: 'ου diftongunun 2. harfine (υ) circumflexus (῀) konur: δοῦλος.',
+  },
+
+  // VURGU KAYMASI, GRAVİS & ENKLİTİK
+  {
+    id: 'wp7',
+    targetWord: 'ἀνθρώπου',
+    clue: 'insanın (gen. sg. · -ου UZUN · h sesi yok)',
+    category: 'special',
+    lemma: 'ἄνθρωπος, ὁ',
+    formTag: 'gen. sg.',
+    ruleExplanation: 'Son hece (-ου) uzadığı için ἄνθρωπος’taki acutus bir hece sağa (ω üstüne) kayar; başta sadece spiritus lenis (᾿) kalır: ἀνθρώπου!',
   },
   {
-    id: 'wm7',
-    word: 'δῆμος',
-    syllables: ['δῆ', 'μος'],
-    meaningTr: 'halk, deme',
-    ruleExplanation: 'η uzun ünlü, son hece (-ος) kısa → sondan 2. hecede circumflexus (Properispomenon).',
+    id: 'wp8',
+    targetWord: 'δήμου',
+    clue: 'halkın (gen. sg. · -ου UZUN)',
+    category: 'special',
+    lemma: 'δῆμος, ὁ',
+    formTag: 'gen. sg.',
+    ruleExplanation: 'Son hece (-ου) uzayınca sondan 2. hecedeki circumflexus yer değiştirmeden acutus’a döner: δῆμος → δήμου!',
   },
   {
-    id: 'wm8',
-    word: 'ὑδρίᾱς',
-    syllables: ['ὑ', 'δρί', 'ᾱς'],
-    meaningTr: 'su testileri (acc. pl.)',
-    ruleExplanation: 'Kelime başındaki υ (ypsilon) Antik Yunancada HER ZAMAN spiritus asper (῾ → h) alır: hydriās!',
+    id: 'wp9',
+    targetWord: 'ποταμὸς',
+    contextAfter: 'καλός',
+    clue: 'ırmak (arkasında kelime var → cümle içi gravis!)',
+    category: 'special',
+    lemma: 'ποταμός, ὁ',
+    formTag: 'cümle içi gravis',
+    ruleExplanation: 'Son hecesi acutus’lu kelimeyi noktalama olmadan yeni bir kelime izlerse acutus, gravis’e (`) dönüşür: ποταμὸς καλός!',
   },
   {
-    id: 'wm9',
-    word: 'ἐν',
-    syllables: ['ἐν'],
-    meaningTr: 'içinde, -de (edat)',
-    ruleExplanation: 'ἐν, 10 proklitik (aton) kelimeden biridir: hiç vurgu almaz, yalnızca spiritus lenis (᾿) taşır!',
+    id: 'wp10',
+    targetWord: 'ἀγρὸς',
+    contextAfter: 'μικρός',
+    clue: 'tarla (arkasında kelime var → gravis · h sesi yok)',
+    category: 'special',
+    lemma: 'ἀγρός, ὁ',
+    formTag: 'cümle içi gravis',
+    ruleExplanation: 'Başta spiritus lenis (᾿), sonda takip eden kelime yüzünden acutus → gravis (`): ἀγρὸς μικρός!',
   },
   {
-    id: 'wm10',
-    word: 'ὁ',
-    syllables: ['ὁ'],
-    meaningTr: '(eril özne artikeli)',
-    ruleExplanation: 'ὁ, 10 proklitik (aton) kelimeden biridir: vurgu almaz ama sert soluk (spiritus asper ῾ → ho) taşır!',
+    id: 'wp11',
+    targetWord: 'ἄνθρωπός',
+    contextAfter: 'ἐστιν',
+    clue: 'insan (arkasında ENKLİTİK ἐστιν var · h sesi yok)',
+    category: 'special',
+    lemma: 'ἄνθρωπος, ὁ',
+    formTag: 'enklitik çift vurgu',
+    ruleExplanation: 'Sondan 3. hecedeki acutus’tan sonra enklitik gelince son heceye EK ACUTUS düşer — çift vurgu: ἄνθρωπός ἐστιν!',
   },
   {
-    id: 'wm11',
-    word: 'ἄνθρωπός',
-    syllables: ['ἄν', 'θρω', 'πός'],
-    meaningTr: 'insan (+ enklitik ἐστί önünde)',
-    ruleExplanation: 'Sondan 3. hecedeki acutus’tan sonra enklitik (ἐστί) geldiği için son heceye EK ACUTUS eklendi — çift vurgu!',
+    id: 'wp12',
+    targetWord: 'κλῆρός',
+    contextAfter: 'ἐστιν',
+    clue: 'çiftlik (arkasında ENKLİTİK ἐστιν var!)',
+    category: 'special',
+    lemma: 'κλῆρος, ὁ',
+    formTag: 'enklitik çift vurgu',
+    ruleExplanation: 'Sondan 2. hecedeki circumflexus’tan sonra enklitik gelince son heceye ek acutus eklenir: κλῆρός ἐστιν!',
   },
   {
-    id: 'wm12',
-    word: 'ἀγρῷ',
-    syllables: ['ἀ', 'γρῷ'],
-    meaningTr: 'tarlada (dat.)',
-    ruleExplanation: 'Son hecede circumflexus (῀) + altta iota subscriptum (ῳ)! Başta spiritus lenis (᾿) var.',
+    id: 'wp13',
+    targetWord: 'Ἀθηναῖοι',
+    clue: 'Atinalılar (sondaki -οι KISA sayılır · h sesi yok)',
+    category: 'special',
+    lemma: 'Ἀθηναῖος, ὁ',
+    formTag: 'nom. pl.',
+    ruleExplanation: 'İsim sonundaki -οι vurgu hesabında KISA sayılır! Bu yüzden αι diftongunun 2. ünlüsü circumflexus (῀) alır; büyük Ἀ’da lenis vardır.',
+  },
+
+  // KAYNAŞMA & İOTA SUBSCRİPTUM
+  {
+    id: 'wp14',
+    targetWord: 'γεωργεῖ',
+    clue: 'toprağı işliyor (-έ+ει kaynaşması · 3. tekil)',
+    category: 'special',
+    lemma: 'γεωργέω',
+    formTag: '3. tekil (kaynaşma)',
+    ruleExplanation: 'γεωργέ-ει kaynaşınca (ε + ει → εῖ) 2. ünlü ι üzerinde circumflexus (῀) oluşur: γεωργεῖ.',
   },
   {
-    id: 'wm13',
-    word: 'ὁρᾷ',
-    syllables: ['ὁ', 'ρᾷ'],
-    meaningTr: 'görüyor (ὁρά-ει)',
-    ruleExplanation: 'Başta spiritus asper (῾ → horāi), sonda -ά+ει kaynaşmasından doğan circumflexus + iota subscriptum (ᾷ)!',
+    id: 'wp15',
+    targetWord: 'ποιοῦσιν',
+    clue: 'yapıyorlar (-έ+ουσιν kaynaşması · 3. çoğul)',
+    category: 'special',
+    lemma: 'ποιέω',
+    formTag: '3. çoğul (kaynaşma)',
+    ruleExplanation: 'ποιέ-ουσιν kaynaşmasıyla ε + ου → οῦ olur; circumflexus 2. ünlüde (υ): ποιοῦσιν.',
   },
   {
-    id: 'wm14',
-    word: 'ἡμέρᾱ',
-    syllables: ['ἡ', 'μέ', 'ρᾱ'],
-    meaningTr: 'gün',
-    ruleExplanation: 'Başta spiritus asper (῾ → hēmerā), sondan 2. hecede acutus (Paroxytone).',
+    id: 'wp16',
+    targetWord: 'ἀγρῷ',
+    clue: 'tarlada (dat. sg. · iota alta iner · h sesi yok)',
+    category: 'special',
+    lemma: 'ἀγρός, ὁ',
+    formTag: 'dat. sg. (iota alt)',
+    ruleExplanation: 'Son hece acutus’lu 2. çekim isimlerin dativus’u circumflexus (῀) + iota subscriptum (ͅ) alır: ἀγρῷ!',
   },
   {
-    id: 'wm15',
-    word: 'κλῆρός',
-    syllables: ['κλῆ', 'ρός'],
-    meaningTr: 'çiftlik (+ enklitik ἐστί önünde)',
-    ruleExplanation: 'Sondan 2. hecedeki circumflexus’tan sonra enklitik gelince son heceye ek acutus düşer: çift vurgu!',
+    id: 'wp17',
+    targetWord: 'ὁρᾷ',
+    clue: 'görüyor (-ά+ει kaynaşması · başta h sesi var)',
+    category: 'special',
+    lemma: 'ὁράω',
+    formTag: '3. tekil (kaynaşma + iota)',
+    ruleExplanation: 'Başta spiritus asper (῾ → horāi), sonda α + ει → ᾷ (circumflexus + iota subscriptum)!',
   },
   {
-    id: 'wm16',
-    word: 'εἰς',
-    syllables: ['εἰς'],
-    meaningTr: 'içine doğru (edat)',
-    ruleExplanation: 'εἰς, 10 proklitik (aton) kelimeden biridir: vurgusuzdur, gerçek diftongun 2. ünlüsünde spiritus lenis (᾿) bulunur.',
+    id: 'wp18',
+    targetWord: 'τῇ',
+    clue: '(-e / -de · dişil dativus artikeli · iota alta)',
+    category: 'special',
+    lemma: 'ἡ',
+    formTag: 'dat. sg. f. artikel',
+    ruleExplanation: 'Dişil tekil dativus artikeli τῇ hem circumflexus (῀) hem iota subscriptum (ͅ) taşır!',
   },
   {
-    id: 'wm17',
-    word: 'αὐτουργὸς',
-    syllables: ['αὐ', 'τουρ', 'γὸς'],
-    meaningTr: 'çiftçi (cümle içinde)',
-    ruleExplanation: 'αὐ diftongunda 2. harfte spiritus lenis (᾿); cümle içinde başka kelime önünde olduğu için son hecede gravis (`)!',
+    id: 'wp19',
+    targetWord: 'κρήνῃ',
+    clue: 'çeşmede (dat. sg. · iota alta)',
+    category: 'special',
+    lemma: 'κρήνη, ἡ',
+    formTag: 'dat. sg. (iota alt)',
+    ruleExplanation: 'Sondan 2. hecede acutus (κρή-), sonda dişil dativus için iota subscriptum (ῃ): κρήνῃ.',
+  },
+
+  // SPİRİTUS ASPER / LENİS & PROKLİTİK (TONSUZ)
+  {
+    id: 'wp20',
+    targetWord: 'Ὅμηρος',
+    clue: 'Homeros (başta h sesi var · son hece kısa)',
+    category: 'special',
+    lemma: 'Ὅμηρος, ὁ',
+    formTag: 'özel isim · asper',
+    ruleExplanation: 'Büyük ünlü Ο üzerinde spiritus asper (῾ → Homēros) + sondan 3. hecede acutus (´): Ὅμηρος.',
   },
   {
-    id: 'wm18',
-    word: 'ῥαψῳδός',
-    syllables: ['ῥα', 'ψῳ', 'δός'],
-    meaningTr: 'destan ozanı',
-    ruleExplanation: 'Kelime başındaki ρ (rho) HER ZAMAN spiritus asper (ῥ → rh) alır! Ortada iota subscriptum (ῳ), sonda acutus.',
+    id: 'wp21',
+    targetWord: 'ἥλιος',
+    clue: 'güneş (başta h sesi var · son hece kısa)',
+    category: 'special',
+    lemma: 'ἥλιος, ὁ',
+    formTag: 'nom. sg. · asper',
+    ruleExplanation: 'Başta spiritus asper (῾ → hēlios) + sondan 3. hecede acutus (´): ἥλιος.',
   },
   {
-    id: 'wm19',
-    word: 'πλοῖον',
-    syllables: ['πλοῖ', 'ον'],
-    meaningTr: 'gemi',
-    ruleExplanation: 'οῖ gerçek diftong + son hece (-ον) kısa → sondan 2. hecede circumflexus (Properispomenon).',
+    id: 'wp22',
+    targetWord: 'ὑδρίας',
+    clue: 'su testisinin / testileri (υ başı kural gereği asper!)',
+    category: 'special',
+    lemma: 'ὑδρία, ἡ',
+    formTag: 'gen. sg. / acc. pl.',
+    ruleExplanation: 'Kelime başındaki υ daima spiritus asper (῾) alır; vurgu sondan 2. hecede acutus (ί): ὑδρίας.',
   },
   {
-    id: 'wm20',
-    word: 'Ἀθηναῖοι',
-    syllables: ['Ἀ', 'θη', 'ναῖ', 'οι'],
-    meaningTr: 'Atinalılar',
-    ruleExplanation: 'Son hecedeki -οι vurgu hesabında KISA sayılır! Bu yüzden sondan 2. hecedeki uzun αῖ circumflexus (῀) alabilir.',
+    id: 'wp23',
+    targetWord: 'ῥαψῳδός',
+    clue: 'destan ozanı (başta ρ · ortada sahte diftong ωι · son hece vurgulu)',
+    category: 'special',
+    lemma: 'ῥαψῳδός, ὁ',
+    formTag: 'nom. sg. · ρ asper',
+    ruleExplanation: 'Kelime başındaki ρ daima spiritus asper (ῥ) alır; ortada iota subscriptum (ῳ), sonda acutus (ό): ῥαψῳδός!',
   },
   {
-    id: 'wm21',
-    word: 'ἥλιος',
-    syllables: ['ἥ', 'λι', 'ος'],
-    meaningTr: 'güneş',
-    ruleExplanation: 'Başta spiritus asper (῾ → hēlios), son hece (-ος) kısa olduğu için sondan 3. hecede acutus (Proparoxytone).',
+    id: 'wp24',
+    targetWord: 'ἐν',
+    clue: 'içinde, -de (PROKLİTİK · vurgusuz · h sesi yok)',
+    category: 'special',
+    lemma: 'ἐν',
+    formTag: 'proklitik edat',
+    ruleExplanation: 'ἐν, 10 proklitik (aton) kelimeden biridir: vurgu almaz, yalnızca spiritus lenis (᾿) konur!',
   },
   {
-    id: 'wm22',
-    word: 'ὑπὸ',
-    syllables: ['ὑ', 'πὸ'],
-    meaningTr: 'altında / altına (edat)',
-    ruleExplanation: 'Kelime başı υ → daima spiritus asper (῾ → hypo). Sonraki kelime önünde son hecede gravis (`).',
+    id: 'wp25',
+    targetWord: 'ὁ',
+    clue: '(eril özne artikeli · PROKLİTİK · h sesi var)',
+    category: 'special',
+    lemma: 'ὁ',
+    formTag: 'proklitik artikel',
+    ruleExplanation: 'ὁ, 10 proklitik kelimeden biridir: hiç vurgu almaz, yalnızca spiritus asper (῾ → ho) alır!',
+  },
+  {
+    id: 'wp26',
+    targetWord: 'εἰς',
+    clue: 'içine doğru (PROKLİTİK · diftong ει · h sesi yok)',
+    category: 'special',
+    lemma: 'εἰς',
+    formTag: 'proklitik edat',
+    ruleExplanation: 'εἰς vurgusuz (proklitik) edattır; gerçek diftong ει’nin 2. harfine (ι) spiritus lenis (᾿) konur!',
+  },
+];
+
+export const WORD_PLACEMENT_EXERCISES = CURATED_WORD_EXERCISES;
+
+/* ============================================================
+   MENÜ 2: CÜMLEYE İŞARET KOY (DOĞRUDAN CÜMLE HARFLERİNE TIKLA!)
+   ============================================================ */
+export type SentencePlaceFocus = 'all' | 'accents_only' | 'spiritus_only';
+
+export interface SentencePlacementExercise {
+  id: string;
+  sourceCode: string;
+  lesson?: number;
+  /** Hedef (doğru işaretli) Athenaze cümlesi — makronsuz saf politonik */
+  targetGreek: string;
+  naturalTr: string;
+  /** Öğrenciye kural hatırlatıcı not */
+  focusTip: string;
+}
+
+export const SENTENCE_PLACEMENT_EXERCISES: SentencePlacementExercise[] = [
+  {
+    id: 'sp1',
+    sourceCode: '1 · Ὁ Κλῆρος',
+    targetGreek: 'Χαίρει οὖν ὁ ἄνθρωπος.',
+    naturalTr: 'Bu yüzden adam sevinir.',
+    focusTip: 'İpucu: οὖν circumflexus, ὁ proklitik (tonsuz + asper), ἄνθρωπος sondan 3. hece acutus!',
+  },
+  {
+    id: 'sp2',
+    sourceCode: '1 · Ὁ Κλῆρος',
+    targetGreek: 'Μακρός ἐστιν ὁ πόνος καὶ χαλεπός.',
+    naturalTr: 'İşi uzun ve çetindir.',
+    focusTip: 'İpucu: ἐστιν enklitik olduğu için Μακρός gravis OLMAZ (acutus kalır)! Ama καὶ kelimesi χαλεπός önünde gravis olur!',
+  },
+  {
+    id: 'sp3',
+    sourceCode: '1 · Ὁ Κλῆρος',
+    targetGreek: 'Ὁ δὲ αὐτουργὸς οὐκ ὀκνεῖ ἀλλ’ ἀεὶ γεωργεῖ τὸν κλῆρον.',
+    naturalTr: 'Ancak çiftçi tembellik etmez, tersine daima toprağını işler.',
+    focusTip: 'İpucu: Ὁ ve οὐκ tonsuz (proklitik)! δὲ, αὐτουργὸς, ἀεὶ, τὸν gravis; ὀκνεῖ ve γεωργεῖ kaynaşmalı circumflexus!',
+  },
+  {
+    id: 'sp4',
+    sourceCode: '1 · Ὁ Κλῆρος',
+    targetGreek: 'Καλὸς γάρ ἐστιν ὁ κλῆρος καὶ πολὺν σῖτον παρέχει.',
+    naturalTr: 'Çünkü çiftliği güzeldir ve bol yiyecek sağlar.',
+    focusTip: 'İpucu: γάρ önünde enklitik ἐστιν olduğu için gravis OLMAZ! κλῆρος ve σῖτον circumflexus taşır.',
+  },
+  {
+    id: 'sp5',
+    sourceCode: '2β · Ὁ Ξανθίας (β)',
+    targetGreek: 'ὁ δὲ δοῦλος οὐ πάρεστιν· καθεύδει γὰρ ὑπὸ τῷ δένδρῳ.',
+    naturalTr: 'Köle ise orada değildir; çünkü ağacın altında uyumaktadır.',
+    focusTip: 'İpucu: ὑπὸ (başta υ → asper!), τῷ δένδρῳ (altta iota subscriptum ῳ!), ὁ ve οὐ tonsuz!',
+  },
+  {
+    id: 'sp6',
+    sourceCode: '2 · Ὁ Δοῦλος',
+    targetGreek: 'ὁ αὐτουργὸς σπεύδει εἰς τὸν ἀγρὸν καὶ καλεῖ τὸν δοῦλον.',
+    naturalTr: 'Çiftçi aceleyle tarlaya gider ve köleyi çağırır.',
+    focusTip: 'İpucu: ὁ ve εἰς proklitik (tonsuz)! καλεῖ (-έει kaynaşması) circumflexus; cümle içi son hece acutuslar gravis!',
+  },
+  {
+    id: 'sp7',
+    sourceCode: '3α · Ὁ Ἄροτος (α)',
+    targetGreek: 'ἀλλὰ ἰδού, μένουσιν οἱ βόες καὶ οὐκέτι ἕλκουσι τὸ ἄροτρον.',
+    naturalTr: 'Ama bak, öküzler duruyor ve artık sabanı çekmiyorlar.',
+    focusTip: 'İpucu: ἰδού virgülden önce olduğu için gravis OLMAZ! οἱ proklitik (asper, tonsuz), ἕλκουσι (asper)!',
+  },
+  {
+    id: 'sp8',
+    sourceCode: '4β · Πρὸς τῇ Κρήνῃ (β)',
+    targetGreek: 'ἐν δὲ τῇ ὁδῷ πταίει ἡ Μέλιττα.',
+    naturalTr: 'Yolda ise Melitta tökezler.',
+    focusTip: 'İpucu: ἐν ve ἡ tonsuz (proklitik)! τῇ ὁδῷ (iota subscriptum ῃ/ῳ + ὁδῷ başında asper!).',
+  },
+  {
+    id: 'sp9',
+    sourceCode: 'ΕΚ · Τὸ Πλοῖον',
+    targetGreek: 'τὸ πλοῖόν ἐστιν ἐν Βυζαντίῳ.',
+    naturalTr: 'Gemi Bizantion’dadır.',
+    focusTip: 'İpucu: πλοῖόν enklitik ἐστιν yüzünden ÇİFT VURGU alır! ἐν tonsuz, Βυζαντίῳ sonunda iota subscriptum (ῳ)!',
+  },
+  {
+    id: 'sp10',
+    sourceCode: 'ΕΚ · Τὸ Πλοῖον',
+    targetGreek: 'τὸ δὲ πλοῖον πλεῖ εἰς Χίον.',
+    naturalTr: 'Gemi ise Sakız Adası’na yelken açar.',
+    focusTip: 'İpucu: πλοῖον ve πλεῖ (πλέ-ει) circumflexus! εἰς tonsuz (proklitik, 2. harfte lenis).',
   },
 ];
 
 /* ============================================================
-   MENÜ 2: CÜMLE İÇİ İŞARET AVI GÖREVLERİ (GERÇEK ATHENAZE CÜMLELERİ)
-   ============================================================ */
-export type HuntMissionType =
-  | 'gravis'
-  | 'circumflexus'
-  | 'asper'
-  | 'aton'
-  | 'iota_sub'
-  | 'elisio_or_double';
-
-export interface SentenceHuntTask {
-  id: string;
-  sourceCode: string;
-  greek: string;
-  naturalTr: string;
-  missionType: HuntMissionType;
-  prompt: string;
-  hint: string;
-}
-
-const HUNT_MISSION_META: Record<HuntMissionType, { prompt: string; hint: string }> = {
-  gravis: {
-    prompt: 'Bu cümlede GRAVİS (`) işareti taşıyan TÜM kelimelere tıkla!',
-    hint: 'Son hecesinde sola yatık çizgi (`) olan kelimeleri bul — bir sonraki kelime önünde yumuşamış acutus’tur.',
-  },
-  circumflexus: {
-    prompt: 'Bu cümlede CİRCUMFLEXUS (῀) işareti taşıyan TÜM kelimelere tıkla!',
-    hint: 'Dalgalı şapka (῀) yalnızca uzun ünlü veya diftong üzerindedir (ör. -εῖ, -οῦ, -ῷ, κλῆρος, βοῦς).',
-  },
-  asper: {
-    prompt: 'Bu cümlede SPİRİTUS ASPER (῾ — “h” sesi) taşıyan TÜM kelimelere tıkla!',
-    hint: 'Ünlünün (veya diftongda 2. ünlünün) üstündeki sağa açık yay (῾) “h” sesi verir: ὁ, ἡ, οἱ, αἱ, ὑ-, ἥ-, ὁρ-!',
-  },
-  aton: {
-    prompt: 'Bu cümlede TONSUZ / PROKLİTİK (hiç vurgu almayan) TÜM kelimelere tıkla!',
-    hint: '10 proklitik kelimeyi hatırla: ὁ, ἡ, οἱ, αἱ · ἐν, εἰς, ἐκ · εἰ, ὡς · οὐ/οὐκ/οὐχ.',
-  },
-  iota_sub: {
-    prompt: 'Bu cümlede İOTA SUBSCRİPTUM (ᾳ, ῃ, ῳ) taşıyan TÜM kelimelere tıkla!',
-    hint: 'Harfin altına yazılan küçücük iota (ᾳ, ῃ, ῳ) genellikle Dativus’u veya -άω kaynaşmasını (ὁρᾷ) gösterir!',
-  },
-  elisio_or_double: {
-    prompt: 'Bu cümlede ELİSİO (’) veya ÇİFT VURGU (enklitik etkisi) olan TÜM kelimelere tıkla!',
-    hint: 'Sonunda kesme işareti (’) bulunan ya da üstünde iki acutus/vurgu taşıyan kelimeleri yakala!',
-  },
-};
-
-export function matchesHuntMission(info: WordProsodyInfo, mission: HuntMissionType): boolean {
-  switch (mission) {
-    case 'gravis':
-      return info.accent === 'gravis';
-    case 'circumflexus':
-      return info.accent === 'circumflexus';
-    case 'asper':
-      return info.spiritus === 'asper';
-    case 'aton':
-      return info.accent === 'aton';
-    case 'iota_sub':
-      return info.hasIotaSub;
-    case 'elisio_or_double':
-      return info.hasElisio || info.accent === 'double';
-  }
-}
-
-function buildSentenceHuntTasks(): SentenceHuntTask[] {
-  const picks: { textId: string; sentId: string; mission: HuntMissionType }[] = [
-    { textId: '1-kleros', sentId: 'k2', mission: 'gravis' },
-    { textId: '1-kleros', sentId: 'k2', mission: 'circumflexus' },
-    { textId: '2b-xanthias', sentId: 'x1', mission: 'aton' },
-    { textId: '2b-xanthias', sentId: 'x1', mission: 'gravis' },
-    { textId: '2b-xanthias', sentId: 'x6', mission: 'iota_sub' },
-    { textId: '3a-arotos', sentId: 'a3_8', mission: 'asper' },
-    { textId: '3b-arotos', sentId: 'ab_1', mission: 'elisio_or_double' },
-    { textId: '4a-krene', sentId: 'k4a_1', mission: 'iota_sub' },
-    { textId: '4b-krene', sentId: 'k4b_3', mission: 'asper' },
-    { textId: '5a-lykos', sentId: 'l5_2', mission: 'iota_sub' },
-    { textId: '5a-lykos', sentId: 'l5_4', mission: 'elisio_or_double' },
-    { textId: 'ek-ploion', sentId: 'p1', mission: 'elisio_or_double' },
-    { textId: 'ek-ploion', sentId: 'p3', mission: 'circumflexus' },
-  ];
-
-  const out: SentenceHuntTask[] = [];
-  for (const pk of picks) {
-    const t = READING_TEXTS.find((x) => x.id === pk.textId);
-    const s = t?.sentences.find((x) => x.id === pk.sentId);
-    if (!t || !s) continue;
-    // En az 1 hedef kelime çıktığından emin ol
-    const words = s.greek.trim().split(/\s+/);
-    const hits = words.filter((w) => matchesHuntMission(inspectWordProsody(w), pk.mission));
-    if (hits.length === 0) continue;
-    out.push({
-      id: `hunt_${pk.sentId}_${pk.mission}`,
-      sourceCode: `${t.code}`,
-      greek: s.greek,
-      naturalTr: s.naturalTr,
-      missionType: pk.mission,
-      prompt: HUNT_MISSION_META[pk.mission].prompt,
-      hint: HUNT_MISSION_META[pk.mission].hint,
-    });
-  }
-  return out;
-}
-
-export const SENTENCE_HUNT_TASKS: SentenceHuntTask[] = buildSentenceHuntTasks();
-
-/* ============================================================
-   MENÜ 3: KELİMELERİ HECELERE AYIRMA ALIŞTIRMALARI
+   MENÜ 3: KELİMELERİ HECELERE AYIRMA ALIŞTIRMALARI (KORUNDU!)
    ============================================================ */
 export type SyllableCategory = 'all' | 'basic' | 'diphthong_double' | 'clusters' | 'compounds';
 
 export interface SyllableExercise {
   id: string;
   word: string;
-  /** Ana kabul edilen doğru heceleme */
   syllables: string[];
-  /** Bazı el kitaplarında kabul gören alternatif bölünmeler (ör. s+patlayıcı / bileşik) */
   altSyllables?: string[][];
   meaningTr: string;
   category: Exclude<SyllableCategory, 'all'>;
   ruleTip: string;
+  lemma?: string;
+  formTag?: string;
 }
 
 export const SYLLABLE_EXERCISES: SyllableExercise[] = [
-  // TEMEL (tek ünsüz -> sonraki hece, basit iki-üç heceliler)
   {
     id: 'sy1',
     word: 'πόνος',
@@ -508,8 +574,6 @@ export const SYLLABLE_EXERCISES: SyllableExercise[] = [
     category: 'basic',
     ruleTip: 'Dikkat! ι+ο ve ι+α diftong DEĞİLDİR (gerçek diftonglar ι veya υ ile biter) → ayrı hecelerdir!',
   },
-
-  // DİFTONG & ÇİFT ÜNSÜZLER
   {
     id: 'sy9',
     word: 'οἶκος',
@@ -574,8 +638,6 @@ export const SYLLABLE_EXERCISES: SyllableExercise[] = [
     category: 'diphthong_double',
     ruleTip: 'αῖ ve οι iki ayrı gerçek diftongdur; aralarında hece sınırı vardır: Ἀ-θη-ναῖ-οι.',
   },
-
-  // ÜNSÜZ KÜMELERİ (muta cum liquida vs bölünen kümeler)
   {
     id: 'sy17',
     word: 'ἄνθρωπος',
@@ -673,8 +735,6 @@ export const SYLLABLE_EXERCISES: SyllableExercise[] = [
     category: 'clusters',
     ruleTip: 'νθ bölünür (Ξαν-θί-), ayrıca ί+ᾱ diftong değildir (-θί-ᾱς).',
   },
-
-  // BİLEŞİK FİİLLER & ÖN EKLER
   {
     id: 'sy29',
     word: 'εἰσάγει',

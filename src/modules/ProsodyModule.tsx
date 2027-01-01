@@ -1,28 +1,35 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
-  ACCENT_LABELS,
-  SENTENCE_HUNT_TASKS,
-  SPIRITUS_LABELS,
-  SYLLABLE_EXERCISES,
+  EMPTY_MARKS,
   SYLLABLE_RULES_GUIDE,
-  SYL_POS_LABELS,
-  WORD_MARK_QUESTIONS,
-  inspectWordProsody,
-  matchesHuntMission,
-  type AccentKind,
-  type SpiritusKind,
+  composeGreekLetter,
+  hasAnyMark,
+  marksEqual,
+  parseWordLetters,
+  type LetterAccent,
+  type LetterMarks,
+  type LetterSpiritus,
+  type ParsedGreekLetter,
+  type SentencePlaceFocus,
   type SyllableCategory,
-  type SyllablePos,
-  type WordProsodyInfo,
+  type WordPlaceCategory,
 } from '../data/prosodyData';
+import {
+  getAllSentencePlacementExercises,
+  getAllSyllableExercises,
+  getAllWordPlacementExercises,
+  shuffleArray,
+} from '../data/prosodyGenerator';
 import {
   IconCheck,
   IconChevronLeft,
   IconChevronRight,
+  IconPen,
   IconScissors,
+  IconShuffle,
   IconSliders,
   IconSpark,
-  IconTarget,
   IconWave,
 } from '../components/Icons';
 
@@ -31,21 +38,25 @@ interface Props {
   onGlitch: () => void;
 }
 
-type ProsodySubMenu = 'word_marks' | 'sentence_marks' | 'syllables';
+type ProsodySubMenu = 'word_accent' | 'sentence_accent' | 'syllables';
 
-const ACCENT_CHOICES: AccentKind[] = ['acutus', 'gravis', 'circumflexus', 'aton', 'double'];
-const SYLPOS_CHOICES: SyllablePos[] = ['antepaenultima', 'paenultima', 'ultima', 'none'];
-const SPIRITUS_CHOICES: SpiritusKind[] = ['asper', 'lenis', 'none'];
+const WP_CATS: { id: WordPlaceCategory; label: string }[] = [
+  { id: 'all', label: 'Tümü' },
+  { id: 'nouns', label: 'İsim Çekimleri' },
+  { id: 'verbs', label: 'Fiil Çekimleri' },
+  { id: 'adjs', label: 'Sıfat & Zamir' },
+  { id: 'particles', label: 'Zarf, Edat & Bağlaç' },
+  { id: 'special', label: 'Özel Kurallar' },
+];
 
 const SYL_CATS: { id: SyllableCategory; label: string }[] = [
-  { id: 'all', label: 'Tümü (36)' },
+  { id: 'all', label: 'Tümü' },
   { id: 'basic', label: 'Temel' },
   { id: 'diphthong_double', label: 'Diftong & Çift' },
   { id: 'clusters', label: 'Ünsüz Kümeleri' },
   { id: 'compounds', label: 'Bileşik Fiiller' },
 ];
 
-/** Bir kelimeyi Unicode grapheme (base harf + üzerindeki işaretler) dizisine böler */
 function splitGraphemes(word: string): string[] {
   const nfd = word.normalize('NFD');
   const out: string[] = [];
@@ -96,106 +107,435 @@ function positionLabelFromEnd(sylIdx: number, total: number): string {
   return `${sylIdx + 1}. hece`;
 }
 
+function initialMarksForFocus(letter: ParsedGreekLetter, focus: SentencePlaceFocus): LetterMarks {
+  if (focus === 'accents_only') {
+    return { accent: 'none', spiritus: letter.target.spiritus, iotaSub: letter.target.iotaSub };
+  }
+  if (focus === 'spiritus_only') {
+    return { accent: letter.target.accent, spiritus: 'none', iotaSub: letter.target.iotaSub };
+  }
+  return { ...EMPTY_MARKS };
+}
+
+function isLetterEditableInFocus(letter: ParsedGreekLetter, focus: SentencePlaceFocus): boolean {
+  if (!letter.editable) return false;
+  if (focus === 'spiritus_only') return letter.canSpiritus;
+  if (focus === 'accents_only') return letter.isVowel;
+  return true;
+}
+
+/**
+ * Tıklanan harfin DOĞRUDAN ÜSTÜNDE açılan canlı işaret seçici balon!
+ */
+const FloatingLetterPopover: React.FC<{
+  anchorEl: HTMLElement | null;
+  letter: ParsedGreekLetter | null;
+  marks: LetterMarks;
+  focus?: SentencePlaceFocus;
+  onToggleAccent: (a: LetterAccent) => void;
+  onToggleSpiritus: (s: LetterSpiritus) => void;
+  onToggleIota: () => void;
+  onClearLetter: () => void;
+  onClose: () => void;
+}> = ({
+  anchorEl,
+  letter,
+  marks,
+  focus = 'all',
+  onToggleAccent,
+  onToggleSpiritus,
+  onToggleIota,
+  onClearLetter,
+  onClose,
+}) => {
+  const popRef = useRef<HTMLDivElement>(null);
+  const [coords, setCoords] = useState<{ left: number; top: number; below: boolean; caretX: number } | null>(null);
+
+  const reposition = () => {
+    if (!anchorEl) return;
+    const ar = anchorEl.getBoundingClientRect();
+    const popW = popRef.current?.offsetWidth || 240;
+    const popH = popRef.current?.offsetHeight || 110;
+    const margin = 12;
+    const vw = window.innerWidth;
+
+    const idealCenterX = ar.left + ar.width / 2;
+    let left = idealCenterX - popW / 2;
+    left = Math.max(margin, Math.min(vw - popW - margin, left));
+    const caretX = Math.max(18, Math.min(popW - 18, idealCenterX - left));
+
+    const below = ar.top < popH + 22;
+    const top = below ? ar.bottom + 11 : ar.top - popH - 11;
+    setCoords({ left, top, below, caretX });
+  };
+
+  useLayoutEffect(() => {
+    reposition();
+    const raf = requestAnimationFrame(reposition);
+    return () => cancelAnimationFrame(raf);
+  }, [anchorEl, letter, focus]);
+
+  useEffect(() => {
+    if (!anchorEl) return;
+    const onResize = () => reposition();
+    const onDown = (e: MouseEvent) => {
+      const target = e.target as Node;
+      if (popRef.current?.contains(target)) return;
+      if (anchorEl.contains(target)) return;
+      if ((target as HTMLElement)?.closest?.('.mark-tile.is-editable, .sent-char.is-editable')) return;
+      onClose();
+    };
+    window.addEventListener('resize', onResize);
+    window.addEventListener('scroll', onResize, true);
+    document.addEventListener('mousedown', onDown);
+    return () => {
+      window.removeEventListener('resize', onResize);
+      window.removeEventListener('scroll', onResize, true);
+      document.removeEventListener('mousedown', onDown);
+    };
+  }, [anchorEl, onClose]);
+
+  if (!anchorEl || !letter) return null;
+
+  const showToneRow = focus !== 'spiritus_only' && letter.isVowel;
+  const showSpiritusRow = focus !== 'accents_only' && letter.canSpiritus;
+  const showIotaBtn = focus === 'all' && letter.canIotaSub;
+
+  return createPortal(
+    <div
+      ref={popRef}
+      className={`letter-mark-popover ${coords?.below ? 'is-below' : ''}`}
+      style={
+        {
+          left: coords ? coords.left : -9999,
+          top: coords ? coords.top : -9999,
+          visibility: coords ? 'visible' : 'hidden',
+          '--caret-x': coords ? `${coords.caretX}px` : '50%',
+        } as React.CSSProperties
+      }
+      onMouseDown={(e) => e.stopPropagation()}
+    >
+      {showToneRow && (
+        <div className="pop-row">
+          <span className="pop-row-lbl">Ton</span>
+          {(
+            [
+              ['acutus', 'acutus', '1'],
+              ['gravis', 'gravis', '2'],
+              ['circumflexus', 'circum.', '3'],
+            ] as [LetterAccent, string, string][]
+          ).map(([acc, lbl, key]) => {
+            const on = marks.accent === acc;
+            const preview = composeGreekLetter(letter.base, { ...marks, accent: acc });
+            return (
+              <button
+                key={acc}
+                type="button"
+                className={`pop-sign-btn ${on ? 'is-on' : ''}`}
+                onClick={() => onToggleAccent(acc)}
+                aria-label={`${lbl} (Tuş: ${key})`}
+              >
+                <span className="pop-sign-glyph">{preview}</span>
+                <span className="pop-sign-sub">{lbl}</span>
+              </button>
+            );
+          })}
+          {!showSpiritusRow && !showIotaBtn && (
+            <button type="button" className="pop-clear-btn" onClick={onClearLetter} aria-label="Temizle (Backspace)">
+              ⌫
+            </button>
+          )}
+        </div>
+      )}
+
+      {(showSpiritusRow || showIotaBtn) && (
+        <div className="pop-row">
+          <span className="pop-row-lbl">{showSpiritusRow ? 'Soluk' : 'Alt'}</span>
+          {showSpiritusRow && (
+            <>
+              <button
+                type="button"
+                className={`pop-sign-btn ${marks.spiritus === 'asper' ? 'is-on-teal' : ''}`}
+                onClick={() => onToggleSpiritus('asper')}
+                aria-label="Spiritus Asper (h sesi, Tuş: H)"
+              >
+                <span className="pop-sign-glyph">
+                  {composeGreekLetter(letter.base, { ...marks, spiritus: 'asper' })}
+                </span>
+                <span className="pop-sign-sub">asper (h)</span>
+              </button>
+              <button
+                type="button"
+                className={`pop-sign-btn ${marks.spiritus === 'lenis' ? 'is-on-teal' : ''}`}
+                onClick={() => onToggleSpiritus('lenis')}
+                aria-label="Spiritus Lenis (sessiz, Tuş: L)"
+              >
+                <span className="pop-sign-glyph">
+                  {composeGreekLetter(letter.base, { ...marks, spiritus: 'lenis' })}
+                </span>
+                <span className="pop-sign-sub">lenis</span>
+              </button>
+            </>
+          )}
+
+          {showIotaBtn && (
+            <button
+              type="button"
+              className={`pop-sign-btn ${marks.iotaSub ? 'is-on' : ''}`}
+              onClick={onToggleIota}
+              aria-label="Iota Subscriptum (Tuş: I)"
+            >
+              <span className="pop-sign-glyph">
+                {composeGreekLetter(letter.base, { ...marks, iotaSub: true })}
+              </span>
+              <span className="pop-sign-sub">iota alt</span>
+            </button>
+          )}
+
+          <button type="button" className="pop-clear-btn" onClick={onClearLetter} aria-label="Temizle (Backspace)">
+            ⌫
+          </button>
+        </div>
+      )}
+    </div>,
+    document.body
+  );
+};
+
 export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
-  const [subMenu, setSubMenu] = useState<ProsodySubMenu>('word_marks');
+  const [subMenu, setSubMenu] = useState<ProsodySubMenu>('word_accent');
   const [showGuide, setShowGuide] = useState(false);
 
-  // ---- MENÜ 1: KELİME TON & İŞARET BİLME ----
-  const [wmIdx, setWmIdx] = useState(0);
-  const [pickAccent, setPickAccent] = useState<AccentKind | null>(null);
-  const [pickSylPos, setPickSylPos] = useState<SyllablePos | null>(null);
-  const [pickSpiritus, setPickSpiritus] = useState<SpiritusKind | null>(null);
-  const [wmChecked, setWmChecked] = useState(false);
-  const [wmSolved, setWmSolved] = useState<Record<string, boolean>>({});
+  // Tüm sözlük + tüm çekim çeşitleri + tüm 11 metin cümleleri
+  const allWords = useMemo(() => getAllWordPlacementExercises(), []);
+  const allSentences = useMemo(() => getAllSentencePlacementExercises(), []);
+  const allSyllables = useMemo(() => getAllSyllableExercises(), []);
 
-  // ---- MENÜ 2: CÜMLE İÇİ İŞARET AVI ----
-  const [huntIdx, setHuntIdx] = useState(0);
-  const [huntPicks, setHuntPicks] = useState<number[]>([]);
-  const [huntChecked, setHuntChecked] = useState(false);
-  const [huntInspectIdx, setHuntInspectIdx] = useState<number | null>(null);
-  const [huntSolved, setHuntSolved] = useState<Record<string, boolean>>({});
+  // ---- MENÜ 1: KELİMEYE İŞARET KOY (RANDOMIZE) ----
+  const [wpCat, setWpCat] = useState<WordPlaceCategory>('all');
+  const [wpSeed, setWpSeed] = useState(0);
+  const [wpIdx, setWpIdx] = useState(0);
+  const [wpMarks, setWpMarks] = useState<Record<number, LetterMarks>>({});
+  const [wpSelIdx, setWpSelIdx] = useState<number | null>(null);
+  const [wpStatus, setWpStatus] = useState<'idle' | 'ok' | 'wrong'>('idle');
+  const [wpShake, setWpShake] = useState(0);
+  const [wpSolved, setWpSolved] = useState<Record<string, boolean>>({});
+  const wpTileRefs = useRef<Record<number, HTMLButtonElement | null>>({});
 
-  // ---- MENÜ 3: KELİMELERİ HECELERE AYIRMA ----
+  // ---- MENÜ 2: CÜMLEYE İŞARET KOY (RANDOMIZE) ----
+  const [spLesson, setSpLesson] = useState<number>(0); // 0 = Tümü
+  const [spSeed, setSpSeed] = useState(0);
+  const [spIdx, setSpIdx] = useState(0);
+  const [spFocus, setSpFocus] = useState<SentencePlaceFocus>('all');
+  const [spMarks, setSpMarks] = useState<Record<string, LetterMarks>>({});
+  const [spSel, setSpSel] = useState<{ wi: number; li: number } | null>(null);
+  const [spChecked, setSpChecked] = useState(false);
+  const [spShowTip, setSpShowTip] = useState(false);
+  const [spSolved, setSpSolved] = useState<Record<string, boolean>>({});
+  const spCharRefs = useRef<Record<string, HTMLButtonElement | null>>({});
+
+  // ---- MENÜ 3: HECELERE AYIR (RANDOMIZE) ----
   const [sylCat, setSylCat] = useState<SyllableCategory>('all');
+  const [sylSeed, setSylSeed] = useState(0);
   const [sylIdx, setSylIdx] = useState(0);
   const [cuts, setCuts] = useState<number[]>([]);
   const [sylStatus, setSylStatus] = useState<'idle' | 'ok' | 'wrong'>('idle');
   const [sylShake, setSylShake] = useState(0);
   const [sylSolved, setSylSolved] = useState<Record<string, boolean>>({});
 
-  // Menü 1 aktif soru
-  const wmQ = WORD_MARK_QUESTIONS[wmIdx % WORD_MARK_QUESTIONS.length];
-  const wmInfo = useMemo(() => inspectWordProsody(wmQ.word), [wmQ.word]);
+  // ================= MENÜ 1 LOGIC =================
+  const wpCatCounts = useMemo(() => {
+    const counts: Record<WordPlaceCategory, number> = {
+      all: allWords.length,
+      nouns: 0,
+      verbs: 0,
+      adjs: 0,
+      particles: 0,
+      special: 0,
+    };
+    for (const w of allWords) counts[w.category]++;
+    return counts;
+  }, [allWords]);
 
-  const resetWm = (nextIdx: number) => {
-    setWmIdx((nextIdx + WORD_MARK_QUESTIONS.length) % WORD_MARK_QUESTIONS.length);
-    setPickAccent(null);
-    setPickSylPos(null);
-    setPickSpiritus(null);
-    setWmChecked(false);
+  const wpList = useMemo(() => {
+    const base = wpCat === 'all' ? allWords : allWords.filter((x) => x.category === wpCat);
+    return shuffleArray(base);
+    // wpSeed her Karıştır tıklamasında yeni rastgele sıra üretir
+  }, [allWords, wpCat, wpSeed]);
+
+  const wpEx = wpList[wpIdx % Math.max(1, wpList.length)];
+  const wpLetters = useMemo(() => parseWordLetters(wpEx.targetWord), [wpEx.targetWord]);
+  const wpEditableIndices = useMemo(
+    () => wpLetters.map((l, i) => (l.editable ? i : -1)).filter((i) => i >= 0),
+    [wpLetters]
+  );
+
+  useEffect(() => {
+    setWpMarks({});
+    setWpStatus('idle');
+    setWpSelIdx(null);
+  }, [wpEx.id]);
+
+  const getWpMark = (i: number): LetterMarks => wpMarks[i] || EMPTY_MARKS;
+
+  const updateWpMark = (idx: number, updater: (prev: LetterMarks) => LetterMarks) => {
+    if (wpStatus === 'ok') return;
+    setWpStatus('idle');
+    setWpMarks((prev) => ({
+      ...prev,
+      [idx]: updater(prev[idx] || EMPTY_MARKS),
+    }));
   };
 
-  const checkWm = () => {
-    if (!pickAccent || !pickSylPos || !pickSpiritus) return;
-    setWmChecked(true);
-    const allOk =
-      pickAccent === wmInfo.accent &&
-      pickSylPos === wmInfo.syllablePos &&
-      pickSpiritus === wmInfo.spiritus;
-    if (allOk) {
-      setWmSolved((m) => ({ ...m, [wmQ.id]: true }));
+  const resetWp = (nextIdx: number) => {
+    setWpIdx((nextIdx + wpList.length) % wpList.length);
+  };
+
+  const checkWp = () => {
+    setWpSelIdx(null);
+    const allMatch = wpLetters.every((l, i) => marksEqual(getWpMark(i), l.target));
+    if (allMatch) {
+      setWpStatus('ok');
+      setWpSolved((m) => ({ ...m, [wpEx.id]: true }));
+      onCelebrate();
+    } else {
+      setWpStatus('wrong');
+      setWpShake((n) => n + 1);
+      onGlitch();
+    }
+  };
+
+  const applyWpSolution = () => {
+    const next: Record<number, LetterMarks> = {};
+    wpLetters.forEach((l, i) => {
+      if (hasAnyMark(l.target)) next[i] = { ...l.target };
+    });
+    setWpMarks(next);
+    setWpSelIdx(null);
+    setWpStatus('ok');
+  };
+
+  // ================= MENÜ 2 LOGIC =================
+  const spList = useMemo(() => {
+    const base = spLesson === 0 ? allSentences : allSentences.filter((x) => x.lesson === spLesson);
+    return shuffleArray(base.length > 0 ? base : allSentences);
+  }, [allSentences, spLesson, spSeed]);
+
+  const spEx = spList[spIdx % Math.max(1, spList.length)];
+  const spWords = useMemo(
+    () => spEx.targetGreek.trim().split(/\s+/).map((w) => parseWordLetters(w)),
+    [spEx.targetGreek]
+  );
+
+  const spEditablePositions = useMemo(() => {
+    const list: { wi: number; li: number }[] = [];
+    spWords.forEach((letters, wi) => {
+      letters.forEach((l, li) => {
+        if (isLetterEditableInFocus(l, spFocus)) list.push({ wi, li });
+      });
+    });
+    return list;
+  }, [spWords, spFocus]);
+
+  const buildInitialSentenceMarks = (words: ParsedGreekLetter[][], focus: SentencePlaceFocus) => {
+    const m: Record<string, LetterMarks> = {};
+    words.forEach((letters, wi) => {
+      letters.forEach((l, li) => {
+        const init = initialMarksForFocus(l, focus);
+        if (hasAnyMark(init)) m[`${wi}_${li}`] = init;
+      });
+    });
+    return m;
+  };
+
+  useEffect(() => {
+    setSpMarks(buildInitialSentenceMarks(spWords, spFocus));
+    setSpChecked(false);
+    setSpShowTip(false);
+    setSpSel(null);
+  }, [spEx.id, spFocus]);
+
+  const getSpMark = (wi: number, li: number): LetterMarks => spMarks[`${wi}_${li}`] || EMPTY_MARKS;
+
+  const updateSpMark = (wi: number, li: number, updater: (prev: LetterMarks) => LetterMarks) => {
+    if (spChecked) return;
+    const key = `${wi}_${li}`;
+    setSpMarks((prev) => ({
+      ...prev,
+      [key]: updater(prev[key] || EMPTY_MARKS),
+    }));
+  };
+
+  const resetSp = (nextIdx: number) => {
+    setSpIdx((nextIdx + spList.length) % spList.length);
+  };
+
+  const spWordResults = useMemo(() => {
+    return spWords.map((letters, wi) =>
+      letters.every((l, li) => marksEqual(getSpMark(wi, li), l.target))
+    );
+  }, [spWords, spMarks]);
+
+  const spCorrectWordCount = spWordResults.filter(Boolean).length;
+
+  const checkSp = () => {
+    setSpSel(null);
+    setSpChecked(true);
+    const ratio = spCorrectWordCount / Math.max(1, spWords.length);
+    if (ratio >= 0.85) {
+      setSpSolved((m) => ({ ...m, [spEx.id]: true }));
       onCelebrate();
     } else {
       onGlitch();
     }
   };
 
-  // Menü 2 aktif görev
-  const huntTask = SENTENCE_HUNT_TASKS[huntIdx % SENTENCE_HUNT_TASKS.length];
-  const huntWords: WordProsodyInfo[] = useMemo(
-    () => huntTask.greek.trim().split(/\s+/).map((w) => inspectWordProsody(w)),
-    [huntTask.greek]
-  );
-  const huntTargetIndices = useMemo(
-    () =>
-      huntWords
-        .map((info, i) => (matchesHuntMission(info, huntTask.missionType) ? i : -1))
-        .filter((i) => i >= 0),
-    [huntWords, huntTask.missionType]
-  );
-
-  const resetHunt = (nextIdx: number) => {
-    setHuntIdx((nextIdx + SENTENCE_HUNT_TASKS.length) % SENTENCE_HUNT_TASKS.length);
-    setHuntPicks([]);
-    setHuntChecked(false);
-    setHuntInspectIdx(null);
+  const retryWrongSpWords = () => {
+    const next = { ...spMarks };
+    spWords.forEach((letters, wi) => {
+      if (!spWordResults[wi]) {
+        letters.forEach((l, li) => {
+          const key = `${wi}_${li}`;
+          const init = initialMarksForFocus(l, spFocus);
+          if (hasAnyMark(init)) next[key] = init;
+          else delete next[key];
+        });
+      }
+    });
+    setSpMarks(next);
+    setSpChecked(false);
+    setSpSel(null);
   };
 
-  const toggleHuntPick = (idx: number) => {
-    if (huntChecked) {
-      setHuntInspectIdx(idx);
-      return;
-    }
-    setHuntPicks((prev) => (prev.includes(idx) ? prev.filter((x) => x !== idx) : [...prev, idx]));
+  const applySpSolution = () => {
+    const next: Record<string, LetterMarks> = {};
+    spWords.forEach((letters, wi) => {
+      letters.forEach((l, li) => {
+        if (hasAnyMark(l.target)) next[`${wi}_${li}`] = { ...l.target };
+      });
+    });
+    setSpMarks(next);
+    setSpSel(null);
+    setSpChecked(true);
   };
 
-  const checkHunt = () => {
-    setHuntChecked(true);
-    const sortedPicks = [...huntPicks].sort((a, b) => a - b);
-    const exact = arraysEqual(sortedPicks, huntTargetIndices);
-    if (exact) {
-      setHuntSolved((m) => ({ ...m, [huntTask.id]: true }));
-      onCelebrate();
-    } else {
-      onGlitch();
-    }
-  };
+  // ================= MENÜ 3 LOGIC (HECELERE AYIR) =================
+  const sylCatCounts = useMemo(() => {
+    const counts: Record<SyllableCategory, number> = {
+      all: allSyllables.length,
+      basic: 0,
+      diphthong_double: 0,
+      clusters: 0,
+      compounds: 0,
+    };
+    for (const s of allSyllables) counts[s.category]++;
+    return counts;
+  }, [allSyllables]);
 
-  // Menü 3 aktif heceleme
-  const sylList = useMemo(
-    () => (sylCat === 'all' ? SYLLABLE_EXERCISES : SYLLABLE_EXERCISES.filter((x) => x.category === sylCat)),
-    [sylCat]
-  );
+  const sylList = useMemo(() => {
+    const base = sylCat === 'all' ? allSyllables : allSyllables.filter((x) => x.category === sylCat);
+    return shuffleArray(base);
+  }, [allSyllables, sylCat, sylSeed]);
   const sylEx = sylList[sylIdx % Math.max(1, sylList.length)];
   const sylGraphemes = useMemo(() => splitGraphemes(sylEx.word), [sylEx.word]);
   const expectedCuts = useMemo(() => syllablesToCutSet(sylEx.syllables), [sylEx]);
@@ -214,7 +554,9 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
   const toggleCut = (pos: number) => {
     if (sylStatus === 'ok') return;
     setSylStatus('idle');
-    setCuts((prev) => (prev.includes(pos) ? prev.filter((x) => x !== pos) : [...prev, pos].sort((a, b) => a - b)));
+    setCuts((prev) =>
+      prev.includes(pos) ? prev.filter((x) => x !== pos) : [...prev, pos].sort((a, b) => a - b)
+    );
   };
 
   const checkSyl = () => {
@@ -232,27 +574,124 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
     }
   };
 
-  // Heceleme ekranında Enter ile hızlı kontrol / geçiş
+  // ================= KLAVYE KISAYOLLARI =================
   useEffect(() => {
-    if (subMenu !== 'syllables') return;
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
-      if (e.key === 'Enter') {
-        if (sylStatus === 'ok') resetSyl(sylIdx + 1);
-        else checkSyl();
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+      if (e.key === 'Escape') {
+        setWpSelIdx(null);
+        setSpSel(null);
+        return;
+      }
+
+      if (subMenu === 'syllables') {
+        if (e.key === 'Enter') {
+          if (sylStatus === 'ok') resetSyl(sylIdx + 1);
+          else checkSyl();
+        }
+        return;
+      }
+
+      if (subMenu === 'word_accent') {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          if (wpStatus === 'ok') resetWp(wpIdx + 1);
+          else checkWp();
+          return;
+        }
+        if (wpSelIdx === null) return;
+        const l = wpLetters[wpSelIdx];
+        if (!l) return;
+
+        if (e.key === 'ArrowRight' || e.key === 'Tab') {
+          e.preventDefault();
+          const cur = wpEditableIndices.indexOf(wpSelIdx);
+          const dir = e.shiftKey ? -1 : 1;
+          const nxt = wpEditableIndices[(cur + dir + wpEditableIndices.length) % wpEditableIndices.length];
+          if (nxt !== undefined) setWpSelIdx(nxt);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          const cur = wpEditableIndices.indexOf(wpSelIdx);
+          const nxt = wpEditableIndices[(cur - 1 + wpEditableIndices.length) % wpEditableIndices.length];
+          if (nxt !== undefined) setWpSelIdx(nxt);
+        } else if (e.key === '1' && l.isVowel) {
+          updateWpMark(wpSelIdx, (m) => ({ ...m, accent: m.accent === 'acutus' ? 'none' : 'acutus' }));
+        } else if (e.key === '2' && l.isVowel) {
+          updateWpMark(wpSelIdx, (m) => ({ ...m, accent: m.accent === 'gravis' ? 'none' : 'gravis' }));
+        } else if (e.key === '3' && l.isVowel) {
+          updateWpMark(wpSelIdx, (m) => ({ ...m, accent: m.accent === 'circumflexus' ? 'none' : 'circumflexus' }));
+        } else if (e.key.toLowerCase() === 'h' && l.canSpiritus) {
+          updateWpMark(wpSelIdx, (m) => ({ ...m, spiritus: m.spiritus === 'asper' ? 'none' : 'asper' }));
+        } else if (e.key.toLowerCase() === 'l' && l.canSpiritus) {
+          updateWpMark(wpSelIdx, (m) => ({ ...m, spiritus: m.spiritus === 'lenis' ? 'none' : 'lenis' }));
+        } else if (e.key.toLowerCase() === 'i' && l.canIotaSub) {
+          updateWpMark(wpSelIdx, (m) => ({ ...m, iotaSub: !m.iotaSub }));
+        } else if (e.key === 'Backspace' || e.key === 'Delete') {
+          e.preventDefault();
+          updateWpMark(wpSelIdx, () => ({ ...EMPTY_MARKS }));
+        }
+        return;
+      }
+
+      if (subMenu === 'sentence_accent') {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          if (spChecked) resetSp(spIdx + 1);
+          else checkSp();
+          return;
+        }
+        if (!spSel || spChecked) return;
+        const l = spWords[spSel.wi]?.[spSel.li];
+        if (!l) return;
+
+        if (e.key === 'ArrowRight' || e.key === 'Tab') {
+          e.preventDefault();
+          const cur = spEditablePositions.findIndex((p) => p.wi === spSel.wi && p.li === spSel.li);
+          const dir = e.shiftKey ? -1 : 1;
+          const nxt = spEditablePositions[(cur + dir + spEditablePositions.length) % spEditablePositions.length];
+          if (nxt) setSpSel(nxt);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          const cur = spEditablePositions.findIndex((p) => p.wi === spSel.wi && p.li === spSel.li);
+          const nxt = spEditablePositions[(cur - 1 + spEditablePositions.length) % spEditablePositions.length];
+          if (nxt) setSpSel(nxt);
+        } else if (e.key === '1' && spFocus !== 'spiritus_only' && l.isVowel) {
+          updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, accent: m.accent === 'acutus' ? 'none' : 'acutus' }));
+        } else if (e.key === '2' && spFocus !== 'spiritus_only' && l.isVowel) {
+          updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, accent: m.accent === 'gravis' ? 'none' : 'gravis' }));
+        } else if (e.key === '3' && spFocus !== 'spiritus_only' && l.isVowel) {
+          updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, accent: m.accent === 'circumflexus' ? 'none' : 'circumflexus' }));
+        } else if (e.key.toLowerCase() === 'h' && spFocus !== 'accents_only' && l.canSpiritus) {
+          updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, spiritus: m.spiritus === 'asper' ? 'none' : 'asper' }));
+        } else if (e.key.toLowerCase() === 'l' && spFocus !== 'accents_only' && l.canSpiritus) {
+          updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, spiritus: m.spiritus === 'lenis' ? 'none' : 'lenis' }));
+        } else if (e.key.toLowerCase() === 'i' && spFocus === 'all' && l.canIotaSub) {
+          updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, iotaSub: !m.iotaSub }));
+        } else if (e.key === 'Backspace' || e.key === 'Delete') {
+          e.preventDefault();
+          updateSpMark(spSel.wi, spSel.li, () => initialMarksForFocus(l, spFocus));
+        }
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
 
-  const wmSolvedCount = Object.keys(wmSolved).length;
-  const huntSolvedCount = Object.keys(huntSolved).length;
+  const wpSolvedCount = wpList.filter((x) => wpSolved[x.id]).length;
+  const spSolvedCount = spList.filter((x) => spSolved[x.id]).length;
   const sylSolvedCount = sylList.filter((x) => sylSolved[x.id]).length;
+
+  const wpActiveLetter = wpSelIdx !== null && wpStatus !== 'ok' ? wpLetters[wpSelIdx] || null : null;
+  const wpAnchorEl = wpSelIdx !== null && wpStatus !== 'ok' ? wpTileRefs.current[wpSelIdx] || null : null;
+
+  const spActiveLetter = spSel && !spChecked ? spWords[spSel.wi]?.[spSel.li] || null : null;
+  const spAnchorEl = spSel && !spChecked ? spCharRefs.current[`${spSel.wi}_${spSel.li}`] || null : null;
 
   return (
     <section className="glass-panel view-enter">
-      {/* TOP BAR: 3 ALT MENÜ + KURALLAR REHBERİ */}
+      {/* TOP BAR */}
       <div
         className="panel-topbar"
         style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}
@@ -264,27 +703,37 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
           <div className="seg-dock" role="tablist" aria-label="Ton ve Hece Alıştırma Menüleri">
             <button
               role="tab"
-              aria-selected={subMenu === 'word_marks'}
-              className={`seg-btn ${subMenu === 'word_marks' ? 'active' : ''}`}
-              onClick={() => setSubMenu('word_marks')}
+              aria-selected={subMenu === 'word_accent'}
+              className={`seg-btn ${subMenu === 'word_accent' ? 'active' : ''}`}
+              onClick={() => {
+                setSubMenu('word_accent');
+                setSpSel(null);
+              }}
             >
-              <IconWave size={14} />
-              <span>Kelime Ton & İşaret</span>
+              <IconPen size={14} />
+              <span>Kelimeye İşaret Koy</span>
             </button>
             <button
               role="tab"
-              aria-selected={subMenu === 'sentence_marks'}
-              className={`seg-btn ${subMenu === 'sentence_marks' ? 'active' : ''}`}
-              onClick={() => setSubMenu('sentence_marks')}
+              aria-selected={subMenu === 'sentence_accent'}
+              className={`seg-btn ${subMenu === 'sentence_accent' ? 'active' : ''}`}
+              onClick={() => {
+                setSubMenu('sentence_accent');
+                setWpSelIdx(null);
+              }}
             >
-              <IconTarget size={14} />
-              <span>Cümle İşaret Avı</span>
+              <IconWave size={14} />
+              <span>Cümleye İşaret Koy</span>
             </button>
             <button
               role="tab"
               aria-selected={subMenu === 'syllables'}
               className={`seg-btn ${subMenu === 'syllables' ? 'active-teal' : ''}`}
-              onClick={() => setSubMenu('syllables')}
+              onClick={() => {
+                setSubMenu('syllables');
+                setWpSelIdx(null);
+                setSpSel(null);
+              }}
             >
               <IconScissors size={14} />
               <span>Hecelere Ayır</span>
@@ -294,10 +743,10 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
           <span className="pill-tag pill-exam">
-            {subMenu === 'word_marks'
-              ? `${wmSolvedCount}/${WORD_MARK_QUESTIONS.length}`
-              : subMenu === 'sentence_marks'
-              ? `${huntSolvedCount}/${SENTENCE_HUNT_TASKS.length}`
+            {subMenu === 'word_accent'
+              ? `${wpSolvedCount}/${wpList.length}`
+              : subMenu === 'sentence_accent'
+              ? `${spSolvedCount}/${spList.length}`
               : `${sylSolvedCount}/${sylList.length}`}
           </span>
           <button
@@ -312,7 +761,6 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
 
       {/* BODY */}
       <div className="panel-scroll">
-        {/* AÇILIR KAPANIR KURALLAR REHBERİ */}
         {showGuide && (
           <div
             className="grammar-card view-enter"
@@ -329,11 +777,12 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
                 Tonlama (Accentus) & Soluk (Spiritus)
               </div>
               <div style={{ fontSize: 12.5, display: 'flex', flexDirection: 'column', gap: 4 }}>
-                <div><strong>Acutus (´):</strong> Yüksek ton · son 3 hecede olabilir.</div>
-                <div><strong>Gravis (`):</strong> Yalnızca son hecede, başka kelime önünde.</div>
-                <div><strong>Circumflexus (῀):</strong> Yalnızca uzun ünlüde · son 2 hecede.</div>
-                <div><strong>Spiritus Asper (῾):</strong> Sağa açık → “h” sesi verir (ὁ, ἥλιος, ὕδωρ, ῥ-).</div>
-                <div><strong>Spiritus Lenis (᾿):</strong> Sola açık → sessiz (ἄνθρωπος, οἶκος).</div>
+                <div><strong>Acutus (´):</strong> Yüksek ton · en fazla son 3 hecede.</div>
+                <div><strong>Gravis (`):</strong> Son hecedeki acutus başka kelime önünde gravis olur (enklitik hariç!).</div>
+                <div><strong>Circumflexus (῀):</strong> Yalnızca uzun ünlü/diftongda · son 2 hecede.</div>
+                <div><strong>Spiritus Asper (῾):</strong> Sağa açık → “h” sesi verir (ὁ, ἥλιος, ὑ-, ῥ-).</div>
+                <div><strong>Spiritus Lenis (᾿):</strong> Sola açık → sessiz (ἄνθρωπος, οἶκος, ἐν).</div>
+                <div><strong>Gerçek Diftong:</strong> İşaretler daima 2. ünlüye konur (οἶκος, εἰς)!</div>
               </div>
             </div>
             {SYLLABLE_RULES_GUIDE.map((r) => (
@@ -346,332 +795,236 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
         )}
 
         {/* ============================================================
-            MENÜ 1: KELİME TON & İŞARET BİLME
+            MENÜ 1: KELİMEYE İŞARET KOY (HARF ÜSTÜ BALON!)
            ============================================================ */}
-        {subMenu === 'word_marks' && (
-          <div key={wmQ.id} className="view-enter" style={{ maxWidth: 820, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 14 }}>
-            <div className="prosody-stage" style={{ textAlign: 'center' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-                <span className="pill-tag pill-purple">
-                  Kelime {(wmIdx % WORD_MARK_QUESTIONS.length) + 1} / {WORD_MARK_QUESTIONS.length}
-                </span>
-                <div style={{ display: 'flex', gap: 6 }}>
-                  <button className="fun-btn subtle" onClick={() => resetWm(wmIdx - 1)}>
-                    <IconChevronLeft size={14} /> Önceki
+        {subMenu === 'word_accent' && (
+          <div style={{ maxWidth: 860, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 14 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                {WP_CATS.map((c) => (
+                  <button
+                    key={c.id}
+                    className={`fun-btn subtle ${wpCat === c.id ? 'active' : ''}`}
+                    onClick={() => {
+                      setWpCat(c.id);
+                      setWpIdx(0);
+                    }}
+                  >
+                    {c.label} ({wpCatCounts[c.id]})
                   </button>
-                  <button className="fun-btn subtle" onClick={() => resetWm(wmIdx + 1)}>
-                    Sonraki <IconChevronRight size={14} />
-                  </button>
-                </div>
+                ))}
               </div>
 
-              <div className="greek-hero" style={{ fontSize: '3rem', lineHeight: 1.2, letterSpacing: '0.03em' }}>
-                {wmQ.word}
-              </div>
-              <div style={{ color: 'var(--text-muted)', fontSize: 14, marginTop: 4 }}>
-                {wmQ.meaningTr}
-              </div>
-
-              {/* KONTROL SONRASI HECE PATLAMASI */}
-              {wmChecked && (
-                <div
-                  className="view-enter"
-                  style={{
-                    marginTop: 18,
-                    paddingTop: 16,
-                    borderTop: '1px dashed var(--border-soft)',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'center',
-                    gap: 10,
+              <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+                <button
+                  className="fun-btn subtle"
+                  onClick={() => {
+                    setWpSeed((n) => n + 1);
+                    setWpIdx(0);
+                    setWpSelIdx(null);
                   }}
+                  title="Tüm kelimeleri ve çeşitlerini yeniden karıştır"
                 >
-                  <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
-                    {wmQ.syllables.map((s, si) => {
-                      const hasAcc = /[\u0300\u0301\u0342]/.test(s.normalize('NFD'));
-                      return (
-                        <div key={si} className={`syl-block ${hasAcc ? 'is-accented' : ''}`}>
-                          <span className="greek" style={{ fontSize: '1.5rem' }}>{s}</span>
-                          <span style={{ fontSize: 10.5, color: hasAcc ? '#5eead4' : 'var(--text-muted)', fontWeight: 900 }}>
-                            {positionLabelFromEnd(si, wmQ.syllables.length)}
-                          </span>
-                        </div>
-                      );
-                    })}
-                  </div>
-                  <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
-                    <span className="pill-tag pill-cyan">{wmInfo.greekName}</span>
-                    {wmInfo.hasIotaSub && <span className="pill-tag pill-gold">Iota Subscriptum (ᾳ/ῃ/ῳ)</span>}
-                  </div>
-                </div>
-              )}
-            </div>
-
-            {/* 3 SORU GRUBU: TONLAMA, HECE KONUMU, SOLUK İŞARETİ */}
-            <div className="grammar-card" style={{ marginBottom: 0, display: 'flex', flexDirection: 'column', gap: 14 }}>
-              {/* 1) Tonlama */}
-              <div>
-                <div style={{ fontSize: 12.5, color: 'var(--text-muted)', fontWeight: 900, marginBottom: 7 }}>
-                  1. Tonlama (Accentus) Türü Nedir?
-                </div>
-                <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' }}>
-                  {ACCENT_CHOICES.map((k) => {
-                    const sel = pickAccent === k;
-                    let cls = sel ? 'active' : 'subtle';
-                    if (wmChecked) {
-                      if (k === wmInfo.accent) cls = 'good';
-                      else if (sel) cls = 'bad';
-                    }
-                    return (
-                      <button
-                        key={k}
-                        className={`fun-btn ${cls}`}
-                        disabled={wmChecked}
-                        onClick={() => {
-                          setPickAccent(k);
-                          if (k === 'aton') setPickSylPos('none');
-                        }}
-                      >
-                        <span style={{ fontSize: 15, fontWeight: 900 }}>{ACCENT_LABELS[k].symbol}</span>
-                        <span>{ACCENT_LABELS[k].label}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
-              {/* 2) Hece Konumu */}
-              <div>
-                <div style={{ fontSize: 12.5, color: 'var(--text-muted)', fontWeight: 900, marginBottom: 7 }}>
-                  2. Ana Vurgu Hangi Hecede? (Sondan Say!)
-                </div>
-                <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' }}>
-                  {SYLPOS_CHOICES.map((k) => {
-                    const sel = pickSylPos === k;
-                    let cls = sel ? 'active' : 'subtle';
-                    if (wmChecked) {
-                      if (k === wmInfo.syllablePos) cls = 'good';
-                      else if (sel) cls = 'bad';
-                    }
-                    return (
-                      <button
-                        key={k}
-                        className={`fun-btn ${cls}`}
-                        disabled={wmChecked}
-                        onClick={() => setPickSylPos(k)}
-                      >
-                        {SYL_POS_LABELS[k].label}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
-              {/* 3) Soluk İşareti */}
-              <div>
-                <div style={{ fontSize: 12.5, color: 'var(--text-muted)', fontWeight: 900, marginBottom: 7 }}>
-                  3. Soluk İşareti (Spiritus) Nedir?
-                </div>
-                <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' }}>
-                  {SPIRITUS_CHOICES.map((k) => {
-                    const sel = pickSpiritus === k;
-                    let cls = sel ? 'active' : 'subtle';
-                    if (wmChecked) {
-                      if (k === wmInfo.spiritus) cls = 'good';
-                      else if (sel) cls = 'bad';
-                    }
-                    return (
-                      <button
-                        key={k}
-                        className={`fun-btn ${cls}`}
-                        disabled={wmChecked}
-                        onClick={() => setPickSpiritus(k)}
-                      >
-                        <span style={{ fontSize: 16, fontWeight: 900 }}>{SPIRITUS_LABELS[k].symbol}</span>
-                        <span>{SPIRITUS_LABELS[k].label}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
-              {/* KONTROL & AÇIKLAMA */}
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap', paddingTop: 6, borderTop: '1px dashed var(--border-soft)' }}>
-                {wmChecked ? (
-                  <>
-                    <div style={{ flex: '1 1 380px', fontSize: 13.5, color: '#99f6e4' }}>
-                      <strong>Athena · </strong>
-                      {wmQ.ruleExplanation}
-                    </div>
-                    <button className="fun-btn active" onClick={() => resetWm(wmIdx + 1)}>
-                      Sonraki Kelime →
-                    </button>
-                  </>
-                ) : (
-                  <>
-                    <span style={{ fontSize: 12.5, color: 'var(--text-muted)' }}>
-                      3 soruyu da seçip kontrol et!
-                    </span>
-                    <button
-                      className="fun-btn good"
-                      disabled={!pickAccent || !pickSylPos || !pickSpiritus}
-                      onClick={checkWm}
-                    >
-                      <IconCheck size={14} /> Kontrol Et
-                    </button>
-                  </>
-                )}
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* ============================================================
-            MENÜ 2: CÜMLE İÇİ İŞARET AVI
-           ============================================================ */}
-        {subMenu === 'sentence_marks' && (
-          <div key={huntTask.id} className="view-enter" style={{ maxWidth: 920, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 14 }}>
-            {/* GÖREV ŞERİDİ */}
-            <div
-              className="grammar-card"
-              style={{
-                marginBottom: 0,
-                borderColor: 'rgba(232, 121, 249, 0.45)',
-                background: 'rgba(192, 132, 252, 0.08)',
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                gap: 12,
-                flexWrap: 'wrap',
-              }}
-            >
-              <div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
-                  <span className="pill-tag pill-purple">
-                    Görev {(huntIdx % SENTENCE_HUNT_TASKS.length) + 1}/{SENTENCE_HUNT_TASKS.length}
-                  </span>
-                  <span className="pill-tag">{huntTask.sourceCode}</span>
-                  <span className="pill-tag pill-cyan">
-                    Hedef: {huntTargetIndices.length} kelime
-                  </span>
-                </div>
-                <div style={{ color: '#fff', fontWeight: 900, fontSize: 16 }}>
-                  {huntTask.prompt}
-                </div>
-                <div style={{ color: 'var(--text-muted)', fontSize: 12.5, marginTop: 2 }}>
-                  {huntTask.hint}
-                </div>
-              </div>
-
-              <div style={{ display: 'flex', gap: 6, flexShrink: 0 }}>
-                <button className="fun-btn subtle" onClick={() => resetHunt(huntIdx - 1)}>
+                  <IconShuffle size={13} />
+                  <span>Karıştır</span>
+                </button>
+                <span className="pill-tag">
+                  {(wpIdx % wpList.length) + 1} / {wpList.length}
+                </span>
+                <button className="fun-btn subtle" onClick={() => resetWp(wpIdx - 1)}>
                   <IconChevronLeft size={14} />
                 </button>
-                <button className="fun-btn subtle" onClick={() => resetHunt(huntIdx + 1)}>
+                <button className="fun-btn subtle" onClick={() => resetWp(wpIdx + 1)}>
                   <IconChevronRight size={14} />
                 </button>
               </div>
             </div>
 
-            {/* CÜMLE SAHNESİ */}
-            <div className="prosody-stage">
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
-                {huntWords.map((info, i) => {
-                  const isTarget = huntTargetIndices.includes(i);
-                  const isPicked = huntPicks.includes(i);
-                  let stateCls = '';
-                  if (!huntChecked) {
-                    if (isPicked) stateCls = 'is-picked';
-                  } else {
-                    if (isPicked && isTarget) stateCls = 'is-hit';
-                    else if (!isPicked && isTarget) stateCls = 'is-missed';
-                    else if (isPicked && !isTarget) stateCls = 'is-false';
-                  }
-                  return (
-                    <button
-                      key={i}
-                      type="button"
-                      className={`hunt-chip ${stateCls}`}
-                      onClick={() => toggleHuntPick(i)}
-                    >
-                      <span className="greek" style={{ fontSize: '1.55rem' }}>
-                        {info.surface}
-                      </span>
-                      {huntChecked && (isTarget || isPicked) && (
-                        <span
-                          style={{
-                            fontSize: 10.5,
-                            fontWeight: 900,
-                            marginTop: 3,
-                            color:
-                              isPicked && isTarget
-                                ? '#6ee7b7'
-                                : !isPicked && isTarget
-                                ? '#5eead4'
-                                : '#fda4af',
-                          }}
-                        >
-                          {isPicked && isTarget ? '✓ Buldun' : !isPicked && isTarget ? '! Kaçtı' : '× Değil'}
-                        </span>
-                      )}
-                    </button>
-                  );
-                })}
+            <div
+              key={`${wpEx.id}_${wpShake}`}
+              className={`prosody-stage ${wpStatus === 'wrong' ? 'shake-wrong' : ''}`}
+              style={{
+                textAlign: 'center',
+                paddingTop: 52,
+                paddingBottom: 30,
+                borderColor:
+                  wpStatus === 'ok'
+                    ? 'rgba(52, 211, 153, 0.65)'
+                    : wpStatus === 'wrong'
+                    ? 'rgba(251, 113, 133, 0.62)'
+                    : 'var(--border-mid)',
+              }}
+            >
+              <div style={{ fontSize: 13, color: 'var(--text-muted)', marginBottom: 14, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                <span>
+                  İşaret koymak istediğin <strong style={{ color: '#e9d5ff' }}>harfin üzerine tıkla</strong> — seçebileceğin tüm işaretler doğrudan üstünde açılır!
+                </span>
+                {wpEx.formTag && (
+                  <span className="pill-tag pill-purple" style={{ fontSize: 11 }}>
+                    {wpEx.formTag}
+                  </span>
+                )}
               </div>
 
-              <div style={{ marginTop: 18, paddingTop: 14, borderTop: '1px dashed var(--border-soft)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-                <span style={{ fontSize: 13, color: 'var(--text-muted)' }}>
-                  {huntChecked
-                    ? `Çeviri: “${huntTask.naturalTr}” · Herhangi bir kelimeye tıklayıp tüm işaretlerini incele!`
-                    : `Seçilen: ${huntPicks.length} kelime (Hedef: ${huntTargetIndices.length})`}
-                </span>
-                <div style={{ display: 'flex', gap: 8 }}>
-                  {!huntChecked ? (
-                    <button
-                      className="fun-btn good"
-                      disabled={huntPicks.length === 0}
-                      onClick={checkHunt}
-                    >
-                      <IconCheck size={14} /> Kontrol Et
-                    </button>
-                  ) : (
-                    <>
-                      <button className="fun-btn subtle" onClick={() => resetHunt(huntIdx)}>
-                        Tekrar Dene
+              <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
+                <div className="mark-word-bar" role="group" aria-label="Kelime harfleri">
+                  {wpLetters.map((l, i) => {
+                    const userM = getWpMark(i);
+                    const isSel = wpSelIdx === i;
+                    const rendered = composeGreekLetter(l.base, userM);
+                    const isOk = wpStatus !== 'idle' && marksEqual(userM, l.target);
+                    const isErr = wpStatus === 'wrong' && !marksEqual(userM, l.target);
+                    return (
+                      <button
+                        key={i}
+                        ref={(el) => {
+                          wpTileRefs.current[i] = el;
+                        }}
+                        type="button"
+                        disabled={!l.editable}
+                        className={[
+                          'mark-tile',
+                          l.editable ? 'is-editable' : '',
+                          hasAnyMark(userM) ? 'is-marked' : '',
+                          isSel && wpStatus !== 'ok' ? 'is-selected' : '',
+                          isOk && (hasAnyMark(l.target) || wpStatus === 'ok') ? 'is-ok' : '',
+                          isErr ? 'is-err' : '',
+                        ]
+                          .filter(Boolean)
+                          .join(' ')}
+                        onClick={() => {
+                          if (!l.editable || wpStatus === 'ok') return;
+                          setWpSelIdx((cur) => (cur === i ? null : i));
+                        }}
+                      >
+                        {rendered}
                       </button>
-                      <button className="fun-btn active" onClick={() => resetHunt(huntIdx + 1)}>
-                        Sonraki Görev →
-                      </button>
-                    </>
-                  )}
+                    );
+                  })}
                 </div>
+
+                {wpEx.contextAfter && (
+                  <span
+                    className="greek"
+                    style={{
+                      fontSize: '2.1rem',
+                      color: 'var(--text-muted)',
+                      opacity: 0.72,
+                      padding: '8px 14px',
+                      borderRadius: 14,
+                      border: '1px dashed var(--border-soft)',
+                    }}
+                    title="Bağlam kelimesi"
+                  >
+                    {wpEx.contextAfter}
+                  </span>
+                )}
+              </div>
+
+              <div style={{ marginTop: 18, fontSize: 14.5, color: '#e9d5ff', fontWeight: 800 }}>
+                {wpEx.clue}
+              </div>
+
+              <div style={{ marginTop: 20, display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
+                <button
+                  className="fun-btn subtle"
+                  disabled={wpStatus === 'ok'}
+                  onClick={() => {
+                    setWpMarks({});
+                    setWpSelIdx(null);
+                    setWpStatus('idle');
+                  }}
+                >
+                  Temizle
+                </button>
+                {wpStatus !== 'ok' ? (
+                  <button className="fun-btn good" onClick={checkWp}>
+                    <IconCheck size={14} /> Kontrol Et [Enter]
+                  </button>
+                ) : (
+                  <button className="fun-btn active" onClick={() => resetWp(wpIdx + 1)}>
+                    Sonraki Kelime →
+                  </button>
+                )}
               </div>
             </div>
 
-            {/* KONTROL SONRASI KELİME İŞARET İNCELEYİCİ */}
-            {huntChecked && huntInspectIdx !== null && huntWords[huntInspectIdx] && (
-              <div className="inspector-card view-enter" style={{ marginBottom: 0 }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-                  <span className="greek" style={{ fontSize: '1.55rem' }}>
-                    {huntWords[huntInspectIdx].clean}
+            {/* HARF ÜSTÜ BALON (PORTAL) */}
+            <FloatingLetterPopover
+              anchorEl={wpAnchorEl}
+              letter={wpActiveLetter}
+              marks={wpSelIdx !== null ? getWpMark(wpSelIdx) : EMPTY_MARKS}
+              onToggleAccent={(a) =>
+                wpSelIdx !== null &&
+                updateWpMark(wpSelIdx, (m) => ({ ...m, accent: m.accent === a ? 'none' : a }))
+              }
+              onToggleSpiritus={(s) =>
+                wpSelIdx !== null &&
+                updateWpMark(wpSelIdx, (m) => ({ ...m, spiritus: m.spiritus === s ? 'none' : s }))
+              }
+              onToggleIota={() =>
+                wpSelIdx !== null && updateWpMark(wpSelIdx, (m) => ({ ...m, iotaSub: !m.iotaSub }))
+              }
+              onClearLetter={() => wpSelIdx !== null && updateWpMark(wpSelIdx, () => ({ ...EMPTY_MARKS }))}
+              onClose={() => setWpSelIdx(null)}
+            />
+
+            {wpStatus === 'ok' && (
+              <div
+                className="view-enter"
+                style={{
+                  padding: '13px 16px',
+                  borderRadius: 15,
+                  background: 'rgba(52, 211, 153, 0.13)',
+                  border: '1px solid rgba(52, 211, 153, 0.5)',
+                  color: '#6ee7b7',
+                  fontSize: 14,
+                }}
+              >
+                <div style={{ fontWeight: 900, marginBottom: 4 }}>
+                  ✓ Kusursuz!{' '}
+                  <span className="greek" style={{ color: '#fff', fontSize: '1.25em' }}>
+                    {wpEx.targetWord} {wpEx.contextAfter || ''}
                   </span>
-                  <span className="pill-tag pill-cyan">
-                    {ACCENT_LABELS[huntWords[huntInspectIdx].accent].symbol}{' '}
-                    {ACCENT_LABELS[huntWords[huntInspectIdx].accent].label}
-                  </span>
-                  <span className="pill-tag pill-purple">{huntWords[huntInspectIdx].greekName}</span>
-                  <span className="pill-tag">
-                    Soluk: {SPIRITUS_LABELS[huntWords[huntInspectIdx].spiritus].label}
-                  </span>
-                  <span className="pill-tag">
-                    {huntWords[huntInspectIdx].syllableCount} hece
-                  </span>
-                  {huntWords[huntInspectIdx].hasIotaSub && (
-                    <span className="pill-tag pill-gold">Iota Subscriptum</span>
+                  {wpEx.lemma && (
+                    <span style={{ color: 'var(--text-muted)', fontWeight: 700, fontSize: 12.5, marginLeft: 8 }}>
+                      (← <span className="greek">{wpEx.lemma}</span>)
+                    </span>
                   )}
-                  {huntWords[huntInspectIdx].hasElisio && (
-                    <span className="pill-tag pill-orange">Elisio (’)</span>
-                  )}
+                </div>
+                <div style={{ color: 'var(--text-body)', fontSize: 13.5 }}>
+                  <IconSpark size={13} /> <strong>Athena:</strong> {wpEx.ruleExplanation}
+                </div>
+              </div>
+            )}
+
+            {wpStatus === 'wrong' && (
+              <div
+                className="view-enter"
+                style={{
+                  padding: '13px 16px',
+                  borderRadius: 15,
+                  background: 'rgba(251, 113, 133, 0.12)',
+                  border: '1px solid rgba(251, 113, 133, 0.5)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 8,
+                }}
+              >
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
+                  <div style={{ color: '#fda4af', fontSize: 14, fontWeight: 900 }}>
+                    × Kırmızı harflerde eksik veya farklı işaret var · Doğru hâli:{' '}
+                    <span className="greek" style={{ color: '#5eead4', fontSize: '1.3em' }}>
+                      {wpEx.targetWord}
+                    </span>
+                  </div>
+                  <button className="fun-btn subtle" onClick={applyWpSolution}>
+                    Doğrusunu Uygula
+                  </button>
+                </div>
+                <div style={{ color: 'var(--text-body)', fontSize: 13.5 }}>
+                  <strong>Athena · </strong>
+                  {wpEx.ruleExplanation}
                 </div>
               </div>
             )}
@@ -679,11 +1032,275 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
         )}
 
         {/* ============================================================
-            MENÜ 3: KELİMELERİ HECELERE AYIRMA ALIŞTIRMASI
+            MENÜ 2: CÜMLEYE İŞARET KOY (HARF ÜSTÜ BALON!)
+           ============================================================ */}
+        {subMenu === 'sentence_accent' && (
+          <div style={{ maxWidth: 960, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 13 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
+                <span className="pill-tag pill-purple">{spEx.sourceCode}</span>
+                {(
+                  [
+                    ['all', 'Tümü (Ton + Soluk)'],
+                    ['accents_only', 'Sadece Tonlama (´ ` ῀)'],
+                    ['spiritus_only', 'Sadece Soluk (῾ / ᾿)'],
+                  ] as [SentencePlaceFocus, string][]
+                ).map(([fid, flbl]) => (
+                  <button
+                    key={fid}
+                    className={`fun-btn subtle ${spFocus === fid ? 'active' : ''}`}
+                    onClick={() => setSpFocus(fid)}
+                  >
+                    {flbl}
+                  </button>
+                ))}
+                <select
+                  aria-label="Ders filtresi"
+                  value={spLesson}
+                  onChange={(e) => {
+                    setSpLesson(Number(e.target.value));
+                    setSpIdx(0);
+                    setSpSel(null);
+                  }}
+                  style={{
+                    background: 'rgba(255,255,255,0.05)',
+                    color: '#e4e4e7',
+                    border: '1px solid var(--border-soft)',
+                    borderRadius: 10,
+                    padding: '6px 10px',
+                    fontSize: 12.5,
+                    fontWeight: 800,
+                    fontFamily: 'var(--font-ui)',
+                    cursor: 'pointer',
+                  }}
+                >
+                  <option value={0} style={{ background: '#14141c' }}>Tüm Dersler ({allSentences.length})</option>
+                  {[1, 2, 3, 4, 5].map((l) => (
+                    <option key={l} value={l} style={{ background: '#14141c' }}>
+                      Ders {l}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+                <button
+                  className="fun-btn subtle"
+                  onClick={() => {
+                    setSpSeed((n) => n + 1);
+                    setSpIdx(0);
+                    setSpSel(null);
+                  }}
+                  title="Cümleleri yeniden karıştır"
+                >
+                  <IconShuffle size={13} />
+                  <span>Karıştır</span>
+                </button>
+                <span className="pill-tag">
+                  Cümle {(spIdx % spList.length) + 1} / {spList.length}
+                </span>
+                <button className="fun-btn subtle" onClick={() => resetSp(spIdx - 1)}>
+                  <IconChevronLeft size={14} />
+                </button>
+                <button className="fun-btn subtle" onClick={() => resetSp(spIdx + 1)}>
+                  <IconChevronRight size={14} />
+                </button>
+              </div>
+            </div>
+
+            <div className="prosody-stage" style={{ paddingTop: 34 }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap', marginBottom: 22 }}>
+                <span style={{ fontSize: 13, color: 'var(--text-muted)' }}>
+                  Cümledeki <strong style={{ color: '#e9d5ff' }}>herhangi bir harfe tıkla</strong> — tüm işaret seçenekleri doğrudan harfin üstünde açılır!
+                </span>
+                <button
+                  className={`fun-btn subtle ${spShowTip ? 'gold-solid' : ''}`}
+                  style={{ fontSize: 12, padding: '4px 10px' }}
+                  onClick={() => setSpShowTip((v) => !v)}
+                >
+                  <IconSpark size={12} /> {spShowTip ? 'İpucunu Gizle' : 'Kural İpucu'}
+                </button>
+              </div>
+
+              {spShowTip && (
+                <div
+                  className="view-enter"
+                  style={{
+                    marginBottom: 16,
+                    padding: '8px 13px',
+                    borderRadius: 11,
+                    background: 'rgba(45, 212, 191, 0.10)',
+                    borderLeft: '3px solid #2dd4bf',
+                    fontSize: 13,
+                    color: '#99f6e4',
+                  }}
+                >
+                  {spEx.focusTip}
+                </div>
+              )}
+
+              <div className="sent-mark-words">
+                {spWords.map((letters, wi) => {
+                  const hasSelected = spSel?.wi === wi;
+                  const wordOk = spChecked && spWordResults[wi];
+                  const wordErr = spChecked && !spWordResults[wi];
+                  const targetStr = letters.map((l) => composeGreekLetter(l.base, l.target)).join('');
+
+                  return (
+                    <div
+                      key={wi}
+                      className={[
+                        'sent-word-box',
+                        hasSelected && !spChecked ? 'has-selected' : '',
+                        wordOk ? 'is-word-ok' : '',
+                        wordErr ? 'is-word-err' : '',
+                      ]
+                        .filter(Boolean)
+                        .join(' ')}
+                    >
+                      <div className="sent-word-letters">
+                        {letters.map((l, li) => {
+                          const canEdit = isLetterEditableInFocus(l, spFocus);
+                          const userM = getSpMark(wi, li);
+                          const isSel = spSel?.wi === wi && spSel?.li === li;
+                          const rendered = composeGreekLetter(l.base, userM);
+                          const charOk = spChecked && marksEqual(userM, l.target);
+                          const charErr = spChecked && !marksEqual(userM, l.target);
+                          const k = `${wi}_${li}`;
+
+                          return (
+                            <button
+                              key={li}
+                              ref={(el) => {
+                                spCharRefs.current[k] = el;
+                              }}
+                              type="button"
+                              disabled={!canEdit}
+                              className={[
+                                'sent-char',
+                                canEdit ? 'is-editable' : '',
+                                canEdit && hasAnyMark(userM) ? 'is-marked' : '',
+                                isSel && !spChecked ? 'is-selected' : '',
+                                charOk && hasAnyMark(l.target) ? 'is-ok' : '',
+                                charErr ? 'is-err' : '',
+                              ]
+                                .filter(Boolean)
+                                .join(' ')}
+                              onClick={() => {
+                                if (!canEdit || spChecked) return;
+                                setSpSel((cur) => (cur?.wi === wi && cur?.li === li ? null : { wi, li }));
+                              }}
+                            >
+                              {rendered}
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {wordOk && (
+                        <span style={{ fontSize: 10.5, fontWeight: 900, color: '#6ee7b7' }}>✓</span>
+                      )}
+                      {wordErr && (
+                        <span className="greek" style={{ fontSize: '0.95rem', color: '#5eead4' }}>
+                          {targetStr}
+                        </span>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div
+                style={{
+                  marginTop: 20,
+                  paddingTop: 14,
+                  borderTop: '1px dashed var(--border-soft)',
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  gap: 10,
+                  flexWrap: 'wrap',
+                }}
+              >
+                <span style={{ fontSize: 13, color: 'var(--text-muted)' }}>
+                  Çeviri: <strong style={{ color: '#e4e4e7' }}>“{spEx.naturalTr}”</strong>
+                </span>
+
+                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
+                  {!spChecked ? (
+                    <>
+                      <button
+                        className="fun-btn subtle"
+                        onClick={() => {
+                          setSpMarks(buildInitialSentenceMarks(spWords, spFocus));
+                          setSpSel(null);
+                        }}
+                      >
+                        Sıfırla
+                      </button>
+                      <button className="fun-btn good" onClick={checkSp}>
+                        <IconCheck size={14} /> Kontrol Et [Enter]
+                      </button>
+                    </>
+                  ) : (
+                    <>
+                      <span
+                        className={`pill-tag ${spCorrectWordCount === spWords.length ? 'pill-exam' : 'pill-orange'}`}
+                        style={{ fontSize: 12.5, padding: '4px 11px' }}
+                      >
+                        {spCorrectWordCount} / {spWords.length} kelime doğru
+                      </span>
+                      {spCorrectWordCount < spWords.length && (
+                        <>
+                          <button className="fun-btn active" onClick={retryWrongSpWords}>
+                            Yanlışları Tekrar Dene
+                          </button>
+                          <button className="fun-btn subtle" onClick={applySpSolution}>
+                            Hepsini Düzelt
+                          </button>
+                        </>
+                      )}
+                      <button className="fun-btn good" onClick={() => resetSp(spIdx + 1)}>
+                        Sonraki Cümle →
+                      </button>
+                    </>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            {/* HARF ÜSTÜ BALON (PORTAL) */}
+            <FloatingLetterPopover
+              anchorEl={spAnchorEl}
+              letter={spActiveLetter}
+              marks={spSel ? getSpMark(spSel.wi, spSel.li) : EMPTY_MARKS}
+              focus={spFocus}
+              onToggleAccent={(a) =>
+                spSel &&
+                updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, accent: m.accent === a ? 'none' : a }))
+              }
+              onToggleSpiritus={(s) =>
+                spSel &&
+                updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, spiritus: m.spiritus === s ? 'none' : s }))
+              }
+              onToggleIota={() =>
+                spSel && updateSpMark(spSel.wi, spSel.li, (m) => ({ ...m, iotaSub: !m.iotaSub }))
+              }
+              onClearLetter={() =>
+                spSel &&
+                spActiveLetter &&
+                updateSpMark(spSel.wi, spSel.li, () => initialMarksForFocus(spActiveLetter, spFocus))
+              }
+              onClose={() => setSpSel(null)}
+            />
+          </div>
+        )}
+
+        {/* ============================================================
+            MENÜ 3: KELİMELERİ HECELERE AYIRMA ALIŞTIRMASI (KORUNDU!)
            ============================================================ */}
         {subMenu === 'syllables' && (
-          <div style={{ maxWidth: 820, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 14 }}>
-            {/* KATEGORİ & GEZİNME */}
+          <div style={{ maxWidth: 860, margin: '0 auto', display: 'flex', flexDirection: 'column', gap: 14 }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
               <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
                 {SYL_CATS.map((c) => (
@@ -697,12 +1314,25 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
                       setSylStatus('idle');
                     }}
                   >
-                    {c.label}
+                    {c.label} ({sylCatCounts[c.id]})
                   </button>
                 ))}
               </div>
 
               <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+                <button
+                  className="fun-btn subtle"
+                  onClick={() => {
+                    setSylSeed((n) => n + 1);
+                    setSylIdx(0);
+                    setCuts([]);
+                    setSylStatus('idle');
+                  }}
+                  title="Heceleme kelimelerini yeniden karıştır"
+                >
+                  <IconShuffle size={13} />
+                  <span>Karıştır</span>
+                </button>
                 <span className="pill-tag">
                   {(sylIdx % sylList.length) + 1} / {sylList.length}
                 </span>
@@ -715,7 +1345,6 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
               </div>
             </div>
 
-            {/* İNTERAKTİF HARF ARASI MAKAS / AYIRICI SAHNESİ */}
             <div
               key={`${sylEx.id}_${sylShake}`}
               className={`prosody-stage ${sylStatus === 'wrong' ? 'shake-wrong' : ''}`}
@@ -763,7 +1392,6 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
                 Anlamı: <strong style={{ color: '#fff' }}>{sylEx.meaningTr}</strong>
               </div>
 
-              {/* CANLI HECE ÖNİZLEMESİ */}
               <div style={{ marginTop: 16, display: 'flex', justifyContent: 'center', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
                 {userSyllables.map((sy, i) => (
                   <div key={i} className={`syl-block ${sylStatus === 'ok' ? 'is-good' : ''}`}>
@@ -775,7 +1403,6 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
                 ))}
               </div>
 
-              {/* EYLEM DÜĞMELERİ */}
               <div style={{ marginTop: 20, display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
                 <button
                   className="fun-btn subtle"
@@ -799,7 +1426,6 @@ export const ProsodyModule: React.FC<Props> = ({ onCelebrate, onGlitch }) => {
               </div>
             </div>
 
-            {/* GERİ BİLDİRİM & ATHENA KURAL AÇIKLAMASI */}
             {sylStatus === 'ok' && (
               <div
                 className="view-enter"

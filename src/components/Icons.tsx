@@ -178,3 +178,13 @@ export const IconScissors: React.FC<IconProps> = ({ size = 15, className }) => (
     <line x1="8.12" y1="8.12" x2="12" y2="12" />
   </svg>
 );
+
+export const IconShuffle: React.FC<IconProps> = ({ size = 15, className }) => (
+  <svg {...base(size, className)}>
+    <polyline points="16 3 21 3 21 8" />
+    <line x1="4" y1="20" x2="21" y2="3" />
+    <polyline points="21 16 21 21 16 21" />
+    <line x1="15" y1="15" x2="21" y2="21" />
+    <line x1="4" y1="4" x2="9" y2="9" />
+  </svg>
+);

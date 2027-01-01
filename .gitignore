@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Class PDFs & textbook images (kept local only)
+Kaynaklar/
+
+# Local env & editor files
+.env
+.env.*
+.vscode/
+.DS_Store
+*.log

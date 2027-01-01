@@ -1,0 +1,7104 @@
+[
+  {
+    "id": "w_001_α",
+    "greek": "ἀ-",
+    "headword": "ἀ-",
+    "searchGreek": "α-",
+    "translit": "a",
+    "article": null,
+    "pos": "onek",
+    "meaningTr": "(ünlü önünde ἀν-), başına eklendiği sözcüğün anlamına olumsuzluk katar (alpha privativum)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_002_αγγελοσ",
+    "greek": "ἄγγελος, ὁ",
+    "headword": "ἄγγελος",
+    "searchGreek": "αγγελοσ",
+    "translit": "angelos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "haberci",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_003_αγροσ",
+    "greek": "ἀγρός, ὁ",
+    "headword": "ἀγρός",
+    "searchGreek": "αγροσ",
+    "translit": "agros",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "çiftlik, tarla; arazi; kır; pl. oἱ ἀγροί, kırsal.",
+    "orangeNoteTr": null,
+    "etymology": "İng. agriculture, Lat. ager",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_004_αγω",
+    "greek": "ἄγω",
+    "headword": "ἄγω",
+    "searchGreek": "αγω",
+    "translit": "agō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "götürüyorum, sevk ediyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_005_αει",
+    "greek": "ἀεί",
+    "headword": "ἀεί",
+    "searchGreek": "αει",
+    "translit": "aei",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), daima, her zaman",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_006_αθηναιοσ",
+    "greek": "Ἀθηναῖος, ὁ",
+    "headword": "Ἀθηναῖος",
+    "searchGreek": "αθηναιοσ",
+    "translit": "Athēnaios",
+    "article": "ὁ",
+    "pos": "ozel_isim",
+    "meaningTr": "Atinalı",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_007_αιρω",
+    "greek": "αἴρω",
+    "headword": "αἴρω",
+    "searchGreek": "αιρω",
+    "translit": "airō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yukarı kaldırıyorum.",
+    "orangeNoteTr": "Krş. ἐπαίρω (turuncu not)",
+    "etymology": null,
+    "pdfColor": "mixed",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_008_αιτιοσ",
+    "greek": "αἴτιος, -ᾱ, -ον",
+    "headword": "αἴτιος",
+    "searchGreek": "αιτιοσ",
+    "translit": "aitios",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "c. gen. (-e) neden olan, (-den) sorumlu, suçlu",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_009_ακολουθεω",
+    "greek": "ἀκολουθέω",
+    "headword": "ἀκολουθέω",
+    "searchGreek": "ακολουθεω",
+    "translit": "akoloutheō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "takip ediyorum, peşinden gidiyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_010_ακουω",
+    "greek": "ἀκούω",
+    "headword": "ἀκούω",
+    "searchGreek": "ακουω",
+    "translit": "akouō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(birinden: gen.; bir şey[i]: acc.) duyuyorum, işitiyorum, dinliyorum, haber alıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_011_αληθωσ",
+    "greek": "ἀληθῶς",
+    "headword": "ἀληθῶς",
+    "searchGreek": "αληθωσ",
+    "translit": "alēthōs",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), gerçekten",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_012_αλλα",
+    "greek": "ἀλλά",
+    "headword": "ἀλλά",
+    "searchGreek": "αλλα",
+    "translit": "alla",
+    "article": null,
+    "pos": "baglac",
+    "meaningTr": "(coniunctio), ama, fakat, tersine, aksine",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_013_αλλοσ",
+    "greek": "ἄλλος, ἄλλη, ἄλλο",
+    "headword": "ἄλλος",
+    "searchGreek": "αλλοσ",
+    "translit": "allos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "(Lat. ălĭus, -a, -ud), diğer, öbür, başka; farklı; ἄλλος... ἄλλος, biri... başkası, pl. ἄλλοι... ἄλλοι, kimileri... başkaları; articulus ile: ὁ ἄλλος, ἡ ἄλλη, başkası, τὸ ἄλλο, başka şey",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_014_ανατελλω",
+    "greek": "ἀνα-τέλλω",
+    "headword": "ἀνα-τέλλω",
+    "searchGreek": "ανα-τελλω",
+    "translit": "anatellō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(güneş ve ay için) doğuyorum, yükseliyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_015_ανδρειοσ",
+    "greek": "ἀνδρεῖος, -α, -ον",
+    "headword": "ἀνδρεῖος",
+    "searchGreek": "ανδρειοσ",
+    "translit": "andreios",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "yiğit, cesur",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_016_ανηρ",
+    "greek": "ἀνήρ, ὁ",
+    "headword": "ἀνήρ",
+    "searchGreek": "ανηρ",
+    "translit": "anēr",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "(→ τὸν ἄνδρα → ὦ ἄνερ), erkek, adam; er, asker; koca, eş",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_017_ανθρωποσ",
+    "greek": "ἄνθρωπος, ὁ",
+    "headword": "ἄνθρωπος",
+    "searchGreek": "ανθρωποσ",
+    "translit": "anthrōpos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "insan, erkek, adam",
+    "orangeNoteTr": null,
+    "etymology": "antropoloji (ἄνθρωπος + λόγος)",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_018_ανοητοσ",
+    "greek": "ἀνόητος, -ον",
+    "headword": "ἀνόητος",
+    "searchGreek": "ανοητοσ",
+    "translit": "anoētos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "akılsız, aptal",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_019_αοκνοσ",
+    "greek": "ἄοκνος, -ον",
+    "headword": "ἄοκνος",
+    "searchGreek": "αοκνοσ",
+    "translit": "aoknos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "enerjik",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_020_απεραντοσ",
+    "greek": "ἀπέραντος, -ον",
+    "headword": "ἀπέραντος",
+    "searchGreek": "απεραντοσ",
+    "translit": "aperantos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "sınırsız, sonsuz",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_021_απο",
+    "greek": "ἀπό",
+    "headword": "ἀπό",
+    "searchGreek": "απο",
+    "translit": "apo",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(praep. c. gen.) (Lat. a/ab, c. abl.), (yer) -den, -den uzağa, -den uzakta",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_022_αρα",
+    "greek": "ἆρα",
+    "headword": "ἆρα",
+    "searchGreek": "αρα",
+    "translit": "ara",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(ἆρ’), yoksa, acaba (soru cümlelerinde endişe, merak gibi duyguları ifade eder.)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_023_αργοσ",
+    "greek": "ἀργός, -όν",
+    "headword": "ἀργός",
+    "searchGreek": "αργοσ",
+    "translit": "argos",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "(ἀ-εργος), tembel, işsiz, çalışmayan, aylak",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_024_αροτρον[α]",
+    "greek": "ἄροτρον [ᾰ], τό",
+    "headword": "ἄροτρον [ᾰ]",
+    "searchGreek": "αροτρον [α]",
+    "translit": "arotron",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "saban",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_025_αροω",
+    "greek": "ἀρόω",
+    "headword": "ἀρόω",
+    "searchGreek": "αροω",
+    "translit": "aroō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "toprağı sürüyorum, işliyorum; tohum atıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_026_αστυ",
+    "greek": "ἄστυ, τό",
+    "headword": "ἄστυ",
+    "searchGreek": "αστυ",
+    "translit": "asty",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "kent merkezi (polis’in merkezi), kent (taşranın [ἀγρός] karşıtı)",
+    "orangeNoteTr": "→ gen. sing. τοῦ ἄστεως",
+    "etymology": null,
+    "pdfColor": "mixed",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_027_αυθισ",
+    "greek": "αὖθις",
+    "headword": "αὖθις",
+    "searchGreek": "αυθισ",
+    "translit": "authis",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), yeniden, tekrar, bir daha",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_028_αυτοσ",
+    "greek": "αὐτός, αὐτή, αὐτό",
+    "headword": "αὐτός",
+    "searchGreek": "αυτοσ",
+    "translit": "autos",
+    "article": null,
+    "pos": "zamir",
+    "meaningTr": "(nom. hâli dışında 3. kişi işaret zamiri olarak kullanılır) o → acc. sing. αὐτόν (masc.), αὐτήν (fem.), αὐτό (neut.), onu",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_029_αυτουργοσ",
+    "greek": "αὐτουργός, ὁ",
+    "headword": "αὐτουργός",
+    "searchGreek": "αυτουργοσ",
+    "translit": "autourgos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "(toprağını kendisi işleyen) çiftçi",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "w_030_βαδιζω",
+    "greek": "βαδίζω",
+    "headword": "βαδίζω",
+    "searchGreek": "βαδιζω",
+    "translit": "badizō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yürüyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "w_031_βαινω",
+    "greek": "βαίνω",
+    "headword": "βαίνω",
+    "searchGreek": "βαινω",
+    "translit": "bainō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yürüyorum, gidiyorum, geliyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "w_032_βιοσ",
+    "greek": "βίος, ὁ",
+    "headword": "βίος",
+    "searchGreek": "βιοσ",
+    "translit": "bios",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "yaşam, hayat",
+    "orangeNoteTr": null,
+    "etymology": "biyoloji (βίος + λόγος)",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "w_033_βλεπω",
+    "greek": "βλέπω",
+    "headword": "βλέπω",
+    "searchGreek": "βλεπω",
+    "translit": "blepō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "c. acc. -e bakıyorum, seyrediyorum; görüyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "w_034_βραδεωσ",
+    "greek": "βραδέως",
+    "headword": "βραδέως",
+    "searchGreek": "βραδεωσ",
+    "translit": "bradeōs",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), yavaşça, ağır ağır",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "w_035_βουσ",
+    "greek": "βοῦς, ὁ",
+    "headword": "βοῦς",
+    "searchGreek": "βουσ",
+    "translit": "bous",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "öküz",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "w_036_γαρ",
+    "greek": "γάρ",
+    "headword": "γάρ",
+    "searchGreek": "γαρ",
+    "translit": "gar",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(postpos.), çünkü",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "γ"
+  },
+  {
+    "id": "w_037_γεωργεω",
+    "greek": "γεωργέω",
+    "headword": "γεωργέω",
+    "searchGreek": "γεωργεω",
+    "translit": "geōrgeō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "toprağı işliyorum, çiftçilik yapıyorum.",
+    "orangeNoteTr": null,
+    "etymology": "γῆ (toprak) + ἔργον (iş) → Georgios",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "γ"
+  },
+  {
+    "id": "w_038_γη",
+    "greek": "γῆ, ἡ",
+    "headword": "γῆ",
+    "searchGreek": "γη",
+    "translit": "gē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "(yalnız tekil çekimli), toprak, kara, yer, yeryüzü",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "γ"
+  },
+  {
+    "id": "w_039_γυνη",
+    "greek": "γυνή, ἡ",
+    "headword": "γυνή",
+    "searchGreek": "γυνη",
+    "translit": "gynē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "(→ ὦ γύναι → αἱ γυναῖκες → τὰς γυναῖκας), kadın; karı, eş",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "γ"
+  },
+  {
+    "id": "w_040_δε",
+    "greek": "δέ",
+    "headword": "δέ",
+    "searchGreek": "δε",
+    "translit": "de",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(postpos.), oysa, ise, öte yandan; de, da, dahi",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_041_δειπνεω",
+    "greek": "δειπνέω",
+    "headword": "δειπνέω",
+    "searchGreek": "δειπνεω",
+    "translit": "deipneō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yemek yiyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_042_δειπνον",
+    "greek": "δεῖπνον, τό",
+    "headword": "δεῖπνον",
+    "searchGreek": "δειπνον",
+    "translit": "deipnon",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "yemek; günün ana yemeği (bazen “kahvaltı”, bazen “öğlen yemeği”, bazen de “akşam yemeği” anlamına gelebilir.)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_043_δενδρον",
+    "greek": "δένδρον, τό",
+    "headword": "δένδρον",
+    "searchGreek": "δενδρον",
+    "translit": "dendron",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "ağaç",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_044_δεσποτησ",
+    "greek": "δεσπότης, ὁ",
+    "headword": "δεσπότης",
+    "searchGreek": "δεσποτησ",
+    "translit": "despotēs",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "ev sahibi, efendi; mutlak egemen, despot",
+    "orangeNoteTr": null,
+    "etymology": "despot",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_045_δευρο",
+    "greek": "δεῦρο",
+    "headword": "δεῦρο",
+    "searchGreek": "δευρο",
+    "translit": "deuro",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), (yer için) buraya, buraya doğru, buraya kadar",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_046_διονυσια",
+    "greek": "Διονύσια, τά",
+    "headword": "Διονύσια",
+    "searchGreek": "διονυσια",
+    "translit": "Dionysia",
+    "article": "τά",
+    "pos": "ozel_isim",
+    "meaningTr": "Dionysia, Dionysos bayramı (şenliği/festivali) → τὰ Διονύσια ποιῶ, Dionysos festivalini kutluyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_047_δουλοσ",
+    "greek": "δοῦλος, ὁ",
+    "headword": "δοῦλος",
+    "searchGreek": "δουλοσ",
+    "translit": "doulos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "köle, tutsak",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_048_δραμα",
+    "greek": "δρᾶμα, τό",
+    "headword": "δρᾶμα",
+    "searchGreek": "δραμα",
+    "translit": "drama",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "dram, tiyatro oyunu",
+    "orangeNoteTr": null,
+    "etymology": "dram, tiyatro",
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_049_δυνατοσ",
+    "greek": "δυνατός, -ή, -όν",
+    "headword": "δυνατός",
+    "searchGreek": "δυνατοσ",
+    "translit": "dynatos",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "ya da δυνατός, -όν, mümkün, olanaklı → c. inf. δυνατόν ἐστι, mümkündür, olanaklıdır.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "w_050_εγω",
+    "greek": "ἐγώ",
+    "headword": "ἐγώ",
+    "searchGreek": "εγω",
+    "translit": "egō",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "(nominativus), ben",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_051_εθελω",
+    "greek": "ἐθέλω",
+    "headword": "ἐθέλω",
+    "searchGreek": "εθελω",
+    "translit": "ethelō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "cum infinitivo, -mek istiyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_052_ειμη",
+    "greek": "εἰ μή",
+    "headword": "εἰ μή",
+    "searchGreek": "ει μη",
+    "translit": "ei mē",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "-medikçe",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_053_ειμι",
+    "greek": "εἰμί",
+    "headword": "εἰμί",
+    "searchGreek": "ειμι",
+    "translit": "eimi",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(enkl.), varım; olurum, oluyorum; -im.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_054_εισ",
+    "greek": "εἰς",
+    "headword": "εἰς",
+    "searchGreek": "εισ",
+    "translit": "eis",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(praep.), c. acc. (yön) -e, -e doğru, içine (Lat. in, c. acc.); (yer) yakınında",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_055_εισαγω",
+    "greek": "εἰσ-άγω",
+    "headword": "εἰσ-άγω",
+    "searchGreek": "εισ-αγω",
+    "translit": "eisagō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "içeri getiriyorum, içeri götürüyorum; içeri alıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_056_εκ",
+    "greek": "ἐκ",
+    "headword": "ἐκ",
+    "searchGreek": "εκ",
+    "translit": "ek",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(ünlüden önce ἐξ) (praep. c. gen.) (Lat. ex, c. abl.), (yer) -den, -den dışarı, -in dışına",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_057_εκβαινω",
+    "greek": "ἐκ-βαίνω",
+    "headword": "ἐκ-βαίνω",
+    "searchGreek": "εκ-βαινω",
+    "translit": "ekbainō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "dışarı çıkıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_058_ελαυνω",
+    "greek": "ἐλαύνω",
+    "headword": "ἐλαύνω",
+    "searchGreek": "ελαυνω",
+    "translit": "elaunō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "ileri itiyorum, sürüyorum, götürüyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_059_ελκω",
+    "greek": "ἕλκω",
+    "headword": "ἕλκω",
+    "searchGreek": "ελκω",
+    "translit": "helkō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "çekiyorum, sürüklüyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_060_ελευθεροσ",
+    "greek": "ἐλεύθερος",
+    "headword": "ἐλεύθερος",
+    "searchGreek": "ελευθεροσ",
+    "translit": "eleutheros",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "(adiectivus), özgür, bağımsız",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_061_ελθε",
+    "greek": "ἐλθέ",
+    "headword": "ἐλθέ",
+    "searchGreek": "ελθε",
+    "translit": "elthe",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "“gel!”",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_063_εμποδιζω",
+    "greek": "ἐμποδίζω",
+    "headword": "ἐμποδίζω",
+    "searchGreek": "εμποδιζω",
+    "translit": "empodizō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(Lat. impedīre), engelliyorum.",
+    "orangeNoteTr": null,
+    "etymology": "Lat. impedīre (ayağa dolanmak)",
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_064_εν",
+    "greek": "ἐν",
+    "headword": "ἐν",
+    "searchGreek": "εν",
+    "translit": "en",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(praep. c. dat.) (Lat. in c. abl.), (yer) -de, içinde, arasında",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_065_εντουτω",
+    "greek": "ἐν τούτῳ",
+    "headword": "ἐν τούτῳ",
+    "searchGreek": "εν τουτω",
+    "translit": "en toutō",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "bu sırada",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_066_ενω",
+    "greek": "ἐν ᾧ",
+    "headword": "ἐν ᾧ",
+    "searchGreek": "εν ω",
+    "translit": "en ō",
+    "article": null,
+    "pos": "baglac",
+    "meaningTr": "(coniunctio temporalis), iken, sırasında",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_067_εορτη",
+    "greek": "ἑορτή, ἡ",
+    "headword": "ἑορτή",
+    "searchGreek": "εορτη",
+    "translit": "heortē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "bayram, şenlik, festival (krş. yortu) → ἑορτὴν ποιῶ, bayram kutluyorum.",
+    "orangeNoteTr": null,
+    "etymology": "Türkçe \"yortu\" buradan gelir",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_068_επαιρω",
+    "greek": "ἐπαίρω",
+    "headword": "ἐπαίρω",
+    "searchGreek": "επαιρω",
+    "translit": "epairō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yukarı kaldırıyorum, yükseltiyorum.",
+    "orangeNoteTr": "→ ἐπαίρει ἑαυτόν (ayağa kalkıyor) · ἔπαιρε σεαυτόν (kalk!)",
+    "etymology": null,
+    "pdfColor": "mixed",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_069_επειτα",
+    "greek": "ἔπειτα",
+    "headword": "ἔπειτα",
+    "searchGreek": "επειτα",
+    "translit": "epeita",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), sonra",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_070_επει",
+    "greek": "ἐπεί",
+    "headword": "ἐπεί",
+    "searchGreek": "επει",
+    "translit": "epei",
+    "article": null,
+    "pos": "baglac",
+    "meaningTr": "(coniunctio temporalis), -diği zaman, -diği sırada",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_071_ερμα",
+    "greek": "ἕρμα, τό",
+    "headword": "ἕρμα",
+    "searchGreek": "ερμα",
+    "translit": "herma",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "taş yığını",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_072_ετι",
+    "greek": "ἔτι",
+    "headword": "ἔτι",
+    "searchGreek": "ετι",
+    "translit": "eti",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), henüz, hâlâ (Lat. et)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_073_εχω",
+    "greek": "ἔχω",
+    "headword": "ἔχω",
+    "searchGreek": "εχω",
+    "translit": "ekhō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "c. acc. (-e) sahibim; tutuyorum. → ἐν νῷ ἔχω, cum infinitivo, (-meye) niyetliyim, tasarlıyorum, planlıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "w_074_ζευσ",
+    "greek": "Ζεύς, ὁ",
+    "headword": "Ζεύς",
+    "searchGreek": "ζευσ",
+    "translit": "Zeus",
+    "article": "ὁ",
+    "pos": "ozel_isim",
+    "meaningTr": "Zeus → voc. ὦ Zεῦ",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ζ"
+  },
+  {
+    "id": "w_075_ηδη",
+    "greek": "ἤδη",
+    "headword": "ἤδη",
+    "searchGreek": "ηδη",
+    "translit": "ēdē",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), (geçmiş) çoktan, daha önce, şimdiye kadar, henüz; (an) şimdi, şu anda, şimdiden; (gelecek) artık, bundan sonra",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      4
+    ],
+    "textIds": [],
+    "letter": "η"
+  },
+  {
+    "id": "w_076_ηκω",
+    "greek": "ἥκω",
+    "headword": "ἥκω",
+    "searchGreek": "ηκω",
+    "translit": "hēkō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "geliyorum, gidiyorum, varıyorum, ulaşıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "η"
+  },
+  {
+    "id": "w_077_ηλιοσ",
+    "greek": "ἥλιος, ὁ",
+    "headword": "ἥλιος",
+    "searchGreek": "ηλιοσ",
+    "translit": "hēlios",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "güneş",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "η"
+  },
+  {
+    "id": "w_078_ημερα",
+    "greek": "ἡμέρᾱ, ἡ",
+    "headword": "ἡμέρᾱ",
+    "searchGreek": "ημερα",
+    "translit": "hēmera",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "gün, gündüz",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "η"
+  },
+  {
+    "id": "w_079_ησυχαζω",
+    "greek": "ἡσυχάζω",
+    "headword": "ἡσυχάζω",
+    "searchGreek": "ησυχαζω",
+    "translit": "hēsykhazō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "dinleniyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "η"
+  },
+  {
+    "id": "w_080_θεοσ",
+    "greek": "θεός, ὁ",
+    "headword": "θεός",
+    "searchGreek": "θεοσ",
+    "translit": "theos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "tanrı",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      4
+    ],
+    "textIds": [],
+    "letter": "θ"
+  },
+  {
+    "id": "w_081_θεωρεω",
+    "greek": "θεωρέω",
+    "headword": "θεωρέω",
+    "searchGreek": "θεωρεω",
+    "translit": "theōreō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "seyrediyorum, izliyorum; dikkatle bakıyorum, inceliyorum.",
+    "orangeNoteTr": null,
+    "etymology": "teori, tiyatro (θέατρον)",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "θ"
+  },
+  {
+    "id": "w_082_θραυω",
+    "greek": "θραύω",
+    "headword": "θραύω",
+    "searchGreek": "θραυω",
+    "translit": "thrauō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "kırıyorum. (Krş. τὸ τραῦμα, darbe, yara)",
+    "orangeNoteTr": null,
+    "etymology": "τὸ τραῦμα → \"travma\" (darbe, yara)",
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "θ"
+  },
+  {
+    "id": "w_083_θυγατηρ",
+    "greek": "θυγάτηρ, ἡ",
+    "headword": "θυγάτηρ",
+    "searchGreek": "θυγατηρ",
+    "translit": "thygatēr",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "(ὦ θύγατερ), kız çocuk, birinin kızı (Lat. filia; İng. daughter)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "θ"
+  },
+  {
+    "id": "w_084_ιδου",
+    "greek": "ἰδού",
+    "headword": "ἰδού",
+    "searchGreek": "ιδου",
+    "translit": "idou",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "bak!",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ι"
+  },
+  {
+    "id": "w_085_ικανοσ",
+    "greek": "ἱκανός",
+    "headword": "ἱκανός",
+    "searchGreek": "ικανοσ",
+    "translit": "hikanos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "(adiectivus), yeterli",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "ι"
+  },
+  {
+    "id": "w_086_ιπποσ",
+    "greek": "ἵππος, ὁ",
+    "headword": "ἵππος",
+    "searchGreek": "ιπποσ",
+    "translit": "hippos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "at",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ι"
+  },
+  {
+    "id": "w_087_ισχυροσ",
+    "greek": "ἰσχυρός",
+    "headword": "ἰσχυρός",
+    "searchGreek": "ισχυροσ",
+    "translit": "iskhyros",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "(adiectivus), güçlü, kuvvetli; sağlam",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      5
+    ],
+    "textIds": [],
+    "letter": "ι"
+  },
+  {
+    "id": "w_088_καθευδω",
+    "greek": "καθεύδω",
+    "headword": "καθεύδω",
+    "searchGreek": "καθευδω",
+    "translit": "katheudō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "uyuyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_089_καθιζω",
+    "greek": "καθίζω",
+    "headword": "καθίζω",
+    "searchGreek": "καθιζω",
+    "translit": "kathizō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "oturuyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_090_καλεω",
+    "greek": "καλέω",
+    "headword": "καλέω",
+    "searchGreek": "καλεω",
+    "translit": "kaleō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "çağırıyorum, sesleniyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_091_και",
+    "greek": "καί",
+    "headword": "καί",
+    "searchGreek": "και",
+    "translit": "kai",
+    "article": null,
+    "pos": "baglac",
+    "meaningTr": "(coni.) ve; (adv.) de, da, dahi, hatta, bile; καὶ... καί, hem... hem de: καὶ οἱ δοῦλοι καὶ οἱ πολῖται, “hem köleler hem de yurttaşlar” / “köleler de yurttaşlar da”",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_092_καιροσ",
+    "greek": "καιρός, ὁ",
+    "headword": "καιρός",
+    "searchGreek": "καιροσ",
+    "translit": "kairos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "uygun zaman, doğru zaman, fırsat → καιρός ἐστι(ν) (impers.), cum infinitivo, -mek için doğru/uygun bir zamandır.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_093_κακοσ",
+    "greek": "κακός, κακή, κακόν",
+    "headword": "κακός",
+    "searchGreek": "κακοσ",
+    "translit": "kakos",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "kötü; çirkin",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_094_καλοσ",
+    "greek": "καλός, καλή, καλόν",
+    "headword": "καλός",
+    "searchGreek": "καλοσ",
+    "translit": "kalos",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "güzel; iyi",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_095_καμνω",
+    "greek": "κάμνω",
+    "headword": "κάμνω",
+    "searchGreek": "καμνω",
+    "translit": "kamnō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yoruluyorum, tükeniyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_096_καταβαλλω",
+    "greek": "κατα-βάλλω",
+    "headword": "κατα-βάλλω",
+    "searchGreek": "κατα-βαλλω",
+    "translit": "kataballō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "düşürüyorum, deviriyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_097_καταδυνω",
+    "greek": "κατα-δύνω",
+    "headword": "κατα-δύνω",
+    "searchGreek": "κατα-δυνω",
+    "translit": "katadynō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "intr. batıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_098_καταρατοσ",
+    "greek": "κατ-άρᾱτος, -ον",
+    "headword": "κατ-άρᾱτος",
+    "searchGreek": "κατ-αρατοσ",
+    "translit": "kataratos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "lanetli",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      5
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_099_κατατριβω",
+    "greek": "κατατρίβω",
+    "headword": "κατατρίβω",
+    "searchGreek": "κατατριβω",
+    "translit": "katatribō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yoruyorum, bitkin düşürüyorum, güçsüz bırakıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_100_κεντεω",
+    "greek": "κεντέω",
+    "headword": "κεντέω",
+    "searchGreek": "κεντεω",
+    "translit": "kenteō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "üvendireyle dürtüyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_101_κεντρον",
+    "greek": "κέντρον, τὸ",
+    "headword": "κέντρον",
+    "searchGreek": "κεντρον",
+    "translit": "kentron",
+    "article": "τὸ",
+    "pos": "isim",
+    "meaningTr": "üvendire (öküzleri yürütmek için kullanılan, ucuna sivri demir çivi çakılmış uzun değnek)",
+    "orangeNoteTr": null,
+    "etymology": "merkez (Lat. centrum)",
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_102_κληροσ",
+    "greek": "κλῆρος, ὁ",
+    "headword": "κλῆρος",
+    "searchGreek": "κληροσ",
+    "translit": "klēros",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "çiftlik, arazi",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_103_κορη",
+    "greek": "κόρη, ἡ",
+    "headword": "κόρη",
+    "searchGreek": "κορη",
+    "translit": "korē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "genç kız (Lat. puella)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_104_κρηνη",
+    "greek": "κρήνη, ἡ",
+    "headword": "κρήνη",
+    "searchGreek": "κρηνη",
+    "translit": "krēnē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "kaynak, pınar, çeşme",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "w_105_λαμβανω",
+    "greek": "λαμβάνω",
+    "headword": "λαμβάνω",
+    "searchGreek": "λαμβανω",
+    "translit": "lambanō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "alıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "w_106_λεγω",
+    "greek": "λέγω",
+    "headword": "λέγω",
+    "searchGreek": "λεγω",
+    "translit": "legō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(birine: dat.; bir şeyi: acc.) söylüyorum, diyorum.",
+    "orangeNoteTr": "ek anlamlar: söz ediyorum, konuşuyorum, anlatıyorum, bildiriyorum",
+    "etymology": null,
+    "pdfColor": "mixed",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "w_107_λειπω",
+    "greek": "λείπω",
+    "headword": "λείπω",
+    "searchGreek": "λειπω",
+    "translit": "leipō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "bırakıyorum, terk ediyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "w_108_λιθοσ",
+    "greek": "λίθος, ὁ",
+    "headword": "λίθος",
+    "searchGreek": "λιθοσ",
+    "translit": "lithos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "taş",
+    "orangeNoteTr": null,
+    "etymology": "monolit, paleolitik",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "w_109_λογοσ",
+    "greek": "λόγος, ὁ",
+    "headword": "λόγος",
+    "searchGreek": "λογοσ",
+    "translit": "logos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "söz, konuşma; konu",
+    "orangeNoteTr": null,
+    "etymology": "mantık, -loji eki (filoloji, psikoloji)",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "w_110_λυω",
+    "greek": "λύω",
+    "headword": "λύω",
+    "searchGreek": "λυω",
+    "translit": "lyō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "çözüyorum, serbest bırakıyorum.",
+    "orangeNoteTr": "ek anlam: (acı, üzüntü, keder) hafifletiyorum, dağıtıyorum",
+    "etymology": null,
+    "pdfColor": "mixed",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "w_111_μακροσ",
+    "greek": "μακρός",
+    "headword": "μακρός",
+    "searchGreek": "μακροσ",
+    "translit": "makros",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "uzun, büyük",
+    "orangeNoteTr": null,
+    "etymology": "makro",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_112_μαλα",
+    "greek": "μάλα",
+    "headword": "μάλα",
+    "searchGreek": "μαλα",
+    "translit": "mala",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), çok → μάλα κάμνει “çok yoruluyor, çok bitkin düşüyor”.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_113_μαλιστα",
+    "greek": "μάλιστα",
+    "headword": "μάλιστα",
+    "searchGreek": "μαλιστα",
+    "translit": "malista",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), en çok, özellikle",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_114_μαστιγιασ",
+    "greek": "μαστῑγίας, ὁ",
+    "headword": "μαστῑγίας",
+    "searchGreek": "μαστιγιασ",
+    "translit": "mastigias",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "kırbaçlık köle, dayaklık herif (krş. ἡ μάστιξ, kırbaç, kamçı)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_115_μεγασ",
+    "greek": "μέγας, μεγάλη, μέγα",
+    "headword": "μέγας",
+    "searchGreek": "μεγασ",
+    "translit": "megas",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "büyük, iri, geniş; uzun; güçlü → accusativus adverbialis : μέγα, (ses) yüksek, avaz avaz",
+    "orangeNoteTr": null,
+    "etymology": "mega",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_116_μελιττα",
+    "greek": "μέλιττα, ἡ",
+    "headword": "μέλιττα",
+    "searchGreek": "μελιττα",
+    "translit": "melitta",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "arı (Attike lehçesinde μέλιττα, Anadolu’da μέλισσα; Malatya’nın adı buradan gelir.)",
+    "orangeNoteTr": null,
+    "etymology": "Malatya adı Anadolu biçimi μέλισσα'dan gelir",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_117_μεν",
+    "greek": "μέν",
+    "headword": "μέν",
+    "searchGreek": "μεν",
+    "translit": "men",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(postpos. adv.), kuşkusuz, gerçekten",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_118_μεν",
+    "greek": "μὲν",
+    "headword": "μὲν",
+    "searchGreek": "μεν",
+    "translit": "men",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "... δέ, kuşkusuz... ise (μέν çoğu zaman çevrilmez.)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_119_μενω",
+    "greek": "μένω",
+    "headword": "μένω",
+    "searchGreek": "μενω",
+    "translit": "menō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "tr. bekliyorum; intr. kalıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_120_μετα",
+    "greek": "μετά",
+    "headword": "μετά",
+    "searchGreek": "μετα",
+    "translit": "meta",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(praep. c. acc.) -den sonra (ünlü önünde μετ’, sert nefes önünde μεθ’)",
+    "orangeNoteTr": "c. gen.: ile birlikte",
+    "etymology": null,
+    "pdfColor": "mixed",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      5
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_121_μη",
+    "greek": "μή",
+    "headword": "μή",
+    "searchGreek": "μη",
+    "translit": "mē",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "-me, değil",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_122_μηκετι",
+    "greek": "μηκέτι",
+    "headword": "μηκέτι",
+    "searchGreek": "μηκετι",
+    "translit": "mēketi",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), (imperativus ve infinitivus ile) bir daha... değil, artık... değil, henüz... değil",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_123_μητηρ",
+    "greek": "μήτηρ, ἡ",
+    "headword": "μήτηρ",
+    "searchGreek": "μητηρ",
+    "translit": "mētēr",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "anne",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_124_μικροσ",
+    "greek": "μικρός",
+    "headword": "μικρός",
+    "searchGreek": "μικροσ",
+    "translit": "mikros",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "kısa, küçük; sıradan, önemsiz",
+    "orangeNoteTr": null,
+    "etymology": "mikro, mikroskop",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_125_μολισ",
+    "greek": "μόλις",
+    "headword": "μόλις",
+    "searchGreek": "μολισ",
+    "translit": "molis",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), güçlükle, zahmetle; zorla, zoraki, gönülsüzce",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "w_126_ναι",
+    "greek": "ναί",
+    "headword": "ναί",
+    "searchGreek": "ναι",
+    "translit": "nai",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "(güçlü bir onay sözcüğü), evet",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ν"
+  },
+  {
+    "id": "w_127_νυν",
+    "greek": "νῦν",
+    "headword": "νῦν",
+    "searchGreek": "νυν",
+    "translit": "nyn",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), şimdi (Lat. nunc)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "ν"
+  },
+  {
+    "id": "w_128_ξενοσ",
+    "greek": "ξένος, ὁ",
+    "headword": "ξένος",
+    "searchGreek": "ξενοσ",
+    "translit": "ksenos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "konuk; ev sahibi;, dost; yabancı",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ξ"
+  },
+  {
+    "id": "w_129_οδοσ",
+    "greek": "ὁδός, ἡ",
+    "headword": "ὁδός",
+    "searchGreek": "οδοσ",
+    "translit": "hodos",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "yol; yolculuk",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_130_οικαδε",
+    "greek": "οἴκαδε",
+    "headword": "οἴκαδε",
+    "searchGreek": "οικαδε",
+    "translit": "oikade",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), eve doğru, eve",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_131_οικεω",
+    "greek": "οἰκέω",
+    "headword": "οἰκέω",
+    "searchGreek": "οικεω",
+    "translit": "oikeō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(evde) yaşıyorum, ikamet ediyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_132_οικοσ",
+    "greek": "οἶκος, ὁ",
+    "headword": "οἶκος",
+    "searchGreek": "οικοσ",
+    "translit": "oikos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "ev, ikametgâh",
+    "orangeNoteTr": null,
+    "etymology": "ekonomi (οἶκος + νόμος), ekoloji",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_133_οιμοι",
+    "greek": "οἴμοι",
+    "headword": "οἴμοι",
+    "searchGreek": "οιμοι",
+    "translit": "oimoi",
+    "article": null,
+    "pos": "unlem",
+    "meaningTr": "(acı, üzüntü; pişmanlık gösteren ünlem): yazık! vah vah!",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_134_οκνεω",
+    "greek": "ὀκνέω",
+    "headword": "ὀκνέω",
+    "searchGreek": "οκνεω",
+    "translit": "okneō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "tembellik ediyorum (krş. ἄοκνος “enerjik”); korkuyorum, çekiniyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_135_ολιγοσ",
+    "greek": "ὀλίγος",
+    "headword": "ὀλίγος",
+    "searchGreek": "ολιγοσ",
+    "translit": "oligos",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "az, az sayıda, birkaç (πολύς’ün karşıtı)",
+    "orangeNoteTr": null,
+    "etymology": "oligarşi (ὀλίγος + ἀρχή)",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      5
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_136_ου",
+    "greek": "οὐ",
+    "headword": "οὐ",
+    "searchGreek": "ου",
+    "translit": "ou",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(ünlüden önce οὐκ, spiritus asper’den önce οὐχ), -me, değil",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_137_ουκετι",
+    "greek": "οὐκέτι",
+    "headword": "οὐκέτι",
+    "searchGreek": "ουκετι",
+    "translit": "ouketi",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), (indicativus ile) bir daha... değil, artık... değil, henüz... değil",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_138_ουν",
+    "greek": "οὖν",
+    "headword": "οὖν",
+    "searchGreek": "ουν",
+    "translit": "oun",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(postpos. adv.), bu yüzden, bunun üzerine",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_139_ουτω",
+    "greek": "οὕτω",
+    "headword": "οὕτω",
+    "searchGreek": "ουτω",
+    "translit": "houtō",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(ünlüden önce οὕτως) (adv.), bu şekilde, öyle, böyle, o kadar",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "w_140_παιδεια",
+    "greek": "παιδεία, ἡ",
+    "headword": "παιδεία",
+    "searchGreek": "παιδεια",
+    "translit": "paideia",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "eğitim",
+    "orangeNoteTr": null,
+    "etymology": "pedagoji",
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_141_παιδευω",
+    "greek": "παιδεύω",
+    "headword": "παιδεύω",
+    "searchGreek": "παιδευω",
+    "translit": "paideuō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "eğitiyorum, (çocuk, vb.) yetiştiriyorum, (at, vb.) terbiye ediyorum; çift acc. ile, (birine bir şey) öğretiyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_142_παρα",
+    "greek": "παρά",
+    "headword": "παρά",
+    "searchGreek": "παρα",
+    "translit": "para",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(ünlü önünde παρ᾽) (praep.), c. gen. (ayrılma) -den, yanından; c. dat. (yer) -de, yanında, evinde; c. acc. (yön) -e doğru, yanına, yakınına; -e karşı, aykırı: παρὰ τὸν νόμον, yasaya aykırı",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_143_παρειμι",
+    "greek": "πάρ-ειμι",
+    "headword": "πάρ-ειμι",
+    "searchGreek": "παρ-ειμι",
+    "translit": "pareimi",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(παρά + εἰμί), c. dat. yanındayım, hazır bulunuyorum (-εἰμί ile bileşik sözcükler enklik değildir).",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_144_παρεχω",
+    "greek": "παρ-έχω",
+    "headword": "παρ-έχω",
+    "searchGreek": "παρ-εχω",
+    "translit": "parekhō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "sağlıyorum, veriyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_145_πατηρ",
+    "greek": "πατήρ, ὁ",
+    "headword": "πατήρ",
+    "searchGreek": "πατηρ",
+    "translit": "patēr",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "baba → acc. τὸν πατέρα → voc. ὦ πάτερ",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_146_πειθω",
+    "greek": "πείθω",
+    "headword": "πείθω",
+    "searchGreek": "πειθω",
+    "translit": "peithō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "ikna ediyorum, inandırıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_147_πιπτω",
+    "greek": "πίπτω",
+    "headword": "πίπτω",
+    "searchGreek": "πιπτω",
+    "translit": "piptō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "düşüyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_148_πληθυνω",
+    "greek": "πληθύνω",
+    "headword": "πληθύνω",
+    "searchGreek": "πληθυνω",
+    "translit": "plēthynō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "artırıyorum, çoğaltıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_149_πληροω",
+    "greek": "πληρόω",
+    "headword": "πληρόω",
+    "searchGreek": "πληροω",
+    "translit": "plēroō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "dolduruyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_150_ποιεω",
+    "greek": "ποιέω",
+    "headword": "ποιέω",
+    "searchGreek": "ποιεω",
+    "translit": "poieō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yapıyorum, ediyorum; yaratıyorum, üretiyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_151_πολλακισ",
+    "greek": "πολλάκις",
+    "headword": "πολλάκις",
+    "searchGreek": "πολλακισ",
+    "translit": "pollakis",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), sık sık, çoğu zaman",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_152_πολυσ",
+    "greek": "πολύς, πολλή, πολύ",
+    "headword": "πολύς",
+    "searchGreek": "πολυσ",
+    "translit": "polys",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "(pl. πολλοί, -αί, -ά), çok, birçok, sayıca çok, kalabalık; (yer) büyük, geniş; (zaman) uzun. Sayılamaz isimlerle tekil, sayılabilir isimlerle çoğul olarak kullanılır: πολὺν χρόνον, uzun zamandır; articulus ile: οἱ πολλοί, birçok kişi, çoğu insan, çoğunluk (avam); acc. adv.: πολύ, çok",
+    "orangeNoteTr": null,
+    "etymology": "poli-, poliglot",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_153_πονεω",
+    "greek": "πονέω",
+    "headword": "πονέω",
+    "searchGreek": "πονεω",
+    "translit": "poneō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "çalışıyorum, iş görüyorum, çaba gösteriyorum, emek veriyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_154_πονοσ",
+    "greek": "πόνος, ὁ",
+    "headword": "πόνος",
+    "searchGreek": "πονοσ",
+    "translit": "ponos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "emek, çaba; yorucu iş; zahmet, yorgunluk; (fiziksel ya da ruhsal) dert, sıkıntı, acı",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_155_προσ",
+    "greek": "πρός",
+    "headword": "πρός",
+    "searchGreek": "προσ",
+    "translit": "pros",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(praep.), c. dat. (yer) -de, yanında, yakınında; c. acc. (yön ya da zaman) -e, -e doğru",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_156_προσχωρεω",
+    "greek": "προσ-χωρέω",
+    "headword": "προσ-χωρέω",
+    "searchGreek": "προσ-χωρεω",
+    "translit": "proskhōreō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "c. dat. -e doğru yaklaşıyorum, ilerliyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_157_πρω",
+    "greek": "πρῴ",
+    "headword": "πρῴ",
+    "searchGreek": "πρω",
+    "translit": "prō",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), seher vakti, şafak vakti",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_158_πρωτοσ",
+    "greek": "πρῶτος, -η, -ον",
+    "headword": "πρῶτος",
+    "searchGreek": "πρωτοσ",
+    "translit": "prōtos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "en öndeki, ilk, birinci → accusativus adverbialis : πρῶτον, ilk olarak, ilkin, ilk önce",
+    "orangeNoteTr": null,
+    "etymology": "prototip, proton",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_159_πταιω",
+    "greek": "πταίω",
+    "headword": "πταίω",
+    "searchGreek": "πταιω",
+    "translit": "ptaiō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "tr. tökezletiyorum; intr. tökezliyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "w_160_ραδιοσ",
+    "greek": "ῥᾴδιος, -α, -ον",
+    "headword": "ῥᾴδιος",
+    "searchGreek": "ραδιοσ",
+    "translit": "rhadios",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "kolay → ῥᾴδιόν ἐστι (impers.), c. inf., -mek kolaydır.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ρ"
+  },
+  {
+    "id": "w_161_ραψωδοσ",
+    "greek": "ῥαψῳδός, ὁ",
+    "headword": "ῥαψῳδός",
+    "searchGreek": "ραψωδοσ",
+    "translit": "rhapsōdos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "epik şiirleri icra eden ozan",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ρ"
+  },
+  {
+    "id": "w_162_σιτοσ",
+    "greek": "σῖτος, ὁ",
+    "headword": "σῖτος",
+    "searchGreek": "σιτοσ",
+    "translit": "sitos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "erzak, besin, yiyecek; buğday, un, ekmek",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_163_σκαιοσ",
+    "greek": "σκαιός, -ά, -όν",
+    "headword": "σκαιός",
+    "searchGreek": "σκαιοσ",
+    "translit": "skaios",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "sakar, beceriksiz",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_164_σκαπτω",
+    "greek": "σκάπτω",
+    "headword": "σκάπτω",
+    "searchGreek": "σκαπτω",
+    "translit": "skaptō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "toprağı kazıyorum, belliyorum, çapalıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_165_σοφοσ",
+    "greek": "σοφός",
+    "headword": "σοφός",
+    "searchGreek": "σοφοσ",
+    "translit": "sophos",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "bilgece, bilge, bilgili",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_166_σπανιωσ",
+    "greek": "σπανίως",
+    "headword": "σπανίως",
+    "searchGreek": "σπανιωσ",
+    "translit": "spaniōs",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), nadiren, ara sıra",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_167_σπειρω",
+    "greek": "σπείρω",
+    "headword": "σπείρω",
+    "searchGreek": "σπειρω",
+    "translit": "speirō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "tohum saçıyorum (toprağa) ekiyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_168_σπερμα",
+    "greek": "σπέρμα, τό",
+    "headword": "σπέρμα",
+    "searchGreek": "σπερμα",
+    "translit": "sperma",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "tohum",
+    "orangeNoteTr": null,
+    "etymology": "sperm, tohum",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_169_σπευδω",
+    "greek": "σπεύδω",
+    "headword": "σπεύδω",
+    "searchGreek": "σπευδω",
+    "translit": "speudō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "tr. acele ettiriyorum; intr. acele ediyorum, aceleyle (hızla) gidiyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_170_στεναζω",
+    "greek": "στενάζω",
+    "headword": "στενάζω",
+    "searchGreek": "στεναζω",
+    "translit": "stenazō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "şikâyet ediyorum, yakınıyorum, sızlanıyorum; ağlıyorum, inliyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_171_συ",
+    "greek": "σύ",
+    "headword": "σύ",
+    "searchGreek": "συ",
+    "translit": "sy",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "sen (Lat. tu)",
+    "orangeNoteTr": "çekim formları: σοῦ (enkl. σου), σοί (enkl. σοι), σέ (enkl. σε)",
+    "etymology": null,
+    "pdfColor": "mixed",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_172_συλλαμβανω",
+    "greek": "συλ-λαμβάνω",
+    "headword": "συλ-λαμβάνω",
+    "searchGreek": "συλ-λαμβανω",
+    "translit": "syllambanō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(σύν+λαμβάνω), yardım ediyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "w_173_ταχεωσ",
+    "greek": "ταχέως",
+    "headword": "ταχέως",
+    "searchGreek": "ταχεωσ",
+    "translit": "takheōs",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), hızla, çabucak, çevik bir biçimde",
+    "orangeNoteTr": null,
+    "etymology": "takometre (τάχος)",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "τ"
+  },
+  {
+    "id": "w_174_τε",
+    "greek": "τέ",
+    "headword": "τέ",
+    "searchGreek": "τε",
+    "translit": "te",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(postpos. enkl.), ve, de, da, dahi (bağlandığı sözcükten sonra gelir). τε... καί / τε... τε, hem – hem de: oἵ τε δοῦλοι καὶ οἱ πολῖται / oἵ τε δοῦλοι oἵ τε πολῖται, “hem köleler hem de yurttaşlar” / “köleler de yurttaşlar da”",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "τ"
+  },
+  {
+    "id": "w_175_τελοσ",
+    "greek": "τέλος",
+    "headword": "τέλος",
+    "searchGreek": "τελοσ",
+    "translit": "telos",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), sonunda, nihayet",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      3,
+      5
+    ],
+    "textIds": [],
+    "letter": "τ"
+  },
+  {
+    "id": "w_176_τισ",
+    "greek": "τίς, τί",
+    "headword": "τίς",
+    "searchGreek": "τισ",
+    "translit": "tis",
+    "article": null,
+    "pos": "zamir",
+    "meaningTr": "(pronomen interrogativum “soru zamiri”) “kim?”, “ne?” → neut. τί (adverbium interrogativum “soru zarfı”) “neden?”",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "τ"
+  },
+  {
+    "id": "w_177_τοσουτοσ",
+    "greek": "τοσοῦτος, τοσαύτη, τοσοῦτο(ν)",
+    "headword": "τοσοῦτος",
+    "searchGreek": "τοσουτοσ",
+    "translit": "tosoutos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "(Lat. tantus, -a, -um), öyle, o kadar; (nicelik bakımından) o kadar bü-yük, o kadar çok, o kadar iri, o kadar geniş, o kadar uzun, vb.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "τ"
+  },
+  {
+    "id": "w_178_υδρια",
+    "greek": "ὑδρίᾱ, ἡ",
+    "headword": "ὑδρίᾱ",
+    "searchGreek": "υδρια",
+    "translit": "hydria",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "su kabı, testi",
+    "orangeNoteTr": null,
+    "etymology": "hidro- (ὕδωρ = su)",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "υ"
+  },
+  {
+    "id": "w_179_υιοσ",
+    "greek": "υἱός, ὁ",
+    "headword": "υἱός",
+    "searchGreek": "υιοσ",
+    "translit": "hyios",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "oğul (Lat. filius; İng. son)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "υ"
+  },
+  {
+    "id": "w_180_υπνοσ",
+    "greek": "ὕπνος, ὁ",
+    "headword": "ὕπνος",
+    "searchGreek": "υπνοσ",
+    "translit": "hypnos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "uyku",
+    "orangeNoteTr": null,
+    "etymology": "hipnoz",
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "υ"
+  },
+  {
+    "id": "w_181_υπο",
+    "greek": "ὑπό",
+    "headword": "ὑπό",
+    "searchGreek": "υπο",
+    "translit": "hypo",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "(ünlü önünde ὑπ’; spiritus asper önünde ὑφ᾽) (praep. c. dat.), (yer) altında: ὑπὸ τῷ δένδρῳ, ağacın altında",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "υ"
+  },
+  {
+    "id": "w_182_υστεραιοσ",
+    "greek": "ὑστεραῖος, -ᾱ, -ον",
+    "headword": "ὑστεραῖος",
+    "searchGreek": "υστεραιοσ",
+    "translit": "hysteraios",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "sonraki, ertesi → dativus temporis : τῇ ὑστεραίᾳ (ἡμέρᾳ), ertesi gün",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "υ"
+  },
+  {
+    "id": "w_183_φερω",
+    "greek": "φέρω",
+    "headword": "φέρω",
+    "searchGreek": "φερω",
+    "translit": "pherō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "taşıyorum, getiriyorum, götürüyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "w_184_φημι",
+    "greek": "φημί",
+    "headword": "φημί",
+    "searchGreek": "φημι",
+    "translit": "phēmi",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(postpos. enkl.), söylüyorum, diyorum. → 3. sg. φησί(ν)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "w_185_φιλεω",
+    "greek": "φιλέω",
+    "headword": "φιλέω",
+    "searchGreek": "φιλεω",
+    "translit": "phileō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "seviyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "w_186_φιλοσ",
+    "greek": "φίλος, -η, -ον",
+    "headword": "φίλος",
+    "searchGreek": "φιλοσ",
+    "translit": "philos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "dost; hoş, hoşa giden, sevgi duyulan, sevgili → ὁ φίλος / ἡ φίλη, (erkek/kız) arkadaş, dost → τὸ φίλον, hoşa giden şey",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      4
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "w_188_φιλοσοφια",
+    "greek": "φιλοσοφία, ἡ",
+    "headword": "φιλοσοφία",
+    "searchGreek": "φιλοσοφια",
+    "translit": "philosophia",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "felsefe (< φίλος+σοφία, bilgiye ulaşma aşkı)",
+    "orangeNoteTr": null,
+    "etymology": "φίλος + σοφία (bilgelik sevgisi)",
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "w_189_φιλοσοφοσ",
+    "greek": "φιλόσοφος, ὁ",
+    "headword": "φιλόσοφος",
+    "searchGreek": "φιλοσοφοσ",
+    "translit": "philosophos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "filozof, düşünür",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "w_190_φλεγω",
+    "greek": "φλέγω",
+    "headword": "φλέγω",
+    "searchGreek": "φλεγω",
+    "translit": "phlegō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yakıyorum, kavuruyorum; parlıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "w_191_φλυαρεω",
+    "greek": "φλυαρέω",
+    "headword": "φλυαρέω",
+    "searchGreek": "φλυαρεω",
+    "translit": "phlyareō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "boş konuşuyorum, saçmalıyorum.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "w_192_χαιρω",
+    "greek": "χαίρω",
+    "headword": "χαίρω",
+    "searchGreek": "χαιρω",
+    "translit": "khairō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "c. dat., -den hoşlanıyorum, zevk alıyorum; seviniyorum; düşkünüm. → χαῖρε (sg.) / χαίρετε (pl.), selam sana/size: χαῖρε σύ “selam sana!”; χαίρετε, ὦ φίλαι “selam, arkadaşlar!”",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      4
+    ],
+    "textIds": [],
+    "letter": "χ"
+  },
+  {
+    "id": "w_193_χαλεποσ",
+    "greek": "χαλεπός",
+    "headword": "χαλεπός",
+    "searchGreek": "χαλεποσ",
+    "translit": "khalepos",
+    "article": null,
+    "pos": "isim",
+    "meaningTr": "sert, çetin, zor",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "χ"
+  },
+  {
+    "id": "w_194_χοροσ",
+    "greek": "χορός, ὁ",
+    "headword": "χορός",
+    "searchGreek": "χοροσ",
+    "translit": "khoros",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "dans, dans alanı; koro, koro şarkısı",
+    "orangeNoteTr": null,
+    "etymology": "koro, koreografi",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "χ"
+  },
+  {
+    "id": "w_195_χρονοσ",
+    "greek": "χρόνος, ὁ",
+    "headword": "χρόνος",
+    "searchGreek": "χρονοσ",
+    "translit": "khronos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "zaman: πολὺν χρόνον (accusativus temporis), uzun süre",
+    "orangeNoteTr": null,
+    "etymology": "kronoloji, kronometre",
+    "pdfColor": "black",
+    "inFinalExam": true,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "χ"
+  },
+  {
+    "id": "w_196_ψυχη",
+    "greek": "ψῡχή, ἡ",
+    "headword": "ψῡχή",
+    "searchGreek": "ψυχη",
+    "translit": "psykhē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "ruh, can",
+    "orangeNoteTr": null,
+    "etymology": "psikoloji (ψυχή + λόγος)",
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ψ"
+  },
+  {
+    "id": "w_197_ωσ",
+    "greek": "ὡς",
+    "headword": "ὡς",
+    "searchGreek": "ωσ",
+    "translit": "hōs",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "(adv.), gibi, olarak",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "pdf_s14"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ω"
+  },
+  {
+    "id": "w_198_ωστε",
+    "greek": "ὥστε",
+    "headword": "ὥστε",
+    "searchGreek": "ωστε",
+    "translit": "hōste",
+    "article": null,
+    "pos": "baglac",
+    "meaningTr": "(ünlüden önce ὥστ’, spiritus asper’den önce ὥσθ’) (coni.), c. ind., öyle ki; c. inf., -cek kadar.",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "orange",
+    "inFinalExam": false,
+    "sources": [
+      "pdf_s47",
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "ω"
+  },
+  {
+    "id": "e_197_νομος",
+    "greek": "νόμος, ὁ",
+    "headword": "νόμος",
+    "searchGreek": "νομοσ",
+    "translit": "nomos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "yasa, kanun",
+    "orangeNoteTr": null,
+    "etymology": "ekonomi, otonomi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1,
+      4
+    ],
+    "textIds": [],
+    "letter": "ν"
+  },
+  {
+    "id": "e_198_γραφω",
+    "greek": "γράφω",
+    "headword": "γράφω",
+    "searchGreek": "γραφω",
+    "translit": "graphō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "yazıyorum, çiziyorum",
+    "orangeNoteTr": null,
+    "etymology": "grafik, biyografi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "γ"
+  },
+  {
+    "id": "e_199_στεργω",
+    "greek": "στέργω",
+    "headword": "στέργω",
+    "searchGreek": "στεργω",
+    "translit": "stergō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "seviyorum (aileye, dosta duyulan sevgi)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "e_200_αδελφοσ",
+    "greek": "ἀδελφός, ὁ",
+    "headword": "ἀδελφός",
+    "searchGreek": "αδελφοσ",
+    "translit": "adelphos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "erkek kardeş",
+    "orangeNoteTr": null,
+    "etymology": "Philadelphia",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_201_ποταμοσ",
+    "greek": "ποταμός, ὁ",
+    "headword": "ποταμός",
+    "searchGreek": "ποταμοσ",
+    "translit": "potamos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "ırmak, nehir",
+    "orangeNoteTr": null,
+    "etymology": "Mezopotamya, hipopotam",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_202_σεληνη",
+    "greek": "σελήνη, ἡ",
+    "headword": "σελήνη",
+    "searchGreek": "σεληνη",
+    "translit": "selēnē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "ay (gök cismi)",
+    "orangeNoteTr": null,
+    "etymology": "selenyum",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "e_203_δημοσ",
+    "greek": "δῆμος, ὁ",
+    "headword": "δῆμος",
+    "searchGreek": "δημοσ",
+    "translit": "dēmos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "halk, ahali; deme (mahalle)",
+    "orangeNoteTr": null,
+    "etymology": "demokrasi (δῆμος + κράτος)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1,
+      3
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "e_204_πιστοσ",
+    "greek": "πιστός, -ή, -όν",
+    "headword": "πιστός",
+    "searchGreek": "πιστοσ",
+    "translit": "pistos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "sadık, güvenilir, inanan",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_205_καρποσ",
+    "greek": "καρπός, ὁ",
+    "headword": "καρπός",
+    "searchGreek": "καρποσ",
+    "translit": "karpos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "meyve, ürün, mahsul",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "e_206_νοσοσ",
+    "greek": "νόσος, ἡ",
+    "headword": "νόσος",
+    "searchGreek": "νοσοσ",
+    "translit": "nosos",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "hastalık (O-gövdeli dişil isim!)",
+    "orangeNoteTr": null,
+    "etymology": "nozoloji",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1,
+      4
+    ],
+    "textIds": [],
+    "letter": "ν"
+  },
+  {
+    "id": "e_207_βιβλοσ",
+    "greek": "βίβλος, ἡ",
+    "headword": "βίβλος",
+    "searchGreek": "βιβλοσ",
+    "translit": "biblos",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "kitap, papirüs rulosu (O-gövdeli dişil!)",
+    "orangeNoteTr": null,
+    "etymology": "bibliyografi, İncil (Bible)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      2,
+      4
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "e_208_πεμπω",
+    "greek": "πέμπω",
+    "headword": "πέμπω",
+    "searchGreek": "πεμπω",
+    "translit": "pempō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "gönderiyorum, yolluyorum",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_209_στρατηγοσ",
+    "greek": "στρατηγός, ὁ",
+    "headword": "στρατηγός",
+    "searchGreek": "στρατηγοσ",
+    "translit": "stratēgos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "komutan, general",
+    "orangeNoteTr": null,
+    "etymology": "strateji",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "e_210_μετρον",
+    "greek": "μέτρον, τό",
+    "headword": "μέτρον",
+    "searchGreek": "μετρον",
+    "translit": "metron",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "ölçü",
+    "orangeNoteTr": null,
+    "etymology": "metre, simetri",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1,
+      2
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "e_211_φυτον",
+    "greek": "φυτόν, τό",
+    "headword": "φυτόν",
+    "searchGreek": "φυτον",
+    "translit": "phyton",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "bitki",
+    "orangeNoteTr": null,
+    "etymology": "fitoterapi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "e_212_φυλλον",
+    "greek": "φύλλον, τό",
+    "headword": "φύλλον",
+    "searchGreek": "φυλλον",
+    "translit": "phyllon",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "yaprak",
+    "orangeNoteTr": null,
+    "etymology": "klorofil",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "e_213_εξελαυνω",
+    "greek": "ἐξ-ελαύνω",
+    "headword": "ἐξελαύνω",
+    "searchGreek": "εξελαυνω",
+    "translit": "ekselaunō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "dışarı çıkarıyorum, dışarı atıyorum, kovuyorum",
+    "orangeNoteTr": null,
+    "etymology": "ἐκ + ἐλαύνω",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      2,
+      3
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_214_εισερχομαι",
+    "greek": "εἴσελθε",
+    "headword": "εἴσελθε",
+    "searchGreek": "εισελθε",
+    "translit": "eiselthe",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "içeri gir! (emir kipi)",
+    "orangeNoteTr": null,
+    "etymology": "εἰς + ἐλθέ",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_215_γιγνωσκω",
+    "greek": "γιγνώσκω",
+    "headword": "γιγνώσκω",
+    "searchGreek": "γιγνωσκω",
+    "translit": "gignōskō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "tanıyorum, biliyorum, anlıyorum",
+    "orangeNoteTr": null,
+    "etymology": "agnostik, teşhis (diagnosis)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "γ"
+  },
+  {
+    "id": "e_216_μωροσ",
+    "greek": "μῶρος, -ον",
+    "headword": "μῶρος",
+    "searchGreek": "μωροσ",
+    "translit": "mōros",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "aptal, akılsız (iki bitimli sıfat)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      1,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "e_217_πολιτησ",
+    "greek": "πολίτης, ὁ",
+    "headword": "πολίτης",
+    "searchGreek": "πολιτησ",
+    "translit": "politēs",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "yurttaş, vatandaş (voc. ὦ πολῖτα)",
+    "orangeNoteTr": null,
+    "etymology": "politika",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_218_πιστευω",
+    "greek": "πιστεύω",
+    "headword": "πιστεύω",
+    "searchGreek": "πιστευω",
+    "translit": "pisteuō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "(c. dat.) güveniyorum, inanıyorum",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_219_χωρα",
+    "greek": "χώρα, ἡ",
+    "headword": "χώρα",
+    "searchGreek": "χωρα",
+    "translit": "khōra",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "memleket, ülke, bölge (α purum örneği)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "χ"
+  },
+  {
+    "id": "e_220_μοιρα",
+    "greek": "μοῖρα, ἡ",
+    "headword": "μοῖρα",
+    "searchGreek": "μοιρα",
+    "translit": "moira",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "kader, yazgı, pay (ᾰ purum örneği)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "e_221_βασιλεια",
+    "greek": "βασίλεια, ἡ",
+    "headword": "βασίλεια",
+    "searchGreek": "βασιλεια",
+    "translit": "basileia",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "kraliçe (ᾰ purum örneği)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "e_222_λυπη",
+    "greek": "λύπη, ἡ",
+    "headword": "λύπη",
+    "searchGreek": "λυπη",
+    "translit": "lypē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "acı, keder, üzüntü (η çekimi örneği)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "e_223_πηγη",
+    "greek": "πηγή, ἡ",
+    "headword": "πηγή",
+    "searchGreek": "πηγη",
+    "translit": "pēgē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "pınar, kaynak",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_224_θαλαττα",
+    "greek": "θάλαττα, ἡ",
+    "headword": "θάλαττα",
+    "searchGreek": "θαλαττα",
+    "translit": "thalatta",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "deniz (ᾰ impurum · Attike -ττ-, İon -σσ-)",
+    "orangeNoteTr": null,
+    "etymology": "talasemi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "θ"
+  },
+  {
+    "id": "e_225_μουσα",
+    "greek": "Μοῦσα, ἡ",
+    "headword": "Μοῦσα",
+    "searchGreek": "μουσα",
+    "translit": "Mousa",
+    "article": "ἡ",
+    "pos": "ozel_isim",
+    "meaningTr": "Musa (ilham perisi · ᾰ impurum)",
+    "orangeNoteTr": null,
+    "etymology": "müze, müzik",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "e_226_αθηνα",
+    "greek": "Ἀθηνᾶ, ἡ",
+    "headword": "Ἀθηνᾶ",
+    "searchGreek": "αθηνα",
+    "translit": "Athēna",
+    "article": "ἡ",
+    "pos": "ozel_isim",
+    "meaningTr": "Athena (kaynaşmalı 1. çekim: Ἀθηνᾶς, Ἀθηνᾷ)",
+    "orangeNoteTr": null,
+    "etymology": "Atina",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_227_δικαιοσ",
+    "greek": "δίκαιος, -ᾱ, -ον",
+    "headword": "δίκαιος",
+    "searchGreek": "δικαιοσ",
+    "translit": "dikaios",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "adil, doğru, dürüst",
+    "orangeNoteTr": null,
+    "etymology": "Dikaiopolis",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "e_228_αδικοσ",
+    "greek": "ἄδικος, -ον",
+    "headword": "ἄδικος",
+    "searchGreek": "αδικοσ",
+    "translit": "adikos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "haksız, adaletsiz (iki bitimli bileşik sıfat)",
+    "orangeNoteTr": null,
+    "etymology": "ἀ- + δίκη",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_229_αθανατοσ",
+    "greek": "ἀθάνατος, -ον",
+    "headword": "ἀθάνατος",
+    "searchGreek": "αθανατοσ",
+    "translit": "athanatos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "ölümsüz (iki bitimli bileşik sıfat)",
+    "orangeNoteTr": null,
+    "etymology": "ἀ- + θάνατος",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_230_δεινοσ",
+    "greek": "δεινός, -ή, -όν",
+    "headword": "δεινός",
+    "searchGreek": "δεινοσ",
+    "translit": "deinos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "korkunç, ağır, dehşetli; ustaca",
+    "orangeNoteTr": null,
+    "etymology": "dinozor (δεινός + σαῦρος)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "e_231_νεανιασ",
+    "greek": "νεανίᾱς, ὁ",
+    "headword": "νεανίᾱς",
+    "searchGreek": "νεανιασ",
+    "translit": "neanias",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "genç adam, delikanlı (1. çekim eril -ᾱς)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ν"
+  },
+  {
+    "id": "e_232_σατραπησ",
+    "greek": "σατράπης, ὁ",
+    "headword": "σατράπης",
+    "searchGreek": "σατραπησ",
+    "translit": "satrapēs",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "satrap, Pers valisi (1. çekim eril -ης)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "e_233_στρατιωτησ",
+    "greek": "στρατιώτης, ὁ",
+    "headword": "στρατιώτης",
+    "searchGreek": "στρατιωτησ",
+    "translit": "stratiōtēs",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "asker (voc. ὦ στρατιῶτα)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "σ"
+  },
+  {
+    "id": "e_234_ζωον",
+    "greek": "ζῷον, τό",
+    "headword": "ζῷον",
+    "searchGreek": "ζωον",
+    "translit": "zōon",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "hayvan, canlı (çoğul τὰ ζῷα + tekil fiil!)",
+    "orangeNoteTr": null,
+    "etymology": "zooloji",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ζ"
+  },
+  {
+    "id": "e_235_εργον",
+    "greek": "ἔργον, τό",
+    "headword": "ἔργον",
+    "searchGreek": "εργον",
+    "translit": "ergon",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "iş, eser, eylem",
+    "orangeNoteTr": null,
+    "etymology": "enerji, ergonomi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_236_κωμη",
+    "greek": "κώμη, ἡ",
+    "headword": "κώμη",
+    "searchGreek": "κωμη",
+    "translit": "kōmē",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "köy",
+    "orangeNoteTr": null,
+    "etymology": "komedi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "e_237_δικαιοπολισ",
+    "greek": "Δικαιόπολις, ὁ",
+    "headword": "Δικαιόπολις",
+    "searchGreek": "δικαιοπολισ",
+    "translit": "Dikaiopolis",
+    "article": "ὁ",
+    "pos": "ozel_isim",
+    "meaningTr": "Dikaiopolis (hikâyenin kahramanı çiftçi)",
+    "orangeNoteTr": null,
+    "etymology": "δίκαιος + πόλις",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "e_238_ξανθιασ",
+    "greek": "Ξανθίᾱς, ὁ",
+    "headword": "Ξανθίᾱς",
+    "searchGreek": "ξανθιασ",
+    "translit": "Ksanthias",
+    "article": "ὁ",
+    "pos": "ozel_isim",
+    "meaningTr": "Ksanthias (Dikaiopolis’in kölesi)",
+    "orangeNoteTr": null,
+    "etymology": "ξανθός (sarışın)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      2,
+      3,
+      4
+    ],
+    "textIds": [],
+    "letter": "ξ"
+  },
+  {
+    "id": "e_239_φιλιπποσ",
+    "greek": "Φίλιππος, ὁ",
+    "headword": "Φίλιππος",
+    "searchGreek": "φιλιπποσ",
+    "translit": "Philippos",
+    "article": "ὁ",
+    "pos": "ozel_isim",
+    "meaningTr": "Philippos (Dikaiopolis’in oğlu)",
+    "orangeNoteTr": null,
+    "etymology": "φίλος + ἵππος (at seven)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      5
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "e_240_μυρρινη",
+    "greek": "Μυρρίνη, ἡ",
+    "headword": "Μυρρίνη",
+    "searchGreek": "μυρρινη",
+    "translit": "Myrrinē",
+    "article": "ἡ",
+    "pos": "ozel_isim",
+    "meaningTr": "Myrrhine (Dikaiopolis’in eşi)",
+    "orangeNoteTr": null,
+    "etymology": "μυρσίνη → Mersin",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "μ"
+  },
+  {
+    "id": "e_241_οπισθεν",
+    "greek": "ὄπισθεν",
+    "headword": "ὄπισθεν",
+    "searchGreek": "οπισθεν",
+    "translit": "opisthen",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "arkada, geriden",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "e_242_ζυγον",
+    "greek": "ζυγόν, τό",
+    "headword": "ζυγόν",
+    "searchGreek": "ζυγον",
+    "translit": "zygon",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "boyunduruk",
+    "orangeNoteTr": null,
+    "etymology": "zigot",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "ζ"
+  },
+  {
+    "id": "e_243_προσαπτω",
+    "greek": "προσάπτω",
+    "headword": "προσάπτω",
+    "searchGreek": "προσαπτω",
+    "translit": "prosaptō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "bağlıyorum, tutturuyorum",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      2
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_244_αμα",
+    "greek": "ἅμα",
+    "headword": "ἅμα",
+    "searchGreek": "αμα",
+    "translit": "hama",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "birlikte, aynı anda (c. dat.: ile birlikte)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      3,
+      5
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_245_πουσ",
+    "greek": "πούς, ὁ (τὸν πόδα)",
+    "headword": "πούς",
+    "searchGreek": "πουσ",
+    "translit": "pous",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "ayak (gen. τοῦ ποδός, acc. τὸν πόδα)",
+    "orangeNoteTr": null,
+    "etymology": "podoloji, ahtapot",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_246_εκφερω",
+    "greek": "ἐκ-φέρω",
+    "headword": "ἐκφέρω",
+    "searchGreek": "εκφερω",
+    "translit": "ekpherō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "dışarı taşıyorum, çıkarıyorum",
+    "orangeNoteTr": null,
+    "etymology": "ἐκ + φέρω",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      3
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_247_εισβαινω",
+    "greek": "εἰσ-βαίνω",
+    "headword": "εἰσβαίνω",
+    "searchGreek": "εισβαινω",
+    "translit": "eisbainō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "içeri giriyorum, biniyorum (gemiye/tarlaya)",
+    "orangeNoteTr": null,
+    "etymology": "εἰς + βαίνω",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      3,
+      5
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_248_παισ",
+    "greek": "παῖς, ὁ / ἡ",
+    "headword": "παῖς",
+    "searchGreek": "παισ",
+    "translit": "pais",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "çocuk, oğlan, kız (voc. ὦ παῖ)",
+    "orangeNoteTr": null,
+    "etymology": "pedagoji, pediatri",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      3,
+      5
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_249_οικια",
+    "greek": "οἰκίᾱ, ἡ",
+    "headword": "οἰκίᾱ",
+    "searchGreek": "οικια",
+    "translit": "oikia",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "ev, konut, hane",
+    "orangeNoteTr": null,
+    "etymology": "οἶκος",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "e_250_αγων",
+    "greek": "ἀγών, ὁ (τοὺς ἀγῶνας)",
+    "headword": "ἀγών",
+    "searchGreek": "αγων",
+    "translit": "agōn",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "yarışma, mücadele",
+    "orangeNoteTr": null,
+    "etymology": "antagonist",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_251_οτι",
+    "greek": "ὅτι",
+    "headword": "ὅτι",
+    "searchGreek": "οτι",
+    "translit": "hoti",
+    "article": null,
+    "pos": "baglac",
+    "meaningTr": "ki, -diğini (açıklama bağlacı)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "e_252_ημεισ",
+    "greek": "ἡμεῖς",
+    "headword": "ἡμεῖς",
+    "searchGreek": "ημεισ",
+    "translit": "hēmeis",
+    "article": null,
+    "pos": "zamir",
+    "meaningTr": "biz (1. çoğul zamir)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "η"
+  },
+  {
+    "id": "e_253_υμεισ",
+    "greek": "ὑμᾶς",
+    "headword": "ὑμᾶς",
+    "searchGreek": "υμασ",
+    "translit": "hymas",
+    "article": null,
+    "pos": "zamir",
+    "meaningTr": "sizi (ὑμεῖς \"siz\" zamirinin acc. hâli)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "υ"
+  },
+  {
+    "id": "e_254_εκεισε",
+    "greek": "ἐκεῖσε",
+    "headword": "ἐκεῖσε",
+    "searchGreek": "εκεισε",
+    "translit": "ekeise",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "oraya (doğru)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_255_εκαστη",
+    "greek": "ἑκάστη",
+    "headword": "ἑκάστη",
+    "searchGreek": "εκαστη",
+    "translit": "hekastē",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "her biri (dişil)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_256_ιεναι",
+    "greek": "ἰέναι",
+    "headword": "ἰέναι",
+    "searchGreek": "ιεναι",
+    "translit": "ienai",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "gitmek (εἶμι fiilinin mastarı)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ι"
+  },
+  {
+    "id": "e_257_επανιεναι",
+    "greek": "ἐπανιέναι",
+    "headword": "ἐπανιέναι",
+    "searchGreek": "επανιεναι",
+    "translit": "epanienai",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "geri dönmek",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_258_απειμι",
+    "greek": "ἄπ-ειμι",
+    "headword": "ἄπειμι",
+    "searchGreek": "απειμι",
+    "translit": "apeimi",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "uzaktayım, yokum (krş. πάρειμι)",
+    "orangeNoteTr": null,
+    "etymology": "ἀπό + εἰμί",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_259_βοαω",
+    "greek": "βοάω (βοῶ)",
+    "headword": "βοάω",
+    "searchGreek": "βοαω",
+    "translit": "boaō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "bağırıyorum, haykırıyorum (3. tekil βοᾷ)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "e_260_διωκω",
+    "greek": "διώκω",
+    "headword": "διώκω",
+    "searchGreek": "διωκω",
+    "translit": "diōkō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "kovalıyorum, peşine düşüyorum",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "δ"
+  },
+  {
+    "id": "e_261_ζητεω",
+    "greek": "ζητέω (ζητῶ)",
+    "headword": "ζητέω",
+    "searchGreek": "ζητεω",
+    "translit": "zēteō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "arıyorum, araştırıyorum",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "ζ"
+  },
+  {
+    "id": "e_262_ιθι",
+    "greek": "ἴθι (pl. ἴτε)",
+    "headword": "ἴθι",
+    "searchGreek": "ιθι",
+    "translit": "ithi",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "git! yürü! (ἴθι δή: haydi!)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "ι"
+  },
+  {
+    "id": "e_263_οραω",
+    "greek": "ὁράω (ὁρῶ)",
+    "headword": "ὁράω",
+    "searchGreek": "οραω",
+    "translit": "horaō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "görüyorum (3. tekil ὁρᾷ, mastar ὁρᾶν)",
+    "orangeNoteTr": null,
+    "etymology": "panorama",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "e_264_τιμαω",
+    "greek": "τιμάω (τιμῶ)",
+    "headword": "τιμάω",
+    "searchGreek": "τιμαω",
+    "translit": "timaō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "saygı gösteriyorum, onurlandırıyorum",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "τ"
+  },
+  {
+    "id": "e_265_τρεχω",
+    "greek": "τρέχω",
+    "headword": "τρέχω",
+    "searchGreek": "τρεχω",
+    "translit": "trekhō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "koşuyorum",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "ders_notu",
+      "metin"
+    ],
+    "lessons": [
+      4,
+      5
+    ],
+    "textIds": [],
+    "letter": "τ"
+  },
+  {
+    "id": "e_266_φευγω",
+    "greek": "φεύγω",
+    "headword": "φεύγω",
+    "searchGreek": "φευγω",
+    "translit": "pheugō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "kaçıyorum",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "e_267_φυλαττω",
+    "greek": "φυλάττω",
+    "headword": "φυλάττω",
+    "searchGreek": "φυλαττω",
+    "translit": "phylattō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "koruyorum, bekçilik yapıyorum",
+    "orangeNoteTr": null,
+    "etymology": "profilaksi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "φ"
+  },
+  {
+    "id": "e_268_κυων",
+    "greek": "κύων, ὁ / ἡ",
+    "headword": "κύων",
+    "searchGreek": "κυων",
+    "translit": "kyōn",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "köpek (acc. τὸν κύνα, voc. ὦ κύον)",
+    "orangeNoteTr": null,
+    "etymology": "kinik (felsefe)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "e_269_λαγωσ",
+    "greek": "λαγώς, ὁ",
+    "headword": "λαγώς",
+    "searchGreek": "λαγωσ",
+    "translit": "lagōs",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "yabani tavşan (acc. τὸν λαγών)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "e_270_λυκοσ",
+    "greek": "λύκος, ὁ",
+    "headword": "λύκος",
+    "searchGreek": "λυκοσ",
+    "translit": "lykos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "kurt",
+    "orangeNoteTr": null,
+    "etymology": "likantropi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "λ"
+  },
+  {
+    "id": "e_271_οροσ",
+    "greek": "ὄρος, τό",
+    "headword": "ὄρος",
+    "searchGreek": "οροσ",
+    "translit": "oros",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "dağ, tepe (gen. τοῦ ὄρους, dat. pl. τοῖς ὄρεσι)",
+    "orangeNoteTr": null,
+    "etymology": "orografi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "e_272_παπποσ",
+    "greek": "πάππος, ὁ",
+    "headword": "πάππος",
+    "searchGreek": "παπποσ",
+    "translit": "pappos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "dede, büyükbaba",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_273_προβατα",
+    "greek": "πρόβατα, τά",
+    "headword": "πρόβατα",
+    "searchGreek": "προβατα",
+    "translit": "probata",
+    "article": "τά",
+    "pos": "isim",
+    "meaningTr": "koyunlar (çoğul)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_274_ακροσ",
+    "greek": "ἄκρος, -ᾱ, -ον",
+    "headword": "ἄκρος",
+    "searchGreek": "ακροσ",
+    "translit": "akros",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "en üst, tepe (ἄκρον τὸ ὄρος: dağın zirvesi)",
+    "orangeNoteTr": null,
+    "etymology": "Akropolis, akrobasi",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_275_ραθυμοσ",
+    "greek": "ῥᾴθυμος, -ον",
+    "headword": "ῥᾴθυμος",
+    "searchGreek": "ραθυμοσ",
+    "translit": "rhathymos",
+    "article": null,
+    "pos": "sifat",
+    "meaningTr": "dikkatsiz, kaygısız, umursamaz",
+    "orangeNoteTr": null,
+    "etymology": "ῥᾷ + θυμός",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "ρ"
+  },
+  {
+    "id": "e_276_ανα",
+    "greek": "ἀνά (c. acc.)",
+    "headword": "ἀνά",
+    "searchGreek": "ανα",
+    "translit": "ana",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "yukarı, boyunca",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_277_κατα",
+    "greek": "κατά (c. acc.)",
+    "headword": "κατά",
+    "searchGreek": "κατα",
+    "translit": "kata",
+    "article": null,
+    "pos": "edat",
+    "meaningTr": "aşağı, boyunca",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "e_278_που",
+    "greek": "ποῦ;",
+    "headword": "ποῦ",
+    "searchGreek": "που",
+    "translit": "pou",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "nerede? (aksansız που: bir yerde)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_279_ουδε",
+    "greek": "οὐδέ",
+    "headword": "οὐδέ",
+    "searchGreek": "ουδε",
+    "translit": "oude",
+    "article": null,
+    "pos": "baglac",
+    "meaningTr": "ve ... değil, ne de, bile değil",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "e_280_ουτε",
+    "greek": "οὔτε ... οὔτε",
+    "headword": "οὔτε",
+    "searchGreek": "ουτε",
+    "translit": "oute",
+    "article": null,
+    "pos": "baglac",
+    "meaningTr": "ne ... ne de",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "ο"
+  },
+  {
+    "id": "e_281_κηποσ",
+    "greek": "κῆπος, ὁ",
+    "headword": "κῆπος",
+    "searchGreek": "κηποσ",
+    "translit": "kēpos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "bahçe",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "e_282_αυλιον",
+    "greek": "αὔλιον, τό",
+    "headword": "αὔλιον",
+    "searchGreek": "αυλιον",
+    "translit": "aulion",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "ağıl, koyun ağılı",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_283_υλακτεω",
+    "greek": "ὑλακτέω",
+    "headword": "ὑλακτέω",
+    "searchGreek": "υλακτεω",
+    "translit": "hylakteō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "havlıyorum (3. tekil ὑλακτεῖ)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "υ"
+  },
+  {
+    "id": "e_284_αθυμεω",
+    "greek": "ἀθυμέω",
+    "headword": "ἀθυμέω",
+    "searchGreek": "αθυμεω",
+    "translit": "athymeō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "umutsuzluğa kapılıyorum, cesaretim kırılıyor",
+    "orangeNoteTr": null,
+    "etymology": "ἀ- + θυμός",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "α"
+  },
+  {
+    "id": "e_285_καταβαινω",
+    "greek": "κατα-βαίνω",
+    "headword": "καταβαίνω",
+    "searchGreek": "καταβαινω",
+    "translit": "katabainō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "aşağı iniyorum",
+    "orangeNoteTr": null,
+    "etymology": "κατά + βαίνω",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "e_286_βακτηρια",
+    "greek": "βακτηρίᾱ, ἡ",
+    "headword": "βακτηρίᾱ",
+    "searchGreek": "βακτηρια",
+    "translit": "baktēria",
+    "article": "ἡ",
+    "pos": "isim",
+    "meaningTr": "değnek, sopa, asa",
+    "orangeNoteTr": null,
+    "etymology": "bakteri (çubuk şekli)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      5
+    ],
+    "textIds": [],
+    "letter": "β"
+  },
+  {
+    "id": "e_287_πλοιον",
+    "greek": "πλοῖον, τό",
+    "headword": "πλοῖον",
+    "searchGreek": "πλοιον",
+    "translit": "ploion",
+    "article": "τό",
+    "pos": "isim",
+    "meaningTr": "gemi, tekne",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_288_πλεω",
+    "greek": "πλέω",
+    "headword": "πλέω",
+    "searchGreek": "πλεω",
+    "translit": "pleō",
+    "article": null,
+    "pos": "fiil",
+    "meaningTr": "denize açılıyorum, yelken açıyorum (3. tekil πλεῖ)",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "π"
+  },
+  {
+    "id": "e_289_κυβερνητησ",
+    "greek": "κυβερνήτης, ὁ",
+    "headword": "κυβερνήτης",
+    "searchGreek": "κυβερνητησ",
+    "translit": "kybernētēs",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "dümenci, kaptan",
+    "orangeNoteTr": null,
+    "etymology": "sibernetik, hükümet (governor)",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "κ"
+  },
+  {
+    "id": "e_290_ναυτησ",
+    "greek": "ναύτης, ὁ",
+    "headword": "ναύτης",
+    "searchGreek": "ναυτησ",
+    "translit": "nautēs",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "denizci, gemici",
+    "orangeNoteTr": null,
+    "etymology": "astronot, natilus",
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ν"
+  },
+  {
+    "id": "e_291_εξαιφνησ",
+    "greek": "ἐξαίφνης",
+    "headword": "ἐξαίφνης",
+    "searchGreek": "εξαιφνησ",
+    "translit": "eksaiphnēs",
+    "article": null,
+    "pos": "zarf",
+    "meaningTr": "ansızın, birdenbire",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ε"
+  },
+  {
+    "id": "e_292_ψοφοσ",
+    "greek": "ψόφος, ὁ",
+    "headword": "ψόφος",
+    "searchGreek": "ψοφοσ",
+    "translit": "psophos",
+    "article": "ὁ",
+    "pos": "isim",
+    "meaningTr": "ses, gürültü",
+    "orangeNoteTr": null,
+    "etymology": null,
+    "pdfColor": "none",
+    "inFinalExam": false,
+    "sources": [
+      "metin"
+    ],
+    "lessons": [
+      4
+    ],
+    "textIds": [],
+    "letter": "ψ"
+  }
+]

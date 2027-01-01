@@ -1,0 +1,338 @@
+import type { GlossaryTerm } from './types';
+
+export const GLOSSARY: Record<string, GlossaryTerm> = {
+  accentus: {
+    id: 'accentus',
+    label: 'Accentus (Tonlama)',
+    greekOrLatin: 'τόνος / accentus',
+    simple: 'Kelimenin hangi hecesinde ses perdesinin yükselip alçalacağını gösteren işaret.',
+    detail:
+      'Eski Yunancada vurgu şiddet değil müzikal bir ton değişikliğidir. Üç işareti vardır: acutus (´), gravis (`) ve circumflexus (῀). Yalnızca ünlü harflerin üzerine konur ve bir kelimenin en fazla son 3 hecesinde bulunabilir.',
+    tip: 'Aynı yazılan kelimeleri sadece tonlama ayırır: θερμός (sıcak) vs θέρμος (bakla).',
+    examples: [
+      { greek: 'εἶμι vs εἰμί', tr: 'gideceğim vs varım' },
+      { greek: 'ἐν vs ἕν', tr: 'içinde vs bir (sayı)' },
+    ],
+  },
+  acutus: {
+    id: 'acutus',
+    label: 'Accentus Acutus (´)',
+    greekOrLatin: 'ὀξεῖα (´)',
+    simple: 'Yüksek ton işareti. Kısa veya uzun ünlü üzerinde, en fazla sondan 3. hecede olabilir.',
+    detail:
+      'Sesin yükseldiğini gösterir. Sondan 3. hecede kalabilmesi için son hecenin KISA olması şarttır. Son hece çekimde uzarsa, acutus mecburen bir hece sağa (sondan 2. heceye) kayar.',
+    tip: 'Son hece uzayınca acutus sağa kaçar!',
+    examples: [
+      { greek: 'ἄν-θρω-πος → ἀν-θρώ-που', tr: 'insan → insanın (-ου uzun olduğu için kaydı)' },
+    ],
+  },
+  gravis: {
+    id: 'gravis',
+    label: 'Accentus Gravis (`)',
+    greekOrLatin: 'βαρεῖα (`)',
+    simple: 'Alçak ton. Yalnızca son hecedeki acutus’un, arkadan başka kelime gelince yumuşamış hâlidir.',
+    detail:
+      'Ayrı bir vurgu çeşidi gibi düşünme: Son hecesi acutus (´) ile biten bir kelimeden hemen sonra (arada noktalama yoksa) başka bir kelime gelirse, acutus sola yatıp gravis (`) olur. Nokta/virgülden veya enklitikten önce asla gravis olmaz.',
+    tip: 'Tek başına ποταμός, ama cümle içinde ποταμὸς καλός.',
+    examples: [
+      { greek: 'ποταμός → ποταμὸς καλός', tr: 'ırmak → güzel ırmak' },
+      { greek: 'ἀλλά → ἀλλὰ καλός', tr: 'ama → ama güzel' },
+    ],
+  },
+  circumflexus: {
+    id: 'circumflexus',
+    label: 'Accentus Circumflexus (῀)',
+    greekOrLatin: 'περισπωμένη (῀)',
+    simple: 'Yükselip alçalan ton. Sadece UZUN ünlü üzerinde ve en fazla sondan 2. hecede bulunur.',
+    detail:
+      'İki kısa ünlü süresi istediği için yalnızca uzun ünlülerde (η, ω, ᾱ, ῑ, ῡ veya diftong) olabilir. Sondan 2. hecede durabilmesi için son hecenin KISA olması gerekir; son hece uzarsa yer değiştirmeden acutus’a dönüşür.',
+    tip: 'Son hece uzarsa ῀ → ´ olur (yerinden kıpırdamaz!).',
+    examples: [
+      { greek: 'Κῦ-ρος → Κύ-ρου', tr: 'Kyros → Kyros’un' },
+      { greek: 'δῆ-μος → δή-μου', tr: 'halk → halkın' },
+    ],
+  },
+  spiritus: {
+    id: 'spiritus',
+    label: 'Spiritus (Nefes İşareti)',
+    greekOrLatin: '῾ (asper) · ᾿ (lenis)',
+    simple: 'Ünlüyle veya ρ (rho) ile başlayan her kelimenin başında bulunan nefes işareti.',
+    detail:
+      'İki çeşidi vardır: Spiritus asper (῾ — sağa açık, "h" sesi verir: Ὅμηρος → Homēros) ve Spiritus lenis (᾿ — sola açık, sessizdir: ἄνθρωπος → anthrōpos). Gerçek diftonglarda ikinci ünlünün üzerine konur (Αἴγυπτος).',
+    tip: 'Harf çevirisinde (transliterasyon) spiritus asper varsa başına mutlaka "h" koy!',
+    examples: [
+      { greek: 'ὕπνος (῾)', tr: 'hypnos (uyku · h okunur)' },
+      { greek: 'οἶκος (᾿)', tr: 'oikos (ev · h yok)' },
+    ],
+  },
+  diftong: {
+    id: 'diftong',
+    label: 'Gerçek & Sahte Diftong',
+    greekOrLatin: 'δίφθογγος',
+    simple: 'Tek hece gibi okunan iki ünlü birleşimi.',
+    detail:
+      'Gerçek diftonglar: αι, ει, οι, αυ, ευ, ου, υι, ηυ. Bunlarda spiritus ve accentus 2. harfe konur (οἶκος). Sahte diftonglar ise uzun ünlü + altta küçük iota (ᾳ, ῃ, ῳ — iota subscriptum) ile yazılır; okunurken iota söylenmez, harf çevirisinde āi, ēi, ōi diye yazılır.',
+    tip: 'Kelime sonundaki -αι ve -οι, vurgu hesabında KISA sayılır (οἱ ἄνθρωποι, αἱ χῶραι)!',
+    examples: [
+      { greek: 'οἶκος (gerçek)', tr: 'oikos (işaret 2. ünlüde)' },
+      { greek: 'ποταμῷ (sahte)', tr: 'potamōi (altta iota subscriptum)' },
+    ],
+  },
+  contractio: {
+    id: 'contractio',
+    label: 'Contractio (Ünlü Kaynaşması)',
+    greekOrLatin: 'συναίρεσις / contractio',
+    simple: 'Yan yana gelen iki ünlünün birleşip tek bir uzun ünlü/diftong oluşturması.',
+    detail:
+      'Attike Yunancası iki ünlünün peş peşe gelmesini (hiatus) sevmez, onları kaynaştırır. Özellikle -έω fiillerinde çok karşımıza çıkar: ε+ε → ει, ε+ο → ου, ε+ω → ω. İlk ünlüde acutus varsa sonuç circumflexus (῀) alır!',
+    tip: 'Sözlükte ποιέω yazar ama metinde hep ποιῶ / ποιεῖ / ποιοῦσι görürsün!',
+    examples: [
+      { greek: 'ποιέ-ω → ποιῶ', tr: 'yapıyorum' },
+      { greek: 'πονέ-ει → πονεῖ', tr: 'çalışıyor' },
+      { greek: 'πληρό-ουσι → πληροῦσι', tr: 'dolduruyorlar' },
+    ],
+  },
+  enklitik: {
+    id: 'enklitik',
+    label: 'Enklitik Sözcükler',
+    greekOrLatin: 'ἐγκλιτικά (arkaya yaslanan)',
+    simple: 'Kendi vurgusunu atıp bir önceki kelimeye yaslanan küçük kelimeler (ἐστί, εἰσί, φησί, τέ, μοι, σοι).',
+    detail:
+      'Türkçedeki vurgusuz "de/da" gibi düşün. Bir önceki kelimenin vurgusu çok gerideyse (sondan 3. hecede acutus veya sondan 2. hecede circumflexus), önceki kelime son hecesine EK BİR ACUTUS alır: ἄνθρωπός ἐστι, δοῦλοί εἰσι!',
+    tip: 'Cümlede çift vurgulu bir kelime görürsen (ἄνθρωπός) hemen ardından bir enklitik geliyor demektir!',
+    examples: [
+      { greek: 'ἄνθρωπός ἐστι', tr: 'bir insandır (çift vurgu!)' },
+      { greek: 'καλός ἐστι', tr: 'güzeldir (gravis olmaz!)' },
+    ],
+  },
+  proklitik: {
+    id: 'proklitik',
+    label: 'Aton / Proklitik Sözcükler',
+    greekOrLatin: 'ἄτονα / προκλιτικά (öne yaslanan)',
+    simple: 'Hiç vurgu işareti almayan, sonraki kelimeye yaslanan tam 10 küçük kelime.',
+    detail:
+      'Bunlar 4 artikel (ὁ, ἡ, οἱ, αἱ), 3 edat (ἐν, εἰς, ἐκ/ἐξ), 2 bağlaç (εἰ, ὡς) ve 1 olumsuzluk (οὐ/οὐκ/οὐχ). Normalde accentsuz yazılırlar; yalnızca arkalarından enklitik gelirse (οὔ φημι) acutus alırlar. İstisna: οὐκ ἔστιν!',
+    tip: 'ὁ, ἡ, οἱ, αἱ · ἐν, εἰς, ἐκ · εἰ, ὡς · οὐ — sadece bu 10 kelime tonsuzdur.',
+    examples: [
+      { greek: 'ἐν τῷ ἀγρῷ', tr: 'tarlada (ἐν tonsuz)' },
+      { greek: 'οὐκ ἔστιν', tr: 'değildir / yoktur (istisna: ἔστιν başa çeker)' },
+    ],
+  },
+  elisio: {
+    id: 'elisio',
+    label: 'Elisio (Ünlü Düşmesi)',
+    greekOrLatin: 'ἔκθλιψις / elisio',
+    simple: 'Kısa ünlüyle biten kelimenin, ünlüyle başlayan kelimeden önce son ünlüsünü düşürüp kesme (’) alması.',
+    detail:
+      'Türkçedeki "n’oldu?" veya "ne + için → niçin" gibidir. ἀλλά + ἐγώ → ἀλλ’ ἐγώ, δέ + οὖν → δ’ οὖν, μετά + αὐτούς → μετ’ αὐτούς olur. Sonraki kelime sert nefesli (῾) ise τ→θ, π→φ değişimi yaşanır (ὑπ’ → ὑφ’, μετ’ → μεθ’).',
+    tip: 'Metinde ἀλλ’, δ’, ἆρ’, δι’ görünce kesmenin yerinde düşmüş bir kısa ünlü olduğunu hatırla.',
+    examples: [
+      { greek: 'ἀλλὰ ἀεί → ἀλλ’ ἀεί', tr: 'ama daima' },
+      { greek: 'διὰ ὀλίγου → δι’ ὀλίγου', tr: 'kısa süre sonra' },
+    ],
+  },
+  postpositivum: {
+    id: 'postpositivum',
+    label: 'Postpositivum (2. Sıra Kelimesi)',
+    greekOrLatin: 'γάρ · δέ · μέν · οὖν · τέ',
+    simple: 'Cümlede ASLA ilk kelime olamayan, hep 2. (bazen 3.) sırada gelen bağlaç/zarflar.',
+    detail:
+      'Türkçede "Çünkü tarla küçüktür" derken "çünkü" başa gelir. Ama Yunancada γάρ, δέ, μέν, οὖν başa gelemez; 2. sıraya geçer: "μικρὸς γάρ ἐστιν ὁ ἀγρός". Çevirirken bunları Türkçede cümlenin başına alıp çevirirsin!',
+    tip: 'Çeviri altın kuralı: 2. sıradaki γάρ / δέ / οὖν’u önce cümlenin başına çekip oku!',
+    examples: [
+      { greek: 'ὁ δὲ δοῦλος καθεύδει', tr: 'Köle ise uyuyor / Ama köle uyuyor' },
+      { greek: 'μέγας γάρ ἐστιν', tr: 'Çünkü (o) büyüktür' },
+    ],
+  },
+  articulus: {
+    id: 'articulus',
+    label: 'Articulus (Tanımlık: ὁ, ἡ, τό)',
+    greekOrLatin: 'ὁ (eril) · ἡ (dişil) · τό (nötr)',
+    simple: 'İsmin hem cinsini (eril/dişil/nötr), hem sayısını (tekil/çoğul) hem de hâlini gösteren küçük rehber kelime.',
+    detail:
+      'İngilizcedeki "the" gibidir ama çok daha faydalıdır: tek bakışta ismin cümledeki görevini (özne mi, nesne mi, -in mi, -e mi) ele verir! Çoğu zaman Türkçeye "o/bu" diye veya iyelik ekiyle ("onun/benim atım") çevrilir; bazen çevrilmez.',
+    tip: 'İsmin sonunu karıştırsan bile başındaki articulus sana hâlini %100 söyler! Örn. τόν görüyorsan o kelime kesinlikle -i hâlinde (nesne).',
+    examples: [
+      { greek: 'ὁ ἄνθρωπος (nom.)', tr: 'adam (özne)' },
+      { greek: 'τὸν ἄνθρωπον (acc.)', tr: 'adamı (nesne)' },
+    ],
+  },
+  nominativus: {
+    id: 'nominativus',
+    label: 'Nominativus (Yalın Hâl)',
+    greekOrLatin: 'Kim? / Ne?',
+    simple: 'Cümlenin ÖZNESİ! İşi yapan kişi veya şey bu hâldedir.',
+    detail:
+      'Yükleme "Kim?" veya "Ne?" sorusunu sorduğunda aldığın cevap nominativus olur. Ayrıca "Dikaiopolis çiftçidir" gibi isim cümlelerinde yüklem olan isim/sıfat da nominativus’tur.',
+    tip: 'Articulus işaretleri: ὁ / ἡ / τό (tekil) · οἱ / αἱ / τά (çoğul).',
+    examples: [{ greek: 'ὁ Δικαιόπολις πονεῖ', tr: 'Dikaiopolis çalışıyor (Kim? Dikaiopolis)' }],
+  },
+  genitivus: {
+    id: 'genitivus',
+    label: 'Genitivus (-in / -den Hâli)',
+    greekOrLatin: 'Kimin? / Neyin? / Nereden?',
+    simple: 'Sahiplik ("tarlanın", "Dikaiopolis’in") ve ἐκ / ἀπό edatlarıyla ayrılma ("tarladan") bildirir.',
+    detail:
+      'İsim tamlamalarında tamlayan genitivus olur (τοῦ Δικαιοπόλιδος υἱός = Dikaiopolis’in oğlu). Önüne ἐκ veya ἀπό gelirse "dışından / -den" anlamı katar.',
+    tip: 'Articulus işaretleri: τοῦ / τῆς / τοῦ (tekil) · τῶν (bütün cinsler çoğul!).',
+    examples: [
+      { greek: 'ἐκ τοῦ ἀγροῦ', tr: 'tarladan (dışarı)' },
+      { greek: 'ὁ τοῦ Δικαιοπόλιδος υἱός', tr: 'Dikaiopolis’in oğlu' },
+    ],
+  },
+  dativus: {
+    id: 'dativus',
+    label: 'Dativus (-e / -de Hâli)',
+    greekOrLatin: 'Kime? / Nerede? / Ne ile?',
+    simple: 'Kime/neye verildiğini ("sana"), ἐν/πρός/ὑπό edatlarıyla yer ("tarlada, ağaç altında") veya zaman ("ertesi gün") bildirir.',
+    detail:
+      'Dikkat: Yönelme hareketi ("tarlaya doğru gitmek") dativus DEĞİL, εἰς/πρός + accusativus’tur! Dativus "kime söylüyorum/veriyorum" ve sabit yer ("evde, çeşme başında") için kullanılır.',
+    tip: 'Altta iota subscriptum (τῷ, τῇ) veya -οις / -αις görüyorsan o kelime dativus’tur!',
+    examples: [
+      { greek: 'ἐν τῷ ἀγρῷ', tr: 'tarlada (sabit yer)' },
+      { greek: 'τῇ ὑστεραίᾳ', tr: 'ertesi gün (dativus temporis)' },
+    ],
+  },
+  accusativus: {
+    id: 'accusativus',
+    label: 'Accusativus (-i / -e Doğru Hâli)',
+    greekOrLatin: 'Kimi? / Neyi? / Nereye? / Ne kadar süre?',
+    simple: 'Fiilden etkilenen NESNE ("taşı kaldırıyor"), εἰς/πρός ile yön ("tarlaya") ve süre ("uzun süre") bildirir.',
+    detail:
+      'Geçişli fiillerin düz nesnesi her zaman accusativus’tur. Ayrıca zaman kelimeleriyle yalın kullanılınca süreyi (πολὺν χρόνον = uzun süre boyunca), sıfatın nötr hâliyle kullanılınca zarfı (μέγα = yüksek sesle) ifade eder.',
+    tip: 'Articulus işaretleri: τόν / τήν / τό (tekil) · τούς / τάς / τά (çoğul).',
+    examples: [
+      { greek: 'αἴρει τὸν λίθον', tr: 'taşı kaldırıyor (Neyi? Taşı)' },
+      { greek: 'εἰς τὸν ἀγρόν', tr: 'tarlaya / tarlanın içine (Nereye?)' },
+    ],
+  },
+  vocativus: {
+    id: 'vocativus',
+    label: 'Vocativus (Seslenme Hâli)',
+    greekOrLatin: 'ὦ ...! (Ey ...!)',
+    simple: 'Birine doğrudan hitap ederken / seslenirken kullanılan hâl.',
+    detail:
+      'Articulus’un vocativus’u yoktur; onun yerine ὦ ünlemi gelir (çevirirken her zaman "Ey" demek gerekmez, "Ksanthias!", "Baba!" diye çevirebilirsin). O-gövdeli erillerde son ek -ος → -ε olur (δοῦλος → ὦ δοῦλε).',
+    tip: 'ὦ görüyorsan biri birine sesleniyor! (-ος → -ε, -της → -τα: ὦ δέσποτα!).',
+    examples: [
+      { greek: 'ὦ δοῦλε ἀργέ', tr: 'tembel köle!' },
+      { greek: 'ὦ δέσποτα', tr: 'efendim!' },
+    ],
+  },
+  alpha_privativum: {
+    id: 'alpha_privativum',
+    label: 'Alpha Privativum (ἀ- / ἀν-)',
+    greekOrLatin: 'ἀ- (ünlü önünde ἀν-)',
+    simple: 'Kelimenin başına gelip anlamını olumsuz yapan önek (Türkçedeki -siz/-sız gibi).',
+    detail:
+      'Bir kelimenin başına ἀ- (ünlüyle başlıyorsa ἀν-) gelince "olmayan, -sız" anlamı verir. Türkçede ve İngilizcede çok tanıdık kelimeler üretir: a-politik, an-onim, a-teist.',
+    tip: 'ἀ- + ἔργον (iş) → ἀργός (işsiz, tembel)! ἀ- + θάνατος (ölüm) → ἀθάνατος (ölümsüz)!',
+    examples: [
+      { greek: 'ἀργός (< ἀ-εργος)', tr: 'işsiz, tembel' },
+      { greek: 'ἀνόητος (< ἀν-οητος)', tr: 'akılsız' },
+    ],
+  },
+  alpha_purum: {
+    id: 'alpha_purum',
+    label: 'Alpha Purum vs Impurum (1. Çekim)',
+    greekOrLatin: 'ε, ι, ρ sonrası α korunur!',
+    simple: '1. çekim dişil isimlerde -α harfinin η’ya dönüşüp dönüşmeyeceğini belirleyen basit kural.',
+    detail:
+      'İsmin sonundaki -α harfinden hemen önce ε, ι veya ρ varsa α tekil çekim boyunca "saf" (purum) kalır: ἡμέρα → ἡμέρας → ἡμέρᾳ. Başka bir harften sonra geliyorsa tekilde η olur (λύπη) veya gen./dat.’ta η’ya döner (θάλαττα → θαλάττης: impurum).',
+    tip: 'Sadece 3 harfi ezberle: E - İ - R (ε, ι, ρ)! Bunlardan sonra α bozulmaz!',
+    examples: [
+      { greek: 'ὑδρίᾱ → τῆς ὑδρίᾱς', tr: 'ι sonrası: α korundu (purum)' },
+      { greek: 'θάλαττα → τῆς θαλάττης', tr: 'τ sonrası: η oldu (impurum)' },
+    ],
+  },
+  neutrum_cogul: {
+    id: 'neutrum_cogul',
+    label: 'Nötr Çoğul Özne İstisnası',
+    greekOrLatin: 'τὰ ζῷα τρέχει',
+    simple: 'Özne NÖTR ÇOĞUL (τά ... -α) ise, fiil ÇOĞUL DEĞİL, 3. TEKİL çekilir!',
+    detail:
+      'Eski Yunancanın en ünlü (ve sınavda en sevilen!) kuralı: Nötr çoğul özneler tek bir bütün gibi algılandığı için yüklem fiili tekil olur. Tıpkı Türkçede "Hayvanlar koşuyor" (koşuyorlar değil) dememiz gibi!',
+    tip: 'τὰ δένδρα ἐστὶ καλά (Ağaçlar güzeldir) → sıfat çoğul (καλά), ama ἐστί tekil!',
+    examples: [
+      { greek: 'τὰ ζῷα τρέχει', tr: 'Hayvanlar koşuyor (fiil tekil!)' },
+      { greek: 'τὰ ἔργα ἐστὶ πόνοι', tr: 'Bu işler yorgunluktur' },
+    ],
+  },
+  iki_bitimli: {
+    id: 'iki_bitimli',
+    label: 'İki Bitimli Sıfatlar (-ος, -ον)',
+    greekOrLatin: 'ἀργός, -όν · ἄδικος, -ον',
+    simple: 'Ayrı dişil (-η/-ᾱ) biçimi olmayan sıfatlar: -ος biçimi hem eril hem dişil için kullanılır.',
+    detail:
+      'Özellikle bileşik sıfatlar (ἀ- + ἔργον = ἀργός, ἀ- + δίκη = ἄδικος, παρά + νόμος = παράνομος) ayrı bir dişil şekil almaz. Bu yüzden ἡ ἄδικος γυνή ("haksız kadın") derken sıfat -ος ile biter, bu bir hata değildir!',
+    tip: 'Kadın özneyi (ἡ γυνή) niteleyen -ος’lu sıfat görünce şaşırma — bileşik sıfattır!',
+    examples: [
+      { greek: 'ἡ ἄδικος γυνή', tr: 'haksız kadın' },
+      { greek: 'ἡ ἀργὸς κόρη', tr: 'tembel kız' },
+    ],
+  },
+  imperativus: {
+    id: 'imperativus',
+    label: 'Imperativus (Emir Kipi)',
+    greekOrLatin: 'σπεῦδε! · σπεύδετε!',
+    simple: 'Birine bir şey yapmasını (veya μή ile yapmamasını) söyleyen emir biçimi.',
+    detail:
+      'Tekil kişiye (sen): -ε (σπεῦδε = acele et!), kaynaşmalıda -ει (πόνει = çalış!), εἰμί’de ἴσθι (ol!). Çoğul kişiye (siz): -ετε (σπεύδετε = acele edin!), kaynaşmalıda -εῖτε (ποιεῖτε = yapın!). Olumsuz emirde ASLA οὐ değil, daima μή kullanılır!',
+    tip: 'Olumsuz emir = μή + imperativus! (Μὴ καθεῦδε = Uyuma! · Μὴ ἀργὸς ἴσθι = Tembel olma!)',
+    examples: [
+      { greek: 'σπεῦδε, ὦ Ξανθίᾱ', tr: 'Acele et, Ksanthias!' },
+      { greek: 'μὴ μένετε, ὦ βόες', tr: 'Durmayın, öküzler!' },
+    ],
+  },
+  infinitivus: {
+    id: 'infinitivus',
+    label: 'Infinitivus (Mastar: -ειν)',
+    greekOrLatin: 'παιδεύ-ειν · ποιεῖν · εἶναι',
+    simple: 'Fiilin "-mek / -mak" hâli ("yürümek, kaldırmak, olmak").',
+    detail:
+      'Normal -ω fiillerinde -ειν, -έω kaynaşmalılarda -εῖν, εἰμί fiilinde εἶναι olur. Genellikle ἐθέλω (istiyorum), δυνατόν ἐστι (mümkündür), καιρός ἐστι (zamanıdır), ἐν νῷ ἔχω (niyetliyim) gibi yapılarla kullanılır. Olumsuzluğu μή ile yapılır.',
+    tip: 'Cümlede δυνατὸν / ἐθέλω / καιρός görüyorsan yakınında bir -ειν mastarı ara!',
+    examples: [
+      { greek: 'οὐ δυνατόν ἐστιν αἴρειν', tr: 'kaldırmak mümkün değildir' },
+      { greek: 'ἐθέλω θεωρεῖν', tr: 'izlemek istiyorum' },
+    ],
+  },
+  men_de: {
+    id: 'men_de',
+    label: 'μὲν ... δέ Yapısı',
+    greekOrLatin: 'bir yandan ... öte yandan',
+    simple: 'İki şeyi, iki kişiyi veya iki durumu karşılaştıran denge kalıbı.',
+    detail:
+      'Yunanca cümlelerde çok sık görülür. İlk parçaya μέν konur ("kuşkusuz / bir yandan" — Türkçede çoğu zaman hiç çevrilmez!), ikinci parçaya δέ konur ("ise / ama / öte yandan"). Karşıtlık veya sıralama verir.',
+    tip: 'İlk yarıda μέν görünce gözün hemen cümlenin ikinci yarısındaki δέ’yi arasın!',
+    examples: [
+      { greek: 'ὁ μὲν Δικαιόπολις ἐλαύνει, ὁ δὲ δοῦλος φέρει', tr: 'Dikaiopolis sürüyor, köle ise taşıyor.' },
+    ],
+  },
+  sifat_konumu: {
+    id: 'sifat_konumu',
+    label: 'Sıfatın Yeri (Tamlama mı, Yüklem mi?)',
+    greekOrLatin: 'ὁ καλὸς ἀγρός vs καλὸς ὁ ἀγρός',
+    simple: 'Sıfat artikel ile ismin ARASINDAYSA tamlama ("güzel tarla"), DIŞINDAYSA tam cümle ("tarla güzeldir")!',
+    detail:
+      'Eski Yunancada ἐστί ("-dir") çoğu zaman yazılmadan düşer. Bu yüzden sıfatın yeri her şeyi değiştirir:\n• Artikel + SIFAT + İsim (ὁ μικρὸς οἶκος) = "küçük ev" (tamlama)\n• SIFAT + Artikel + İsim (μικρὸς ὁ οἶκος) veya Artikel + İsim + SIFAT (ὁ οἶκος μικρός) = "Ev küçüktür!" (tam cümle!)',
+    tip: 'Araya girdi = sıfat tamlaması. Dışarıda kaldı = "-dir"li yüklem!',
+    examples: [
+      { greek: 'ὁ μικρὸς οἶκος', tr: 'küçük ev (tamlama)' },
+      { greek: 'μικρὸς ὁ οἶκος', tr: 'Ev küçüktür (cümle!)' },
+    ],
+  },
+  nu_efelkistikon: {
+    id: 'nu_efelkistikon',
+    label: 'Hareketli -ν (ἐστί / ἐστίν)',
+    greekOrLatin: 'ἐστί(ν) · εἰσί(ν) · φησί(ν) · -ουσι(ν)',
+    simple: 'Sonraki kelime ünlüyle başlıyorsa veya cümle sonundaysa fiilin sonuna eklenen kaynaştırma -ν harfi.',
+    detail:
+      'ἐστί, εἰσί, φησί ve 3. çoğul -ουσι biçimlerinin sonundaki (ν) sabit değildir. Hemen ardından ünlüyle başlayan bir kelime gelirse veya nokta/virgül/noktalı virgül önündeyse -ν yazılır; ünsüzden önce düşer.',
+    tip: 'Anlamı hiç değiştirmez! Sadece akıcı okunuş içindir.',
+    examples: [
+      { greek: 'καλός ἐστιν ὁ ἀγρός', tr: 'ὁ ünlüyle başladığı için ἐστίν' },
+      { greek: 'καλός ἐστι δοῦλος', tr: 'δ ünsüz olduğu için ἐστί' },
+    ],
+  },
+};

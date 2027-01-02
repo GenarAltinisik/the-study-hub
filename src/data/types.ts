@@ -93,6 +93,13 @@ export interface GrammarBlock {
   watchOut?: string;
 }
 
+export interface GrammarQuickCheck {
+  q: string;
+  options: string[];
+  answerIdx: number;
+  explain: string;
+}
+
 export interface GrammarLesson {
   id: string;
   number: number;
@@ -100,6 +107,7 @@ export interface GrammarLesson {
   greekTitle: string;
   subtitle: string;
   blocks: GrammarBlock[];
+  quickChecks?: GrammarQuickCheck[];
 }
 
 export interface WordToken {

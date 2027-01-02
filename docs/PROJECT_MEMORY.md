@@ -41,8 +41,11 @@
 - **Sözlük Renk / Dönem Ayrımı:**
   - **Eski Yunanca:** PDF'lerde **turuncu** yazılan kelimeler sınavda çıkmıyor (`inFinalExam: false`, `pdfColor: 'orange'`); asla `★ Final` havuzlarına girmez. Karma maddelerde (`mixed`) siyah sınav anlamı + ayrı turuncu not gösterilir.
   - **Latince 1. Dönem:** Slaytlarda sınav dışı renk ayrımı yok; bunun yerine **★ Vize (Ders 1–6: 271 kelime, 3 metin)** ve **◆ Final Yeni (Ders 9–14: 226 kelime, 7 metin)** dönem filtresi tüm sözlük, flashcard, metin, çekim/vurgu, çeviri ve pratik modüllerinde aktif.
-- **Basit ve Derinleştirilebilir Anlatım:**
-  - Ders anlatımları karmaşıklaştırmadan sade verilir; teknik terimlerin üzerine gelince **Athena** pop-up'ı (`HoverPopup`) açılıp detaylı açıklama + örnek gösterir.
+- **Basit ve Derinleştirilebilir Anlatım (Tam İki Dilli Dersler):**
+  - Ders anlatımları karmaşıklaştırmadan sade verilir; teknik terimlerin üzerine gelince **Athena** (`31` terim) veya **Minerva** (`22` terim) pop-up'ı (`HoverPopup`) açılır; tablolarda `?` hover ipuçları (`89` Yunanca, `70` Latince) vardır.
+  - **Eski Yunanca Dersler (5 Ünite · Ders 1–5):** 5. Ders (`-άω/-όω`, `αὐτός` 3 görev, `Participium`, `οὔτε…οὔτε`) dahil her ünitede canlı mini-laboratuvar ve 3 soruluk ders sonu kontrolü (`GrammarLessonQuiz`, `15` soru).
+  - **Latince Dersler (12 Ünite · Vize D1–6 & Final D9–14):** 26 PPTX sunumundaki tüm kural & istisnalar (*Paenultima*, 1–3. isim çekimi istisnaları, `deus`, `vīs`, `Iuppiter`, `UNUS NAUTA`, `is/ea/id`, `esse + Gen./Dat.`, 1–5. fiil grupları), 4 ünite-özel Minerva Canlı Laboratuvarı ve 3 soruluk ders sonu kontrolü (`36` soru).
+  - **İki Dilli Arayüz Eşitliği:** Hem `Sözlük` (2 sütunlu liste + detay kartı + açılır filtre + flashcard) hem `Dersler` (pop-up terim çubuğu + canlı lab + `?` tablo ipuçları + 3 soruluk kontrol) iki dilde birebir aynı tasarım dilindedir.
 - **Çözümleme Odaklı Okuma & Latince Sözdizimi Terminolojisi:**
   - Hem Eski Yunancada hem Latincede cümlenin öğeleri ve sözcük türleri için İstanbul Üniversitesi Klasik Filoloji ders notlarındaki (Doç. Dr. Filiz Cluzeau) **Latince terimler** kullanılır: `Subiectum`, `Praedicatum` (`Praedicatum verbale`, `Verbum copulativum` / `COPULA`, `Nomen praedicativum` / `NOM. PRAED.`), `Obiectum directum`, `Obiectum indirectum`, `Articulus`, `Adiectivum`, `Participium`, `Genetivus`, `Dativus locativus` / `Ablativus`, `Praepositio`, `Coniunctio`, `Adverbium`, `Negatio`, `Infinitivus`, `Vocativus`.
   - Her metinde hem görsel sözdizimi X-Ray (6 lens) hem de kelime kelime Türkçe tahmin yazıp kontrol etme (`Çözümle`) modu vardır.

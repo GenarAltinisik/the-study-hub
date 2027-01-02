@@ -2,20 +2,26 @@ import React, { useState } from 'react';
 import { GRAMMAR_LESSONS } from '../data/grammar';
 import { GLOSSARY } from '../data/glossary';
 import { RichGrammarText, SimpleTooltipWrap, TermTrigger } from '../components/HoverPopup';
+import { GrammarLessonQuiz } from '../components/GrammarLessonQuiz';
 import { IconBolt, IconLayers, IconPuzzle, IconSpark, IconTarget } from '../components/Icons';
 
 const QUICK_TERMS = [
   'accentus',
   'spiritus',
   'contractio',
+  'contractio_alpha',
   'enklitik',
   'proklitik',
   'elisio',
   'postpositivum',
   'articulus',
+  'praedicatum_nominale',
+  'obiectum',
   'alpha_purum',
   'neutrum_cogul',
   'sifat_konumu',
+  'autos',
+  'participium',
   'men_de',
 ];
 
@@ -27,13 +33,15 @@ const InteractiveGrammarLab: React.FC<{ lessonNum: number }> = ({ lessonNum }) =
   const [adjMode, setAdjMode] = useState<'attr' | 'pred'>('attr');
   const [prepIdx, setPrepIdx] = useState(0);
   const [caseIdx, setCaseIdx] = useState(0);
+  const [l5Mode, setL5Mode] = useState<'contract' | 'autos'>('contract');
+  const [l5Idx, setL5Idx] = useState(0);
 
   if (lessonNum === 1) {
     const demos = [
-      { left: 'ποιέ', plus: 'ει', result: 'ποιεῖ', rule: 'ε + ει → εῖ (3. tekil şimdiki)' },
-      { left: 'ποιέ', plus: 'ομεν', result: 'ποιοῦμεν', rule: 'ε + ο → οῦ (1. çoğul)' },
-      { left: 'ποιέ', plus: 'ουσι', result: 'ποιοῦσι', rule: 'ε + ου → οῦ (3. çoğul)' },
-      { left: 'πόνε', plus: 'ε', result: 'πόνει', rule: 'ε + ε → ει (2. tekil EMİR!)' },
+      { left: 'ποιέ', plus: 'ει', result: 'ποιεῖ', rule: 'ε + ει → εῖ (Praes. 3. sg.)' },
+      { left: 'ποιέ', plus: 'ομεν', result: 'ποιοῦμεν', rule: 'ε + ο → οῦ (Praes. 1. pl.)' },
+      { left: 'ποιέ', plus: 'ουσι', result: 'ποιοῦσι', rule: 'ε + ου → οῦ (Praes. 3. pl.)' },
+      { left: 'πόνε', plus: 'ε', result: 'πόνει', rule: 'ε + ε → ει (Imperativus 2. sg.!)' },
       { left: 'ὁρά', plus: 'ει', result: 'ὁρᾷ', rule: 'α + ει → ᾷ (iota alta iner!)' },
     ];
     const d = demos[contractIdx];
@@ -47,6 +55,7 @@ const InteractiveGrammarLab: React.FC<{ lessonNum: number }> = ({ lessonNum }) =
             {demos.map((x, i) => (
               <button
                 key={i}
+                type="button"
                 className={`fun-btn subtle ${i === contractIdx ? 'gold-solid' : ''}`}
                 onClick={() => setContractIdx(i)}
               >
@@ -84,39 +93,41 @@ const InteractiveGrammarLab: React.FC<{ lessonNum: number }> = ({ lessonNum }) =
       <div className="grammar-card" style={{ borderColor: 'rgba(192, 132, 252, 0.55)', background: 'rgba(192, 132, 252, 0.08)' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
           <span style={{ color: '#e9d5ff', fontWeight: 900, fontSize: 13.5, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-            <IconTarget size={14} /> Sıfat Konumu Değiştirici — Artikelin İçi mi, Dışı mı?
+            <IconTarget size={14} /> Adiectivum Konumu — Tamlama mı, Nomen praedicativum mu?
           </span>
           <div style={{ display: 'flex', gap: 8 }}>
             <button
+              type="button"
               className={`fun-btn subtle ${adjMode === 'attr' ? 'active' : ''}`}
               onClick={() => setAdjMode('attr')}
             >
-              Artikelin İÇİNDE (Tamlama)
+              Articulus İÇİNDE (Adiectivum)
             </button>
             <button
+              type="button"
               className={`fun-btn subtle ${adjMode === 'pred' ? 'gold-solid' : ''}`}
               onClick={() => setAdjMode('pred')}
             >
-              Artikelin DIŞINDA (Cümle!)
+              Articulus DIŞINDA (Nomen praed.!)
             </button>
           </div>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
           {adjMode === 'attr' ? (
             <>
-              <span className="morph-piece prefix" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>ὁ <small>ARTİKEL</small></span>
-              <span className="morph-piece stem" style={{ fontSize: '1.4rem', padding: '5px 12px', borderColor: '#c084fc' }}>μικρὸς <small>SIFAT (İÇERİDE)</small></span>
-              <span className="morph-piece ending" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>οἶκος <small>İSİM</small></span>
+              <span className="morph-piece prefix" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>ὁ <small>ARTICULUS</small></span>
+              <span className="morph-piece stem" style={{ fontSize: '1.4rem', padding: '5px 12px', borderColor: '#c084fc' }}>μικρὸς <small>ADIECTIVUM (İÇERİDE)</small></span>
+              <span className="morph-piece ending" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>οἶκος <small>SUBSTANTIVUM</small></span>
               <span style={{ fontSize: 18, color: '#c084fc' }}>⇒</span>
-              <span style={{ fontSize: 16, fontWeight: 900, color: '#fff' }}>“küçük ev” (Sadece tamlama, fiil yok!)</span>
+              <span style={{ fontSize: 16, fontWeight: 900, color: '#fff' }}>“küçük ev” (Sadece sıfat tamlaması, fiil yok!)</span>
             </>
           ) : (
             <>
-              <span className="morph-piece stem" style={{ fontSize: '1.4rem', padding: '5px 12px', borderColor: '#fb7185' }}>μικρὸς <small>SIFAT (DIŞARIDA!)</small></span>
-              <span className="morph-piece prefix" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>ὁ <small>ARTİKEL</small></span>
-              <span className="morph-piece ending" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>οἶκος <small>ÖZNE</small></span>
+              <span className="morph-piece stem" style={{ fontSize: '1.4rem', padding: '5px 12px', borderColor: '#fb7185' }}>μικρὸς <small>NOM. PRAED. (DIŞARIDA!)</small></span>
+              <span className="morph-piece prefix" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>ὁ <small>ARTICULUS</small></span>
+              <span className="morph-piece ending" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>οἶκος <small>SUBIECTUM</small></span>
               <span style={{ fontSize: 18, color: '#2dd4bf' }}>⇒</span>
-              <span style={{ fontSize: 16, fontWeight: 900, color: '#5eead4' }}>“Ev küçüktür!” (ἐστί gizli — tam cümle!)</span>
+              <span style={{ fontSize: 16, fontWeight: 900, color: '#5eead4' }}>“Ev küçüktür!” (Copula ἐστί gizli — Praedicatum nominale!)</span>
             </>
           )}
         </div>
@@ -126,23 +137,24 @@ const InteractiveGrammarLab: React.FC<{ lessonNum: number }> = ({ lessonNum }) =
 
   if (lessonNum === 3) {
     const preps = [
-      { prep: 'εἰς', art: 'τὸν', noun: 'ἀγρόν', cas: '+Accusativus', tr: 'tarlanın içine doğru (hareket ⟶)', col: '#f472b6' },
-      { prep: 'ἐν', art: 'τῷ', noun: 'ἀγρῷ', cas: '+Dativus', tr: 'tarlada (sabit konum ●)', col: '#c084fc' },
-      { prep: 'ἐκ', art: 'τοῦ', noun: 'ἀγροῦ', cas: '+Genitivus', tr: 'tarladan dışarı (ayrılma ⟵)', col: '#a78bfa' },
-      { prep: 'ὑπὸ', art: 'τῷ', noun: 'δένδρῳ', cas: '+Dativus', tr: 'ağacın altında (uyuyor)', col: '#2dd4bf' },
-      { prep: 'ὑπὸ', art: 'τὸ', noun: 'ζυγόν', cas: '+Accusativus', tr: 'boyunduruğun altına (sokuyor)', col: '#34d399' },
+      { prep: 'εἰς', art: 'τὸν', noun: 'ἀγρόν', cas: '+ACCUSATIVUS', tr: 'tarlanın içine doğru (hareket ⟶)', col: '#f472b6' },
+      { prep: 'ἐν', art: 'τῷ', noun: 'ἀγρῷ', cas: '+DAT. LOCATIVUS', tr: 'tarlada (sabit konum ●)', col: '#c084fc' },
+      { prep: 'ἐκ', art: 'τοῦ', noun: 'ἀγροῦ', cas: '+GENETIVUS', tr: 'tarladan dışarı (ayrılma ⟵)', col: '#a78bfa' },
+      { prep: 'ὑπὸ', art: 'τῷ', noun: 'δένδρῳ', cas: '+DAT. LOCATIVUS', tr: 'ağacın altında (sabit konum)', col: '#2dd4bf' },
+      { prep: 'ὑπὸ', art: 'τὸ', noun: 'ζυγόν', cas: '+ACCUSATIVUS', tr: 'boyunduruğun altına (hareket)', col: '#34d399' },
     ];
     const pr = preps[prepIdx];
     return (
       <div className="grammar-card" style={{ borderColor: 'rgba(45, 212, 191, 0.5)', background: 'rgba(45, 212, 191, 0.08)' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
           <span style={{ color: '#5eead4', fontWeight: 900, fontSize: 13.5, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-            <IconSpark size={14} /> Edat & Hâl Pusulası — Aynı İsim, Farklı Yön
+            <IconSpark size={14} /> Praepositio & Casus Pusulası — Aynı İsim, Farklı Hâl
           </span>
           <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
             {preps.map((x, i) => (
               <button
                 key={i}
+                type="button"
                 className={`fun-btn subtle ${i === prepIdx ? 'active' : ''}`}
                 onClick={() => setPrepIdx(i)}
               >
@@ -152,8 +164,8 @@ const InteractiveGrammarLab: React.FC<{ lessonNum: number }> = ({ lessonNum }) =
           </div>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-          <span className="morph-piece prefix" style={{ fontSize: '1.4rem', padding: '5px 12px', borderColor: pr.col }}>{pr.prep} <small>EDAT</small></span>
-          <span className="morph-piece stem" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>{pr.art} <small>ARTİKEL</small></span>
+          <span className="morph-piece prefix" style={{ fontSize: '1.4rem', padding: '5px 12px', borderColor: pr.col }}>{pr.prep} <small>PRAEPOSITIO</small></span>
+          <span className="morph-piece stem" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>{pr.art} <small>ARTICULUS</small></span>
           <span className="morph-piece ending" style={{ fontSize: '1.4rem', padding: '5px 12px' }}>{pr.noun} <small>{pr.cas}</small></span>
           <span style={{ color: pr.col, fontSize: 16, fontWeight: 900 }}>⇒ {pr.tr}</span>
         </div>
@@ -161,38 +173,145 @@ const InteractiveGrammarLab: React.FC<{ lessonNum: number }> = ({ lessonNum }) =
     );
   }
 
-  const cases = [
-    { stem: 'ὑδρί', end: '-ᾱ', art: 'ἡ', role: 'Tekil Özne (ε,ι,ρ sonrası ᾱ!)', tr: 'su testisi' },
-    { stem: 'ὑδρί', end: '-ᾱν', art: 'τὴν', role: 'Tekil Nesne (-i hâli)', tr: 'testiyi' },
-    { stem: 'ὑδρι', end: '-ῶν', art: 'τῶν', role: 'Çoğul Tamlayan (HER ZAMAN -ῶν!)', tr: 'testilerin' },
-    { stem: 'ὑδρί', end: '-ᾱς', art: 'τὰς', role: 'Çoğul Nesne', tr: 'testileri' },
-  ];
-  const cs = cases[caseIdx];
-  return (
-    <div className="grammar-card" style={{ borderColor: 'rgba(244, 114, 182, 0.5)', background: 'rgba(244, 114, 182, 0.08)' }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
-        <span style={{ color: '#f9a8d4', fontWeight: 900, fontSize: 13.5, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-          <IconPuzzle size={14} /> 1. Çekim (Dişil) Kök + Ek İnceleyici (α purum)
-        </span>
-        <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-          {cases.map((c, i) => (
-            <button
-              key={i}
-              className={`fun-btn subtle ${i === caseIdx ? 'active' : ''}`}
-              onClick={() => setCaseIdx(i)}
-            >
-              <span className="greek">{c.art} {c.stem}{c.end.slice(1)}</span>
-            </button>
-          ))}
+  if (lessonNum === 4) {
+    const cases = [
+      { stem: 'ὑδρί', end: '-ᾱ', art: 'ἡ', role: 'Nom. sg. · Subiectum (ε,ι,ρ sonrası ᾱ!)', tr: 'su testisi' },
+      { stem: 'ὑδρί', end: '-ᾱν', art: 'τὴν', role: 'Acc. sg. · Obiectum directum', tr: 'testiyi' },
+      { stem: 'ὑδρι', end: '-ῶν', art: 'τῶν', role: 'Gen. pl. · HER ZAMAN -ῶν!', tr: 'testilerin' },
+      { stem: 'ὑδρί', end: '-ᾱς', art: 'τὰς', role: 'Acc. pl. · Obiectum directum', tr: 'testileri' },
+    ];
+    const cs = cases[caseIdx];
+    return (
+      <div className="grammar-card" style={{ borderColor: 'rgba(244, 114, 182, 0.5)', background: 'rgba(244, 114, 182, 0.08)' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
+          <span style={{ color: '#f9a8d4', fontWeight: 900, fontSize: 13.5, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+            <IconPuzzle size={14} /> 1. Çekim (Femininum) Kök + Ek İnceleyici (α purum)
+          </span>
+          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+            {cases.map((c, i) => (
+              <button
+                key={i}
+                type="button"
+                className={`fun-btn subtle ${i === caseIdx ? 'active' : ''}`}
+                onClick={() => setCaseIdx(i)}
+              >
+                <span className="greek">{c.art} {c.stem}{c.end.slice(1)}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+          <span className="morph-piece prefix" style={{ fontSize: '1.35rem', padding: '5px 12px' }}>{cs.art} <small>ARTICULUS</small></span>
+          <span className="morph-piece stem" style={{ fontSize: '1.35rem', padding: '5px 12px' }}>{cs.stem} <small>KÖK</small></span>
+          <span className="morph-piece ending" style={{ fontSize: '1.35rem', padding: '5px 12px' }}>{cs.end} <small>EK</small></span>
+          <span style={{ color: '#fff', fontSize: 15, fontWeight: 900 }}>⇒ {cs.tr}</span>
+          <span className="pill-tag pill-gold">{cs.role}</span>
         </div>
       </div>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-        <span className="morph-piece prefix" style={{ fontSize: '1.35rem', padding: '5px 12px' }}>{cs.art} <small>ARTİKEL</small></span>
-        <span className="morph-piece stem" style={{ fontSize: '1.35rem', padding: '5px 12px' }}>{cs.stem} <small>KÖK</small></span>
-        <span className="morph-piece ending" style={{ fontSize: '1.35rem', padding: '5px 12px' }}>{cs.end} <small>EK</small></span>
-        <span style={{ color: '#fff', fontSize: 15, fontWeight: 900 }}>⇒ {cs.tr}</span>
-        <span className="pill-tag pill-gold">{cs.role}</span>
+    );
+  }
+
+  // 5. Ders Lab: -άω Contractio & αὐτός 3 Görevi
+  const aContracts = [
+    { left: 'ὁρά', plus: 'ει', result: 'ὁρᾷ', rule: 'α + ει → ᾷ (3. sg. · altta iota!)' },
+    { left: 'ὁρά', plus: 'ομεν', result: 'ὁρῶμεν', rule: 'α + ο → ῶ (o kazanır · 1. pl.)' },
+    { left: 'ὁρά', plus: 'ουσι', result: 'ὁρῶσι', rule: 'α + ου → ῶ (3. pl.)' },
+    { left: 'ὁρά', plus: 'ειν', result: 'ὁρᾶν', rule: 'Infinitivus: ALTTA IOTA YOK!' },
+    { left: 'βοά', plus: 'ει', result: 'βοᾷ', rule: 'α + ει → ᾷ (“bağırıyor”)' },
+  ];
+  const autosModes = [
+    { chips: [{ t: 'οἱ ἄνδρες', s: 'SUBIECTUM', k: 'prefix' as const }, { t: 'αὐτοί', s: 'DIŞARIDA (NOM.)', k: 'stem' as const }], tr: '“Adamların BİZZAT KENDİLERİ” (vurgulayıcı)' },
+    { chips: [{ t: 'ὁρᾷ', s: 'PRAEDICATUM', k: 'prefix' as const }, { t: 'αὐτόν', s: 'OBIECTUM DIR.', k: 'ending' as const }], tr: '“ONU görüyor” (3. şahıs zamiri!)' },
+    { chips: [{ t: 'ὁ', s: 'ARTICULUS', k: 'prefix' as const }, { t: 'αὐτὸς', s: 'İÇERİDE!', k: 'stem' as const }, { t: 'ἀνήρ', s: 'SUBSTANTIVUM', k: 'ending' as const }], tr: '“AYNI adam” (artikelin hemen arkasında!)' },
+  ];
+
+  const ac = aContracts[l5Idx % aContracts.length];
+  const am = autosModes[l5Idx % autosModes.length];
+
+  return (
+    <div className="grammar-card" style={{ borderColor: 'rgba(192, 132, 252, 0.5)', background: 'rgba(192, 132, 252, 0.08)' }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
+        <span style={{ color: '#e9d5ff', fontWeight: 900, fontSize: 13.5, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+          <IconBolt size={14} /> 5. Ders Laboratuvarı — -άω Kaynaşması & αὐτός’un 3 Görevi
+        </span>
+        <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+          <button
+            type="button"
+            className={`fun-btn subtle ${l5Mode === 'contract' ? 'active' : ''}`}
+            onClick={() => { setL5Mode('contract'); setL5Idx(0); }}
+          >
+            -άω Kaynaşması
+          </button>
+          <button
+            type="button"
+            className={`fun-btn subtle ${l5Mode === 'autos' ? 'gold-solid' : ''}`}
+            onClick={() => { setL5Mode('autos'); setL5Idx(0); }}
+          >
+            αὐτός’un 3 Anlamı
+          </button>
+        </div>
       </div>
+
+      {l5Mode === 'contract' ? (
+        <>
+          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
+            {aContracts.map((x, i) => (
+              <button
+                key={i}
+                type="button"
+                className={`fun-btn subtle ${i === l5Idx % aContracts.length ? 'good' : ''}`}
+                onClick={() => setL5Idx(i)}
+              >
+                <span className="greek">{x.result}</span>
+              </button>
+            ))}
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+            <span className="morph-piece stem" style={{ fontSize: '1.35rem', padding: '5px 12px' }}>{ac.left}-</span>
+            <span style={{ fontSize: 20, color: '#5eead4', fontWeight: 900 }}>+</span>
+            <span className="morph-piece ending" style={{ fontSize: '1.35rem', padding: '5px 12px' }}>-{ac.plus}</span>
+            <span style={{ fontSize: 22, color: '#34d399', fontWeight: 900 }}>⟶</span>
+            <span
+              className="greek"
+              style={{
+                fontSize: '1.75rem',
+                padding: '4px 16px',
+                borderRadius: 14,
+                background: 'rgba(52, 211, 153, 0.2)',
+                border: '2px solid #34d399',
+                color: '#fff',
+              }}
+            >
+              {ac.result}
+            </span>
+            <span style={{ color: '#e9d5ff', fontSize: 13.5 }}>{ac.rule}</span>
+          </div>
+        </>
+      ) : (
+        <>
+          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
+            {['1. Bizzat kendisi', '2. Onu (3. şahıs)', '3. Aynı (artikel içi)'].map((lbl, i) => (
+              <button
+                key={i}
+                type="button"
+                className={`fun-btn subtle ${i === l5Idx % autosModes.length ? 'good' : ''}`}
+                onClick={() => setL5Idx(i)}
+              >
+                {lbl}
+              </button>
+            ))}
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+            {am.chips.map((c, i) => (
+              <span key={i} className={`morph-piece ${c.k}`} style={{ fontSize: '1.35rem', padding: '5px 12px' }}>
+                {c.t} <small>{c.s}</small>
+              </span>
+            ))}
+            <span style={{ fontSize: 18, color: '#5eead4', fontWeight: 900 }}>⇒</span>
+            <span style={{ fontSize: 15.5, fontWeight: 900, color: '#6ee7b7' }}>{am.tr}</span>
+          </div>
+        </>
+      )}
     </div>
   );
 };
@@ -215,6 +334,7 @@ export const GrammarModule: React.FC = () => {
             {GRAMMAR_LESSONS.map((l, i) => (
               <button
                 key={l.id}
+                type="button"
                 className={`seg-btn ${i === lessonIdx ? 'active' : ''}`}
                 onClick={() => setLessonIdx(i)}
               >
@@ -225,6 +345,7 @@ export const GrammarModule: React.FC = () => {
         </div>
 
         <button
+          type="button"
           className={`fun-btn subtle ${showTerms ? 'gold-solid' : ''}`}
           onClick={() => setShowTerms((v) => !v)}
         >
@@ -413,6 +534,9 @@ export const GrammarModule: React.FC = () => {
             )}
           </div>
         ))}
+
+        {/* 3 SORULUK DERS SONU KONTROLÜ */}
+        <GrammarLessonQuiz lessonId={lesson.id} checks={lesson.quickChecks} assistantName="Athena" />
       </div>
     </section>
   );

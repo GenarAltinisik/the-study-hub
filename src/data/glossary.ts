@@ -159,13 +159,13 @@ export const GLOSSARY: Record<string, GlossaryTerm> = {
   },
   nominativus: {
     id: 'nominativus',
-    label: 'Nominativus (Yalın Hâl)',
-    greekOrLatin: 'Kim? / Ne?',
-    simple: 'Cümlenin ÖZNESİ! İşi yapan kişi veya şey bu hâldedir.',
+    label: 'Nominativus (Subiectum / Özne Hâli)',
+    greekOrLatin: 'Subiectum · Kim? / Ne?',
+    simple: 'Cümlenin Subiectum’u (öznesi) ve isim cümlesindeki Nomen praedicativum bu hâldedir.',
     detail:
-      'Yükleme "Kim?" veya "Ne?" sorusunu sorduğunda aldığın cevap nominativus olur. Ayrıca "Dikaiopolis çiftçidir" gibi isim cümlelerinde yüklem olan isim/sıfat da nominativus’tur.',
+      'Yükleme "Kim?" veya "Ne?" sorusunu sorduğunda aldığın cevap Nominativus olur (Subiectum). Ayrıca "ὁ Δικαιόπολις αὐτουργός ἐστι" gibi Praedicatum nominale yapılarında yüklem ismi/sıfatı (Nomen praedicativum) da Nominativus’tur.',
     tip: 'Articulus işaretleri: ὁ / ἡ / τό (tekil) · οἱ / αἱ / τά (çoğul).',
-    examples: [{ greek: 'ὁ Δικαιόπολις πονεῖ', tr: 'Dikaiopolis çalışıyor (Kim? Dikaiopolis)' }],
+    examples: [{ greek: 'ὁ Δικαιόπολις πονεῖ', tr: 'Dikaiopolis (Subiectum) çalışıyor' }],
   },
   genitivus: {
     id: 'genitivus',
@@ -182,27 +182,27 @@ export const GLOSSARY: Record<string, GlossaryTerm> = {
   },
   dativus: {
     id: 'dativus',
-    label: 'Dativus (-e / -de Hâli)',
+    label: 'Dativus (Obiectum ind. / Dat. locativus)',
     greekOrLatin: 'Kime? / Nerede? / Ne ile?',
-    simple: 'Kime/neye verildiğini ("sana"), ἐν/πρός/ὑπό edatlarıyla yer ("tarlada, ağaç altında") veya zaman ("ertesi gün") bildirir.',
+    simple: 'Dolaylı tümleç (Obiectum indirectum: "sana"), ἐν/πρός/ὑπό ile sabit yer (Dativus locativus) veya zaman (Dativus temporis) bildirir.',
     detail:
-      'Dikkat: Yönelme hareketi ("tarlaya doğru gitmek") dativus DEĞİL, εἰς/πρός + accusativus’tur! Dativus "kime söylüyorum/veriyorum" ve sabit yer ("evde, çeşme başında") için kullanılır.',
-    tip: 'Altta iota subscriptum (τῷ, τῇ) veya -οις / -αις görüyorsan o kelime dativus’tur!',
+      'Dikkat: Yönelme hareketi ("tarlaya doğru gitmek") Dativus DEĞİL, εἰς/πρός + Accusativus’tur! Dativus "kime söylüyorum/veriyorum" (Obiectum indirectum), sabit yer (ἐν τῷ ἀγρῷ = Dativus locativus) ve birliktelik (ἅμα τῷ παιδί) için kullanılır.',
+    tip: 'Altta iota subscriptum (τῷ, τῇ) veya -οις / -αις görüyorsan o kelime Dativus’tur!',
     examples: [
-      { greek: 'ἐν τῷ ἀγρῷ', tr: 'tarlada (sabit yer)' },
-      { greek: 'τῇ ὑστεραίᾳ', tr: 'ertesi gün (dativus temporis)' },
+      { greek: 'ἐν τῷ ἀγρῷ', tr: 'tarlada (Dativus locativus)' },
+      { greek: 'τῇ ὑστεραίᾳ', tr: 'ertesi gün (Dativus temporis)' },
     ],
   },
   accusativus: {
     id: 'accusativus',
-    label: 'Accusativus (-i / -e Doğru Hâli)',
+    label: 'Accusativus (Obiectum directum)',
     greekOrLatin: 'Kimi? / Neyi? / Nereye? / Ne kadar süre?',
-    simple: 'Fiilden etkilenen NESNE ("taşı kaldırıyor"), εἰς/πρός ile yön ("tarlaya") ve süre ("uzun süre") bildirir.',
+    simple: 'Geçişli fiilin düz tümleci (Obiectum directum), εἰς/πρός ile yön ve süre (Accusativus temporis) bildirir.',
     detail:
-      'Geçişli fiillerin düz nesnesi her zaman accusativus’tur. Ayrıca zaman kelimeleriyle yalın kullanılınca süreyi (πολὺν χρόνον = uzun süre boyunca), sıfatın nötr hâliyle kullanılınca zarfı (μέγα = yüksek sesle) ifade eder.',
+      'Geçişli fiillerin düz tümleci (Obiectum directum) her zaman Accusativus’tur. Ayrıca zaman kelimeleriyle yalın kullanılınca süreyi (πολὺν χρόνον = Accusativus temporis), sıfatın nötr hâliyle kullanılınca zarfı (μέγα = yüksek sesle) ifade eder.',
     tip: 'Articulus işaretleri: τόν / τήν / τό (tekil) · τούς / τάς / τά (çoğul).',
     examples: [
-      { greek: 'αἴρει τὸν λίθον', tr: 'taşı kaldırıyor (Neyi? Taşı)' },
+      { greek: 'αἴρει τὸν λίθον', tr: 'taşı (Obiectum directum) kaldırıyor' },
       { greek: 'εἰς τὸν ἀγρόν', tr: 'tarlaya / tarlanın içine (Nereye?)' },
     ],
   },
@@ -333,6 +333,72 @@ export const GLOSSARY: Record<string, GlossaryTerm> = {
     examples: [
       { greek: 'καλός ἐστιν ὁ ἀγρός', tr: 'ὁ ünlüyle başladığı için ἐστίν' },
       { greek: 'καλός ἐστι δοῦλος', tr: 'δ ünsüz olduğu için ἐστί' },
+    ],
+  },
+  praedicatum_nominale: {
+    id: 'praedicatum_nominale',
+    label: 'Praedicatum nominale (İsim Yüklemi)',
+    greekOrLatin: 'Verbum copulativum + Nomen praedicativum',
+    simple: '“εἰμί (olmak)” bağ fiili ile yüklem olan isim/sıfattan oluşan yüklem yapısı.',
+    detail:
+      'Ders notlarımızda iki tür yüklem ayrılır: Praedicatum verbale (çekimli eylem fiili: πονεῖ, φέρει) ve Praedicatum nominale = Verbum copulativum (εἰμί / ἐστί) + Nomen praedicativum (yüklem ismi/sıfatı: αὐτουργός, μικρός). Nomen praedicativum daima artikelsiz ve Nominativus’tur!',
+    tip: 'εἰμί asla Accusativus almaz; iki tarafı da Nominativus (Subiectum + Nomen praedicativum) yapar!',
+    examples: [
+      { greek: 'ὁ Δικαιόπολις αὐτουργός ἐστιν.', tr: 'Subiectum + Nomen praedicativum + Copula' },
+      { greek: 'μακρός ἐστιν ὁ πόνος.', tr: 'Nomen praedicativum (artikelsiz!) + Copula + Subiectum' },
+    ],
+  },
+  obiectum: {
+    id: 'obiectum',
+    label: 'Obiectum directum & indirectum',
+    greekOrLatin: 'Düz Tümleç (Acc.) · Dolaylı Tümleç (Dat.)',
+    simple: 'Eylemin doğrudan etkilediği öğe Obiectum directum (Acc.), yöneldiği kişi ise Obiectum indirectum (Dat.) olur.',
+    detail:
+      'Geçişli fiilin "Kimi / Neyi?" sorusuna verdiği yanıt Obiectum directum (Casus Accusativus: τὸν λίθον) olur. "Kime / Neye?" sorusuna verdiği yanıt ise Obiectum indirectum (Casus Dativus: τῷ δεσπότῃ) olur.',
+    tip: 'προσχωρέω (yaklaşmak) gibi bazı fiiller doğrudan Dativus (τῇ κρήνῃ) ister.',
+    examples: [
+      { greek: 'αἴρει τὸν λίθον', tr: 'taşı (Obiectum directum · Acc.) kaldırıyor' },
+      { greek: 'τῇ κρήνῃ προσχωροῦσιν', tr: 'çeşmeye (Obiectum indirectum · Dat.) yaklaşıyorlar' },
+    ],
+  },
+  contractio_alpha: {
+    id: 'contractio_alpha',
+    label: '-άω Kaynaşmalı Fiiller (α-Contracta)',
+    greekOrLatin: 'ὁράω → ὁρῶ · ὁρᾷ · ὁρᾶν',
+    simple: 'Gövdesi -α ile biten fiillerde α + e-sesleri ᾱ/ᾷ, α + o-sesleri ise ω olur!',
+    detail:
+      '5. derste karşımıza çıkan ὁράω (görmek) ve βοάω (bağırmak) fiilleri α-gövdeli kaynaşmalıdır. Tek altın kural:\n• α + o/ω/ου → ω (o sesi her zaman kazanır!): ὁρά-ομεν → ὁρῶμεν, ὁρά-ουσι → ὁρῶσι\n• α + ε/ει → ᾱ / ᾷ (ι varsa alta iner!): ὁρά-ει → ὁρᾷ, ὁρά-ετε → ὁρᾶτε, ὁρά-ειν → ὁρᾶν!',
+    tip: 'Mastar ὁρᾶν’da iota alta İNMEZ (çünkü mastar -εν’den gelir), ama 3. tekil ὁρᾷ’da iota ALTA İNER!',
+    examples: [
+      { greek: 'ὁρά-ει → ὁρᾷ', tr: 'görüyor (3. tekil · altta iota!)' },
+      { greek: 'ὁρά-ειν → ὁρᾶν', tr: 'görmek (Infinitivus · iota yok!)' },
+      { greek: 'βοά-ομεν → βοῶμεν', tr: 'bağırıyoruz (α+ο→ω)' },
+    ],
+  },
+  autos: {
+    id: 'autos',
+    label: 'αὐτός, αὐτή, αὐτό (3 Farklı Anlam!)',
+    greekOrLatin: 'bizzat · onu · aynı',
+    simple: 'Cümledeki yeri ve hâline göre 3 tamamen farklı anlam taşıyan sınav favorisi zamir/sıfat!',
+    detail:
+      '1) Yalın/vurgulu veya artikel DIŞINDA (οἱ ἄνδρες αὐτοί): "bizzat kendisi / kendileri" (vurgulayıcı)\n2) Nominativus DIŞI hâllerde tek başına (αὐτόν, αὐτήν, αὐτοῦ, αὐτῷ): 3. şahıs zamiri "onu, ona, onun"\n3) ARTİKEL + αὐτός + İSİM (ὁ αὐτὸς ἀνήρ): "AYNI adam"!',
+    tip: 'Hemen bak: Artikelin hemen arkasındaysa = AYNI. Tek başına Acc./Dat./Gen. ise = ONU/ONA/ONUN. Özne yanındaysa = BİZZAT!',
+    examples: [
+      { greek: 'οἱ ἄνδρες αὐτοὶ ἐθέλουσιν', tr: 'adamların BİZZAT KENDİLERİ istiyor' },
+      { greek: 'ὁρᾷ αὐτόν', tr: 'ONU görüyor (3. şahıs zamiri)' },
+      { greek: 'ὁ αὐτὸς ἀνήρ', tr: 'AYNI adam (artikelin içinde!)' },
+    ],
+  },
+  participium: {
+    id: 'participium',
+    label: 'Participium (Ortaç / Fiil-Sıfat)',
+    greekOrLatin: 'τρέχων · τρέχοντα (koşan)',
+    simple: 'Hem fiil gibi anlam/nesne taşır hem sıfat gibi isme cins, sayı ve hâl bakımından uyar.',
+    detail:
+      '5α metnindeki "λαγὼν ὁρᾷ ἐν τῷ ἀγρῷ τρέχοντα" cümlesinde τρέχοντα ("koşan"), λαγών (Acc. Sg. m.) nesnesini niteleyen şimdiki zaman etken ortacıdır (Participium praesentis). "Tarlada koşan bir tavşan görüyor" diye çevrilir.',
+    tip: 'Gövde + -ων (Nom. m.) / -οντα (Acc. m.) gördüğünde "-en / -an" diye çevir!',
+    examples: [
+      { greek: 'λαγὼν τρέχοντα ὁρᾷ', tr: 'koşan (Acc. m.) bir tavşan görüyor' },
     ],
   },
 };

@@ -239,7 +239,7 @@ const DICT_MAP = new Map(DICTIONARY.map((d) => [d.id, d]));
  * öğrenciyi 6 kez "o" yazmaya zorlamadan gerçek anlamlı kelimelere odaklanır.
  */
 export function isCoreDecodeTarget(tok: SyntaxToken): boolean {
-  if (tok.role === 'artikel' && tok.roleLabel === 'ARTİKEL') return false;
+  if (tok.role === 'artikel' && (tok.roleLabel === 'ARTICULUS' || tok.roleLabel === 'ARTİKEL')) return false;
   if (tok.lemma === 'ὦ' || tok.lemma === 'O') return false;
   return true;
 }

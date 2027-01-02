@@ -34,11 +34,11 @@ interface Props {
 }
 
 const LENSES: { id: ReadingMode; Icon: React.FC<{ size?: number }>; label: string; tip: string }[] = [
-  { id: 'focus', Icon: IconSpark, label: 'Öne Çıkan', tip: 'Kalıplar, sıfatlar, sandviç tamlayanlar ve edat bağları' },
-  { id: 'roles', Icon: IconTarget, label: 'Öğeler', tip: 'Özne, yüklem, nesne, sıfat, artikel, zarf renkleri' },
-  { id: 'art_adj', Icon: IconLink, label: 'Artikel & Sıfat', tip: 'Hangi artikel ve sıfat hangi isme bağlanıyor?' },
-  { id: 'kalip_edat', Icon: IconBolt, label: 'Kalıp & Edat', tip: 'μὲν⇄δέ, τὲ⇄καί, edat+hâl ve -ειν mastarları' },
-  { id: 'morph', Icon: IconPuzzle, label: 'Kök + Ek', tip: 'Kelimeleri ön ek + kök + çekim eki yapbozuna ayır!' },
+  { id: 'focus', Icon: IconSpark, label: 'Öne Çıkan', tip: 'Coniunctio kalıpları, Adiectivum, Genetivus ve Praepositio bağları' },
+  { id: 'roles', Icon: IconTarget, label: 'Öğeler', tip: 'Subiectum, Praedicatum, Obiectum directum, Articulus, Adiectivum renkleri' },
+  { id: 'art_adj', Icon: IconLink, label: 'Articulus & Adiect.', tip: 'Hangi Articulus ve Adiectivum hangi isme bağlanıyor?' },
+  { id: 'kalip_edat', Icon: IconBolt, label: 'Coniunctio & Praep.', tip: 'μὲν⇄δέ, τὲ⇄καί, Praepositio+Casus ve Infinitivus bağları' },
+  { id: 'morph', Icon: IconPuzzle, label: 'Kök + Ek', tip: 'Kelimeleri ön ek + thema + desinentia yapbozuna ayır!' },
   { id: 'anim', Icon: IconPlay, label: 'Adım Adım', tip: 'Cümleyi 5 animasyonlu adımda çöz!' },
   { id: 'decode', Icon: IconPen, label: 'Çözümle', tip: 'Her kelimenin üzerine gelip Türkçe anlamını kendin yaz ve kontrol et!' },
 ];

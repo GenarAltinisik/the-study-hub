@@ -33,8 +33,8 @@ interface Props {
 const LENSES: { id: XRayLens; Icon: React.FC<{ size?: number }>; label: string }[] = [
   { id: 'focus', Icon: IconSpark, label: 'Öne Çıkan' },
   { id: 'roles', Icon: IconTarget, label: 'Öğeler' },
-  { id: 'art_adj', Icon: IconLink, label: 'Sıfat & Tamlayan' },
-  { id: 'kalip_edat', Icon: IconBolt, label: 'Bağlaç & Edat' },
+  { id: 'art_adj', Icon: IconLink, label: 'Adiect. & Gen.' },
+  { id: 'kalip_edat', Icon: IconBolt, label: 'Coniunctio & Praep.' },
   { id: 'morph', Icon: IconPuzzle, label: 'Kök + Ek' },
   { id: 'anim', Icon: IconPlay, label: 'Adım Adım' },
 ];

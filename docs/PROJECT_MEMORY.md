@@ -43,7 +43,8 @@
   - **Latince 1. Dönem:** Slaytlarda sınav dışı renk ayrımı yok; bunun yerine **★ Vize (Ders 1–6: 271 kelime, 3 metin)** ve **◆ Final Yeni (Ders 9–14: 226 kelime, 7 metin)** dönem filtresi tüm sözlük, flashcard, metin, çekim/vurgu, çeviri ve pratik modüllerinde aktif.
 - **Basit ve Derinleştirilebilir Anlatım:**
   - Ders anlatımları karmaşıklaştırmadan sade verilir; teknik terimlerin üzerine gelince **Athena** pop-up'ı (`HoverPopup`) açılıp detaylı açıklama + örnek gösterir.
-- **Çözümleme Odaklı Okuma:**
+- **Çözümleme Odaklı Okuma & Latince Sözdizimi Terminolojisi:**
+  - Hem Eski Yunancada hem Latincede cümlenin öğeleri ve sözcük türleri için İstanbul Üniversitesi Klasik Filoloji ders notlarındaki (Doç. Dr. Filiz Cluzeau) **Latince terimler** kullanılır: `Subiectum`, `Praedicatum` (`Praedicatum verbale`, `Verbum copulativum` / `COPULA`, `Nomen praedicativum` / `NOM. PRAED.`), `Obiectum directum`, `Obiectum indirectum`, `Articulus`, `Adiectivum`, `Participium`, `Genetivus`, `Dativus locativus` / `Ablativus`, `Praepositio`, `Coniunctio`, `Adverbium`, `Negatio`, `Infinitivus`, `Vocativus`.
   - Her metinde hem görsel sözdizimi X-Ray (6 lens) hem de kelime kelime Türkçe tahmin yazıp kontrol etme (`Çözümle`) modu vardır.
 
 ---

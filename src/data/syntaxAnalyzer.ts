@@ -22,27 +22,27 @@ export const ROLE_META: Record<
   ClauseRole,
   { label: string; short: string; color: string; desc: string }
 > = {
-  ozne: { label: 'Özne (Kim / Ne?)', short: 'ÖZNE', color: '#34d399', desc: 'Eylemi yapan kişi veya nesne (Nominativus)' },
-  yuklem: { label: 'Yüklem / Fiil', short: 'YÜKLEM', color: '#fb7185', desc: 'Cümlenin ana eylemi, emri veya ek fiili' },
-  nesne: { label: 'Nesne (Kimi / Neyi?)', short: 'NESNE', color: '#f472b6', desc: 'Eylemden doğrudan etkilenen öğe (-i hâli / Accusativus)' },
-  artikel: { label: 'Artikel (Tanımlık)', short: 'ARTİKEL', color: '#c084fc', desc: 'İsmin cinsiyetini, sayısını ve hâlini haber veren işaretçi' },
-  sifat: { label: 'Sıfat / Niteleyen', short: 'SIFAT', color: '#e879f9', desc: 'İsmi niteleyen veya yüklem olan sıfat' },
-  kalip: { label: 'Kalıp / Bağlaç', short: 'KALIP', color: '#2dd4bf', desc: 'Cümleleri veya çift yapıları (μὲν…δέ, τὲ…καί) bağlar' },
-  edat: { label: 'Edat (İlgi/Yön)', short: 'EDAT', color: '#86efac', desc: 'Önüne geldiği isme yön, yer veya zaman katar' },
-  yer_yon: { label: 'Yer / Yön / Tamlayan', short: 'YER/YÖN', color: '#a78bfa', desc: 'Edatla veya -de/-den/-in hâliyle tümleç kuran isim' },
-  zarf: { label: 'Zarf / Olumsuzluk', short: 'ZARF', color: '#a3e635', desc: 'Fiili zaman, durum, soru veya olumsuzlukla belirler' },
-  seslenme: { label: 'Seslenme (Vocativus)', short: 'SESLENME', color: '#fda4af', desc: 'Doğrudan hitap (Ey...!)' },
+  ozne: { label: 'Subiectum (Özne)', short: 'SUBIECTUM', color: '#34d399', desc: 'Eylemi yapan kişi veya nesne (Casus Nominativus)' },
+  yuklem: { label: 'Praedicatum (Yüklem)', short: 'PRAEDICATUM', color: '#fb7185', desc: 'Praedicatum verbale (fiil), Verbum copulativum (bağ fiil) veya Infinitivus' },
+  nesne: { label: 'Obiectum directum (Düz Tümleç)', short: 'OBIECTUM DIR.', color: '#f472b6', desc: 'Geçişli fiilin doğrudan nesnesi (Casus Accusativus)' },
+  artikel: { label: 'Articulus (Tanımlık)', short: 'ARTICULUS', color: '#c084fc', desc: 'İsmin genus, numerus ve casus’unu gösteren tanımlık' },
+  sifat: { label: 'Adiectivum / Nomen praed.', short: 'ADIECTIVUM', color: '#e879f9', desc: 'İsmi niteleyen sıfat (Adiectivum) veya isim yüklemi (Nomen praedicativum)' },
+  kalip: { label: 'Coniunctio (Bağlaç / Kalıp)', short: 'CONIUNCTIO', color: '#2dd4bf', desc: 'Cümleleri veya çift yapıları (μὲν…δέ, τὲ…καί, et…et) bağlar' },
+  edat: { label: 'Praepositio (Edat)', short: 'PRAEPOSITIO', color: '#86efac', desc: 'Önüne geldiği isme belirli bir casus vererek yer/yön/ilişki kurar' },
+  yer_yon: { label: 'Obiectum ind. / Complementum', short: 'COMPLEMENTUM', color: '#a78bfa', desc: 'Dolaylı tümleç (Obiectum indirectum), Genetivus veya yer/araç tümleci' },
+  zarf: { label: 'Adverbium / Negatio', short: 'ADVERBIUM', color: '#a3e635', desc: 'Zarf (Adverbium) veya olumsuzluk edatı (Negatio)' },
+  seslenme: { label: 'Vocativus (Seslenme)', short: 'VOCATIVUS', color: '#fda4af', desc: 'Doğrudan hitap (Casus Vocativus)' },
 };
 
 const CASE_TR: Record<GramCase, string> = {
-  nom: 'Yalın (Özne)',
-  gen: '-in / -den (Gen.)',
-  dat: '-e / -de (Dat.)',
-  acc: '-i / -e (Acc.)',
-  voc: 'Seslenme (Voc.)',
+  nom: 'Nominativus',
+  gen: 'Genetivus',
+  dat: 'Dativus',
+  acc: 'Accusativus',
+  voc: 'Vocativus',
 };
-const GENDER_TR: Record<GramGender, string> = { m: 'Eril', f: 'Dişil', n: 'Nötr' };
-const NUM_TR: Record<GramNum, string> = { sg: 'Tekil', pl: 'Çoğul' };
+const GENDER_TR: Record<GramGender, string> = { m: 'masc.', f: 'fem.', n: 'neut.' };
+const NUM_TR: Record<GramNum, string> = { sg: 'sg.', pl: 'pl.' };
 
 const POSTPOSITIVES = new Set(['μεν', 'δε', 'δ’', 'ουν', 'γαρ', 'τε', 'τ’']);
 const COPULA_VERBS = new Set(['εστι', 'εστιν', 'ειμι', 'ει', 'εισιν', 'ισθι']);
@@ -280,8 +280,8 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
                   from: mid,
                   to: j,
                   type: 'tamlayan',
-                  label: 'Tamlayan (-in)',
-                  detail: `“${toks[mid].clean}” araya sandviç gibi girip “${cand.clean}” isminin kime ait olduğunu bildiriyor!`,
+                  label: 'Genetivus',
+                  detail: `“${toks[mid].clean}” (Genetivus) araya sandviç gibi girip “${cand.clean}” isminin kime ait olduğunu bildiriyor!`,
                   color: '#a78bfa',
                 });
               }
@@ -289,14 +289,14 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
           }
           const spanLabel =
             j - i > 2
-              ? `Artikel → İsim (${CASE_TR[cand.effCase || 'nom']})`
-              : 'Artikel → İsim';
+              ? `Articulus → Subst. (${CASE_TR[cand.effCase || 'nom']})`
+              : 'Articulus → Substantivum';
           addLink({
             from: i,
             to: j,
             type: 'artikel_isim',
             label: spanLabel,
-            detail: `“${art.clean}” tanımlığı, “${cand.clean}” (${cand.info.meaningTr}) ismine cinsiyet, sayı ve hâl bakımından bağlıdır.`,
+            detail: `“${art.clean}” (Articulus), “${cand.clean}” (${cand.info.meaningTr}) ismine cinsiyet, sayı ve hâl bakımından bağlıdır.`,
             color: '#c084fc',
           });
           return;
@@ -556,8 +556,8 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
         from: i,
         to: target.idx,
         type: 'edat_hal',
-        label: 'Seslenme (Voc.)',
-        detail: `“ὦ” seslenme ünlemi “${target.clean}” hitabını işaretler.`,
+        label: 'Vocativus',
+        detail: `“ὦ” (Interiectio) seslenme ünlemi “${target.clean}” (Vocativus) hitabını işaretler.`,
         color: '#fda4af',
       });
     }
@@ -622,12 +622,12 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
         type: 'sifat_isim',
         label:
           adj.info.kind === 'part'
-            ? 'Ortaç → İsim'
+            ? 'Participium → Subiectum'
             : isPredicative
-            ? 'Yüklem sıfatı → Özne'
-            : 'Sıfat → İsim',
+            ? 'Nomen praedicativum → Subiectum'
+            : 'Adiectivum → Substantivum',
         detail: isPredicative
-          ? `“${adj.clean}” (${adj.info.meaningTr}) artikelin dışında durarak “${target.clean}” öznesinin yüklemi olur!`
+          ? `“${adj.clean}” (${adj.info.meaningTr}) artikelin dışında durarak “${target.clean}” (Subiectum) öznesinin Nomen praedicativum’u olur!`
           : `“${adj.clean}” (${adj.info.meaningTr}) sıfatı, “${target.clean}” (${target.info.meaningTr}) ismini hâl, sayı ve cinsiyet uyumuyla niteler.`,
         color: '#e879f9',
       });
@@ -657,8 +657,8 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
           from: bestTrig,
           to: i,
           type: 'mastar',
-          label: 'Mastar (-mek)',
-          detail: `“${toks[bestTrig].clean}” yapısı “${toks[i].clean}” (${toks[i].info.meaningTr}) mastarını yönetir!`,
+          label: 'Infinitivus',
+          detail: `“${toks[bestTrig].clean}” yapısı “${toks[i].clean}” (${toks[i].info.meaningTr}) mastarını (Infinitivus) yönetir!`,
           color: '#fb923c',
           dashed: true,
         });
@@ -734,8 +734,8 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
         from: bestVerb,
         to: j,
         type: 'yuklem_nesne',
-        label: 'Yüklem → Nesne',
-        detail: `“${v.clean}” (${v.info.meaningTr}) eyleminin belirtili nesnesi (-i hâli): “${obj.clean}” (${obj.info.meaningTr}).`,
+        label: 'Praedicatum → Obiectum dir.',
+        detail: `“${v.clean}” (${v.info.meaningTr}) eyleminin Obiectum directum’u (Accusativus): “${obj.clean}” (${obj.info.meaningTr}).`,
         color: '#f472b6',
       });
     }
@@ -768,10 +768,18 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
         from: bestSubj,
         to: i,
         type: 'ozne_yuklem',
-        label: 'Özne → Yüklem',
-        detail: `“${toks[bestSubj].clean}” öznesi, “${v.clean}” (${v.info.meaningTr}) yüklemiyle kişi ve sayı bakımından uyumludur!`,
+        label: 'Subiectum → Praedicatum',
+        detail: `“${toks[bestSubj].clean}” (Subiectum), “${v.clean}” (${v.info.meaningTr}, Praedicatum) ile kişi ve sayı bakımından uyumludur!`,
         color: '#34d399',
       });
+    }
+  }
+
+  // Yüklem sıfatı (Nomen praedicativum) bağlantısı taşıyan token indekslerini belirle
+  const predNomIndices = new Set<number>();
+  for (const l of links) {
+    if (l.type === 'sifat_isim' && (l.label.startsWith('Nomen') || l.label.startsWith('Yüklem'))) {
+      predNomIndices.add(l.from);
     }
   }
 
@@ -782,26 +790,46 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
     const dict = lookupDict(t.info.lemma, t.clean);
 
     let role: ClauseRole = 'zarf';
+    let customLabel: string | undefined;
+
     if (t.info.kind === 'article') {
       role = t.isPronominalArticle ? 'ozne' : 'artikel';
+      customLabel = t.isPronominalArticle ? 'SUBIECTUM' : 'ARTICULUS';
     } else if (t.info.kind === 'verb' || t.info.kind === 'inf') {
       role = 'yuklem';
+      if (t.info.kind === 'inf') customLabel = 'INFINITIVUS';
+      else if (COPULA_VERBS.has(t.norm)) customLabel = 'COPULA';
+      else customLabel = 'PRAEDICATUM';
     } else if (t.info.kind === 'adj' || t.info.kind === 'part') {
       role = t.effCase === 'voc' ? 'seslenme' : 'sifat';
+      if (t.effCase === 'voc') customLabel = 'VOCATIVUS';
+      else if (t.info.kind === 'part') customLabel = 'PARTICIPIUM';
+      else if (predNomIndices.has(t.idx)) customLabel = 'NOM. PRAED.';
+      else customLabel = 'ADIECTIVUM';
     } else if (t.info.kind === 'prep') {
       role = 'edat';
+      customLabel = 'PRAEPOSITIO';
     } else if (t.info.kind === 'conj') {
       role = 'kalip';
+      customLabel = 'CONIUNCTIO';
     } else if (t.info.kind === 'voc_mark' || t.effCase === 'voc') {
       role = 'seslenme';
+      customLabel = 'VOCATIVUS';
     } else if (t.info.kind === 'adv' || t.info.kind === 'interj') {
       role = 'zarf';
+      customLabel = NEGATIONS.has(t.norm) ? 'NEGATIO' : t.info.kind === 'interj' ? 'INTERIECTIO' : 'ADVERBIUM';
     } else if (t.governedByPrep !== undefined || t.effCase === 'dat' || t.effCase === 'gen') {
       role = 'yer_yon';
+      if (t.governedByPrep !== undefined && t.effCase === 'dat') customLabel = 'DAT. LOC.';
+      else if (t.governedByPrep !== undefined) customLabel = 'COMPLEMENTUM';
+      else if (t.effCase === 'dat') customLabel = 'OBIECTUM IND.';
+      else if (t.effCase === 'gen') customLabel = 'GENETIVUS';
     } else if (t.effCase === 'acc') {
       role = 'nesne';
+      customLabel = 'OBIECTUM DIR.';
     } else if (t.effCase === 'nom') {
       role = 'ozne';
+      customLabel = 'SUBIECTUM';
     }
 
     const examFlag: 'exam' | 'orange' | 'extra' = dict
@@ -815,8 +843,8 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
     let meaningTr = t.info.meaningTr;
     let note = t.info.note;
     if (t.isPronominalArticle) {
-      meaningTr = t.effNum === 'pl' ? 'onlar (zamirleşmiş artikel!)' : 'o (zamirleşmiş artikel!)';
-      note = 'Arkasından isim gelmeden δέ ile durduğunda artikel “o ise / onlar ise” zamirine dönüşür!';
+      meaningTr = t.effNum === 'pl' ? 'onlar (zamirleşmiş articulus!)' : 'o (zamirleşmiş articulus!)';
+      note = 'Arkasından isim gelmeden δέ ile durduğunda articulus “o ise / onlar ise” zamirine dönüşür!';
     }
 
     return {
@@ -826,7 +854,7 @@ export function analyzeSentence(sentence: ReadingSentence): AnalyzedSentence {
       lemma: t.info.lemma,
       meaningTr,
       role,
-      roleLabel: ROLE_META[role].short,
+      roleLabel: customLabel || ROLE_META[role].short,
       gramTag: formatCaseInfo(t.info, t.effCase),
       caseInfo: formatCaseInfo(t.info, t.effCase),
       parts: t.info.parts,

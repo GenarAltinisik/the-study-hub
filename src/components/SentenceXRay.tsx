@@ -43,19 +43,19 @@ interface ComputedArc {
 function shortArcLabel(link: SyntaxLink): string {
   switch (link.type) {
     case 'artikel_isim':
-      return 'Artikel';
+      return 'Articulus';
     case 'tamlayan':
-      return 'Tamlayan (-in)';
+      return 'Genetivus';
     case 'ozne_yuklem':
-      return 'Özne → Fiil';
+      return 'Subiectum → Praed.';
     case 'yuklem_nesne':
-      return 'Nesne';
+      return 'Obiectum dir.';
     case 'mastar':
-      return 'Mastar';
+      return 'Infinitivus';
     case 'sifat_isim':
-      if (link.label.startsWith('Yüklem')) return 'Yüklem sıfatı';
-      if (link.label.startsWith('Ortaç')) return 'Ortaç';
-      return 'Sıfat';
+      if (link.label.startsWith('Yüklem') || link.label.startsWith('Nomen')) return 'Nomen praed.';
+      if (link.label.startsWith('Ortaç') || link.label.startsWith('Part')) return 'Participium';
+      return 'Adiectivum';
     case 'kalip':
       return link.label.replace(' kalıbı', '').replace(' (hem…hem)', '').replace(' (ne…ne)', '');
     default:
@@ -81,28 +81,28 @@ const ANIM_STEP_LINKS: Record<number, SyntaxLinkType[]> = {
 
 export const ANIM_STEP_DESC: Record<number, { title: string; text: string; color: string }> = {
   1: {
-    title: '1. Adım · Yüklemi / Fiili Bul!',
-    text: 'Antik Yunanca cümleyi çözmeye hep fiilden başla: Kişi eki (-ει, -ουσι, -ομεν) veya emir eki (-ε, -ετε) eylemi kimin yaptığını hemen ele verir.',
+    title: '1. Adım · Praedicatum (Yüklem)',
+    text: 'Cümleyi çözmeye hep yüklemden başla: Praedicatum verbale (çekimli fiil) veya Verbum copulativum (bağ fiil) kişi ve sayıyı hemen ele verir.',
     color: '#fb7185',
   },
   2: {
-    title: '2. Adım · Özneyi Yakala!',
-    text: 'Yalın hâldeki (Nominativus) isimler veya zamirler fiile zümrüt yayla bağlanır: Eylemi kim yapıyor?',
+    title: '2. Adım · Subiectum (Özne)',
+    text: 'Casus Nominativus’taki isim veya zamirler yükleme zümrüt yayla bağlanır: Subiectum (özne) kim/ne?',
     color: '#34d399',
   },
   3: {
-    title: '3. Adım · Artikel, Sıfat & Nesneler!',
-    text: 'Hangi artikel hangi isme bağlı, sıfat kimi niteliyor ve fiilin -i hâlindeki (Accusativus) nesnesi ne? Yayları takip et!',
+    title: '3. Adım · Obiectum directum, Adiectivum & Genetivus',
+    text: 'Accusativus düz tümleç (Obiectum directum), niteleyen sıfat (Adiectivum), Nomen praedicativum ve Genetivus tamlayan bağlarını takip et!',
     color: '#c084fc',
   },
   4: {
-    title: '4. Adım · Kalıplar, Edatlar & Mastarlar!',
-    text: 'μὲν ⇄ δέ, τὲ ⇄ καί gibi çift yapılar, edat+hâl bağları ve -ειν mastarları cümlenin iskeletini birleştirir.',
+    title: '4. Adım · Coniunctio, Praepositio & Infinitivus',
+    text: 'Bağlaç kalıpları (Coniunctio), edat+hâl bağları (Praepositio) ve mastar tümleçleri (Infinitivus) cümlenin iskeletini tamamlar.',
     color: '#2dd4bf',
   },
   5: {
-    title: '5. Adım · Büyük Resim & Doğal Çeviri!',
-    text: 'Tüm öğeler ve bağlantılar açıldı! İstediğin kelimenin üzerine gelerek sadece onun bağlarını ışıklandırabilirsin.',
+    title: '5. Adım · Syntaxis (Tam Çözümleme)',
+    text: 'Tüm öğeler ve bağlar açıldı! İstediğin kelimenin üzerine gelerek yalnızca ona bağlı sözdizimi yaylarını ışıklandırabilirsin.',
     color: '#e879f9',
   },
 };

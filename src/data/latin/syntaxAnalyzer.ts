@@ -48,16 +48,17 @@ function cleanLat(raw: string): string {
 }
 
 const CASE_LABEL: Record<LatCase, string> = {
-  nom: 'Nom. (Özne)',
-  voc: 'Voc. (Seslenme)',
-  gen: 'Gen. (-in)',
-  dat: 'Dat. (-e/-a)',
-  acc: 'Acc. (Nesne)',
-  abl: 'Abl. (-de/-den/ile)',
+  nom: 'Nominativus',
+  voc: 'Vocativus',
+  gen: 'Genetivus',
+  dat: 'Dativus',
+  acc: 'Accusativus',
+  abl: 'Ablativus',
 };
 
-const GEN_LABEL: Record<LatGen, string> = { m: 'Eril', f: 'Dişil', n: 'Nötr' };
-const NUM_LABEL: Record<LatNum, string> = { sg: 'Tekil', pl: 'Çoğul' };
+const GEN_LABEL: Record<LatGen, string> = { m: 'masc.', f: 'fem.', n: 'neut.' };
+const NUM_LABEL: Record<LatNum, string> = { sg: 'sg.', pl: 'pl.' };
+const LAT_COPULAS = new Set(['sum', 'es', 'est', 'sumus', 'estis', 'sunt', 'eram', 'eras', 'erat', 'eramus', 'eratis', 'erant', 'ero', 'eris', 'erit', 'erimus', 'eritis', 'erunt']);
 
 // 10 Okuma Parçasındaki 288 benzersiz sözcüğün tamamı için kesin morfolojik sözlük!
 const LEX: Record<string, LatLex> = {
@@ -362,17 +363,24 @@ const LEX: Record<string, LatLex> = {
   necavit: { lemma: 'neco, -āre', tr: 'öldürdü', kind: 'verb', v: 'Perf. 3. sg.', note: 'neco’nun Perfectum 3. tekil biçimi.' },
 };
 
-function roleFor(lex: LatLex, afterPrep: boolean): { role: ClauseRole; label: string } {
-  if (lex.kind === 'verb' || lex.kind === 'inf') return { role: 'yuklem', label: lex.kind === 'inf' ? 'MASTAR' : 'YÜKLEM' };
-  if (lex.kind === 'prep') return { role: 'edat', label: 'EDAT' };
-  if (lex.kind === 'conj') return { role: 'kalip', label: 'BAĞLAÇ' };
-  if (lex.kind === 'adv') return { role: 'zarf', label: 'ZARF' };
-  if (lex.kind === 'interj' || lex.c === 'voc') return { role: 'seslenme', label: 'SESLENME' };
-  if (lex.kind === 'adj') return { role: 'sifat', label: 'SIFAT' };
-  if (afterPrep || lex.c === 'abl' || lex.c === 'dat') return { role: 'yer_yon', label: lex.c === 'dat' ? 'YÖNELME' : 'TÜMLEÇ' };
-  if (lex.c === 'acc') return { role: 'nesne', label: 'NESNE' };
-  if (lex.c === 'gen') return { role: 'artikel', label: 'TAMLAYAN' };
-  return { role: 'ozne', label: 'ÖZNE' };
+function roleFor(lex: LatLex & { low: string }, afterPrep: boolean, nearCopula: boolean): { role: ClauseRole; label: string } {
+  if (lex.kind === 'inf') return { role: 'yuklem', label: 'INFINITIVUS' };
+  if (lex.kind === 'verb') {
+    return { role: 'yuklem', label: LAT_COPULAS.has(lex.low) ? 'COPULA' : 'PRAEDICATUM' };
+  }
+  if (lex.kind === 'prep') return { role: 'edat', label: 'PRAEPOSITIO' };
+  if (lex.kind === 'conj') return { role: 'kalip', label: 'CONIUNCTIO' };
+  if (lex.kind === 'adv') return { role: 'zarf', label: lex.low === 'non' ? 'NEGATIO' : 'ADVERBIUM' };
+  if (lex.kind === 'interj' || lex.c === 'voc') return { role: 'seslenme', label: lex.kind === 'interj' ? 'INTERIECTIO' : 'VOCATIVUS' };
+  if (lex.kind === 'adj') {
+    return { role: 'sifat', label: nearCopula && lex.c === 'nom' ? 'NOM. PRAED.' : 'ADIECTIVUM' };
+  }
+  if (afterPrep) return { role: 'yer_yon', label: lex.c === 'abl' ? 'ABLATIVUS' : 'COMPLEMENTUM' };
+  if (lex.c === 'dat') return { role: 'yer_yon', label: 'OBIECTUM IND.' };
+  if (lex.c === 'abl') return { role: 'yer_yon', label: 'ABLATIVUS' };
+  if (lex.c === 'acc') return { role: 'nesne', label: 'OBIECTUM DIR.' };
+  if (lex.c === 'gen') return { role: 'artikel', label: 'GENETIVUS' };
+  return { role: 'ozne', label: nearCopula ? 'NOM. PRAED.' : 'SUBIECTUM' };
 }
 
 export function analyzeLatinSentence(sentence: ReadingSentence): AnalyzedSentence {
@@ -429,7 +437,9 @@ export function analyzeLatinSentence(sentence: ReadingSentence): AnalyzedSentenc
   const tokens: SyntaxToken[] = lexItems.map((lx, idx) => {
     const prevPrep = idx > 0 && lexItems[idx - 1].kind === 'prep';
     const prev2Prep = idx > 1 && lexItems[idx - 2].kind === 'prep' && lexItems[idx - 1].kind === 'adj';
-    const { role, label } = roleFor(lx, prevPrep || prev2Prep);
+    // Verbum copulativum (est/sunt/erat/erit) hemen solunda ise yüklem sıfatı/ismi (Nomen praedicativum)
+    const afterCopula = idx > 0 && LAT_COPULAS.has(lexItems[idx - 1].low);
+    const { role, label } = roleFor(lx, prevPrep || prev2Prep, afterCopula);
     const dictHit = LATIN_DICT_BY_SEARCH[lx.lemma.split(/[,(\s]/)[0].toLowerCase()];
     const caseBits: string[] = [];
     if (lx.c) caseBits.push(CASE_LABEL[lx.c]);
@@ -516,8 +526,8 @@ export function analyzeLatinSentence(sentence: ReadingSentence): AnalyzedSentenc
           i,
           j,
           'sifat_isim',
-          'Sıfat → İsim',
-          `${lx.clean} ve ${nb.clean} cinsiyet, sayı ve hâl (${CASE_LABEL[lx.c]}) uyumu taşır.`,
+          'Adiectivum',
+          `${lx.clean} (Adiectivum) ile ${nb.clean} genus, numerus ve casus (${CASE_LABEL[lx.c]}) uyumu taşır.`,
           '#e879f9',
           { dashed: true }
         );
@@ -539,7 +549,7 @@ export function analyzeLatinSentence(sentence: ReadingSentence): AnalyzedSentenc
             i,
             j,
             'tamlayan',
-            'Gen. (-in)',
+            'Genetivus',
             `${lx.clean} (Genetivus) "${nb.clean}" ismini tamlar (-in).`,
             '#c084fc'
           );
@@ -565,8 +575,8 @@ export function analyzeLatinSentence(sentence: ReadingSentence): AnalyzedSentenc
           i,
           best,
           'mastar',
-          '+ Mastar',
-          `${lexItems[i].clean} + ${lexItems[best].clean} (mastar tümleci).`,
+          '+ Infinitivus',
+          `${lexItems[i].clean} + ${lexItems[best].clean} (Infinitivus tümleci).`,
           '#2dd4bf',
           { dashed: true }
         );
@@ -585,8 +595,8 @@ export function analyzeLatinSentence(sentence: ReadingSentence): AnalyzedSentenc
             i,
             j,
             'ozne_yuklem',
-            'Özne → Fiil',
-            `${lx.clean} (Nominativus özne) → ${lexItems[j].clean} (yüklem).`,
+            'Subiectum → Praed.',
+            `${lx.clean} (Subiectum · Nominativus) → ${lexItems[j].clean} (Praedicatum).`,
             '#34d399'
           );
           break;

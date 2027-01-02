@@ -2,6 +2,184 @@ import type { GrammarLesson } from './types';
 
 export const GRAMMAR_LESSONS: GrammarLesson[] = [
   {
+    id: 'ders-0-alfabe',
+    number: 0,
+    title: 'Giriş, Dil Tarihi, Lehçeler, Alfabe & Spīritus',
+    greekTitle: 'ΕΙΣΑΓΩΓΗ · ΑΛΦΑΒΗΤΟΝ',
+    subtitle: 'Hint-Avrupa ailesi, Girit/Miken (Linear A–B), Yunan lehçeleri, Fenike harfleri, 24+4 harf & Spīritus — sınav özeti.',
+    blocks: [
+      {
+        id: 'd0-intro',
+        title: '1. Hint-Avrupa Ailesi, Hellen / Yunan / Grek & Uygarlıklar',
+        badge: 'GİRİŞ',
+        summary:
+          'Eski Yunanca; Sanskrit, Farsça, Latince (ve Latin dilleri), Kelt, Germanik, İskandinav, Slav, Baltık, Ermenice ve Hititçeyi içeren büyük Hint-Avrupa dil ailesinin üyesidir. Yunanların kendi adları, uygarlık katmanları ve {{linear_b|ilk Yunan yazısı}} sınavların temel konularıdır:',
+        bullets: [
+          'İsimlerin Kökeni: Türkçe “Yunan” Batı Anadolu’daki İonlardan gelir. Antik Yunanlar kendilerine Hellenler (Ἕλληνες), dillerine Hellenikē (ἡ Ἑλληνικὴ γλῶττα), yurtlarına Hellas (Ἑλλάς) derdi; Romalılar ise Grekler (Graeci) derdi. Yunanca konuşmayanlar = barbaros (“yabancı”).',
+          'Hellas Kavramının Gelişimi: Homeros’ta henüz tüm Yunanları kapsayan genel ad yoktur; Hellenler yalnızca Peleus oğlu Akhilleus’un Thessalia/Phthia’daki kavmidir (Il. 2.683, 9.395). Hesiodos’ta Hellas Yunan anakarasını (İşler ve Günler 653), Herodotos’ta bazen anakarayı (8.44, 47) bazen Hellenlerin yaşadığı tüm bölgeleri (1.92) ifade eder.',
+          'Girit (Minos) Uygarlığı: M.Ö. 2400–1400, başkent Knossos (efsanevi kral Minos). Yazıları Linear A henüz çözülmemiştir ve Yunanca olmadığı söylenir.',
+          '{{linear_b|Miken Uygarlığı (Akhalar / Mykēnaioi)}}: M.Ö. 2. bin, Peloponnesos merkezleri Mykēnai, Argos, Tiryns (Argolis) ve Pylos (Messenia). Girit Linear A’sından uyarladıkları ~90 işaretlik hece yazısı Linear B’yi 1952’de İngiliz mimar Michael G. Ventris ve lehçe uzmanı John Chadwick çözüp Yunanca olduğunu saptadı! Miken M.Ö. ~1200’de çökünce Linear B yok oldu.',
+          'Karanlık Çağ (M.Ö. 12.–8. yy) & Ege Göçleri: M.Ö. 1250’lerden itibaren Ege Göçleri, M.Ö. 1200–1000 arasında Dor göçleri yaşandı (M.Ö. ~1150 Miken kaleleri tahrip oldu); Akhalar Batı Anadolu kıyılarına ve Kıbrıs’a göç etti.',
+        ],
+        watchOut:
+          'Linear B tabletlerinin dili Homeros’a yakın çok eski bir Yunancadır, fakat mal sayımlarını listelediği için edebî bir değeri yoktur!',
+      },
+      {
+        id: 'd0-dialects',
+        title: '2. Yunan Lehçeleri & Yeni Alfabe (Phoinikeia Grammata)',
+        badge: 'LEHÇELER',
+        summary:
+          'M.Ö. 700’lerde Yunanlar {{lehceler|lehçelerine göre üç temel kavme}} ayrılmıştı: Aioller, Dorlar ve İonlar. M.Ö. 8. yüzyılda ise {{phoinikeia|Fenikelilerden alınan 22 ünsüzlü alfabeye}} sesli harfler icat edilerek bugünkü Yunan alfabesi yaratıldı (Herodotos 5.58.2: phoinikeia grammata).',
+        table: {
+          title: 'Eski Yunan Lehçeleri ve Tarihsel Gelişimi',
+          headers: ['Lehçe', 'Coğrafi Yayılım / Dönem', 'Önemli Yazarlar & Özellik'],
+          rows: [
+            {
+              label: 'Aiol',
+              labelTip: 'Dor lehçesine İon’dan daha yakındır',
+              cells: [
+                { text: 'Aiolis (Manisa), Lesbos, Boiotia, Thessalia' },
+                { text: 'Dor lehçesine İon’dan daha yakındır' },
+              ],
+            },
+            {
+              label: 'Dor',
+              cells: [
+                { text: 'Doris, G./D. Peloponnesos, Girit, Karia, G. İtalya, Sicilya' },
+                { text: 'M.Ö. 1200–1000 göçleriyle yayıldı' },
+              ],
+            },
+            {
+              label: 'İon (Eski & Yeni)',
+              labelTip: 'Attika lehçesi İon’dan doğmuştur',
+              cells: [
+                { text: 'İonia, Attika, Ege adaları, Euboia, Sicilya' },
+                { text: 'Eski İon: Homeros · Yeni İon (M.Ö. 5. yy): Herodotos', highlight: true },
+              ],
+            },
+            {
+              label: 'Attika',
+              labelTip: 'Derslerimizde öğrendiğimiz klasik lehçe!',
+              cells: [
+                { text: 'Atina (M.Ö. ~500–300)', highlight: true },
+                { text: 'Sophokles, Thukydides, Platon — en gelişkin edebî lehçe!', tip: 'Yunanca öğretimine ilk olarak Attika lehçesiyle başlanır.', highlight: true },
+              ],
+            },
+            {
+              label: 'Arkadia–Kıbrıs',
+              cells: [{ text: 'Arkadia ve Kıbrıs' }, { text: 'Bu lehçede edebî eser bulunmaz', tip: 'Sınavda ayırt edici detay!' }],
+            },
+            {
+              label: 'Koinē (Ortak Lehçe)',
+              labelTip: 'Sonrasında Bizans lehçesi → Romaikē (Rumca)',
+              cells: [
+                { text: 'Büyük İskender fetihleri + M.Ö. 285 II. Ptolemaios (Aleksandreia)' },
+                { text: 'Attika’nın yerel etkilerle dönüşümü → sonra Bizans → Romaikē', highlight: true },
+              ],
+            },
+          ],
+        },
+      },
+      {
+        id: 'd0-alphabet',
+        title: '3. Klasik Yunan Alfabesi (24 Harf) & Kaybolan 4 Eski Harf',
+        badge: 'ALFABE',
+        summary:
+          'Klasik Devir’de Yunan alfabesi 24 harften oluşur: 17 ünsüz (Lat. consonans) + 7 ünlü (Lat. vocalis). {{digamma|Daha eski dönemlerde 28 harf vardı}}; düşen 4 harf rakam işareti olarak kalmıştır.',
+        formula: '7 Ünlü (vocalis):  Daima Kısa: ε, ο   ·   Daima Uzun: η, ω   ·   Kısa veya Uzun: α, ι, υ',
+        table: {
+          title: '24 Harfli Klasik Yunan Alfabesi (Adı, Harf Çevirisi ve Özel Kurallar)',
+          headers: ['Büyük / Küçük', 'Yunanca Adı', 'Adı', 'Çeviri & Söyleniş'],
+          rows: [
+            { label: 'Α  α', cells: [{ text: 'ἄλφα' }, { text: 'alpha' }, { text: 'a (kısa ya da uzun: ᾰ / ᾱ)' }] },
+            { label: 'Β  β / ϐ', labelTip: 'ϐ asla kelime başında kullanılmaz!', cells: [{ text: 'βῆτα' }, { text: 'bēta' }, { text: 'b (β başta/içte; ϐ yalnız içte: βέϐηλος)', tip: 'Sınav notu: ϐ şekli kelime başında kullanılmaz!', highlight: true }] },
+            { label: 'Γ  γ', cells: [{ text: 'γάμμα' }, { text: 'gamma' }, { text: 'g (γ, κ, χ, ξ önünde “ng”)' }] },
+            { label: 'Δ  δ', cells: [{ text: 'δέλτα' }, { text: 'delta' }, { text: 'd' }] },
+            { label: 'Ε  ε', cells: [{ text: 'ἒ ψιλόν' }, { text: 'epsilon' }, { text: 'e (DAİMA kısa: ĕ)', highlight: true }] },
+            { label: 'Ζ  ζ', cells: [{ text: 'ζῆτα' }, { text: 'zēta' }, { text: 'z (ds / dz şeklinde söylenir)' }] },
+            { label: 'Η  η', cells: [{ text: 'ἦτα' }, { text: 'ēta' }, { text: 'ē (DAİMA uzun!)', highlight: true }] },
+            { label: 'Θ  θ / ϑ', cells: [{ text: 'θῆτα' }, { text: 'thēta' }, { text: 'th (peltek bir “t” gibi)' }] },
+            { label: 'Ι  ι', cells: [{ text: 'ἰῶτα' }, { text: 'iōta' }, { text: 'i (kısa ya da uzun: ῐ / ῑ)' }] },
+            { label: 'Κ  κ', cells: [{ text: 'κάππα' }, { text: 'kappa' }, { text: 'k' }] },
+            { label: 'Λ  λ', cells: [{ text: 'λάμβδα' }, { text: 'lambda' }, { text: 'l' }] },
+            { label: 'Μ  μ', cells: [{ text: 'μῦ' }, { text: 'my (mü)' }, { text: 'm' }] },
+            { label: 'Ν  ν', cells: [{ text: 'νῦ' }, { text: 'ny (nü)' }, { text: 'n' }] },
+            { label: 'Ξ  ξ', cells: [{ text: 'ξῖ' }, { text: 'ksi' }, { text: 'ks (çift ünsüz)' }] },
+            { label: 'Ο  ο', cells: [{ text: 'ὂ μικρόν' }, { text: 'omikron' }, { text: 'o (DAİMA kısa: ŏ)', highlight: true }] },
+            { label: 'Π  π', cells: [{ text: 'πῖ' }, { text: 'pi' }, { text: 'p' }] },
+            { label: 'Ρ  ρ', cells: [{ text: 'ῥῶ' }, { text: 'rhō' }, { text: 'r (kelime başında ῥ → rh)' }] },
+            { label: 'Σ  σ / ς', labelTip: 'ς = kelime sonu (Final Sigma)!', cells: [{ text: 'σῖγμα' }, { text: 'sigma' }, { text: 's (baş/iç σ, son ς: σκέλος, σεισμός)', tip: 'M.Ö. 4. yy’dan itibaren yarım ay sigma (Ϲ) da kullanılmıştır.', highlight: true }] },
+            { label: 'Τ  τ', cells: [{ text: 'ταῦ' }, { text: 'tau' }, { text: 't' }] },
+            { label: 'Υ  υ', cells: [{ text: 'ὖ ψιλόν' }, { text: 'ypsilon (üpsilon)' }, { text: 'y (“ü” · kısa ya da uzun)', tip: 'Kelime başında DAİMA spiritus asper (ὑ → hü)!', highlight: true }] },
+            { label: 'Φ  φ', cells: [{ text: 'φῖ' }, { text: 'phi' }, { text: 'ph' }] },
+            { label: 'Χ  χ', cells: [{ text: 'χῖ' }, { text: 'khi' }, { text: 'kh' }] },
+            { label: 'Ψ  ψ', cells: [{ text: 'ψῖ' }, { text: 'psi' }, { text: 'ps (çift ünsüz)' }] },
+            { label: 'Ω  ω', cells: [{ text: 'ὦ μέγα' }, { text: 'ōmega' }, { text: 'ō (DAİMA uzun! · M.Ö. 300 sonrası ω)', highlight: true }] },
+          ],
+        },
+        bullets: [
+          '{{digamma|Kaybolan 4 Eski Harf (28 → 24)}}: Ϝ (digamma → rakam Ϛ stigma), Ϙ (koppa), Ϡ (sampi) yalnız rakam olarak kalmıştır; j/y (jod/yod) ünsüzü ise erkenden kaybolmuştur.',
+          'Akademik harf çevirisinde uzun/kısa ayrımı için yalnızca ēta (ē) ve ōmega (ō) işaretlenir; ᾱ/ᾰ, ῑ/ῐ, ῡ/ῠ yalnız dilbilgisi açıklamalarında kullanılır.',
+          'Tarihsel biçim notu: M.Ö. 4. yy’dan itibaren zikzak Σ yerini yarım ay sigma’ya (Ϲ), M.Ö. ~300’den itibaren eski Ω yerini yazması kolay ω biçimine bırakmaya başlamıştır.',
+        ],
+      },
+      {
+        id: 'd0-spiritus',
+        title: '4. Spīritus (Nefes İşareti) — 7 Ünlü Tam Tablosu',
+        badge: 'SPĪRITUS',
+        summary:
+          'Kelime başındaki her ünlü harf mutlaka bir {{spiritus|spīritus (nefes)}} işareti alır: dışa dönük yumuşak nefes (spiritus lenis: ᾿, h yok) veya içe dönük sert nefes (spiritus asper: ῾, “h” sesi!). Büyük harfte SOL ÜST köşeye, küçük harfte ÜZERİNE yazılır.',
+        table: {
+          title: '7 Ünlüde Spiritus Lenis (᾿) ve Spiritus Asper (῾) Okunuşu',
+          headers: ['Lenis (Büyük / Küçük)', 'Okunuş', 'Asper (Büyük / Küçük)', 'Okunuş'],
+          rows: [
+            { label: 'Alpha', cells: [{ text: 'Ἀ  ἀ' }, { text: 'a' }, { text: 'Ἁ  ἁ' }, { text: 'ha' }] },
+            { label: 'Epsilon', cells: [{ text: 'Ἐ  ἐ' }, { text: 'e' }, { text: 'Ἑ  ἑ' }, { text: 'he' }] },
+            { label: 'Ēta', cells: [{ text: 'Ἠ  ἠ' }, { text: 'ē' }, { text: 'Ἡ  ἡ' }, { text: 'hē' }] },
+            { label: 'Iōta', cells: [{ text: 'Ἰ  ἰ' }, { text: 'i' }, { text: 'Ἱ  ἱ' }, { text: 'hi' }] },
+            { label: 'Omikron', cells: [{ text: 'Ὀ  ὀ' }, { text: 'o' }, { text: 'Ὁ  ὁ' }, { text: 'ho' }] },
+            { label: 'Ypsilon (Υ)', labelTip: 'ALTIN İSTİSNA!', cells: [{ text: '— (Lenis ALMAZ!)', tip: 'Kelime başındaki ypsilon hiçbir zaman spiritus lenis almaz!', highlight: true }, { text: '—' }, { text: 'Ὑ  ὑ', highlight: true }, { text: 'hü (DAİMA asper!)', highlight: true }] },
+            { label: 'Ōmega', cells: [{ text: 'Ὠ  ὠ' }, { text: 'ō' }, { text: 'Ὡ  ὡ' }, { text: 'hō' }] },
+          ],
+        },
+        watchOut:
+          'Sınavda en sık sorulan spīritus kuralı: Kelime başındaki ypsilon (Υ / υ) DAİMA spiritus asper (῾) alır ve önünde “h” ile (“hü”) söylenir!',
+      },
+    ],
+    quickChecks: [
+      {
+        q: 'Miken uygarlığının kullandığı Linear B yazısını 1952’de çözerek Yunanca olduğunu saptayan ikili kimdir?',
+        options: ['Michael G. Ventris ve John Chadwick', 'Heinrich Schliemann ve Arthur Evans', 'Herodotos ve Thukydides'],
+        answerIdx: 0,
+        explain: 'İngiliz mimar Michael G. Ventris ile Eski Yunan lehçeleri uzmanı John Chadwick 1952’de ~90 işaretlik Linear B’yi çözdü.',
+      },
+      {
+        q: 'Homeros destanlarında “Hellenler” ve “Hellas” kavramları neyi ifade ediyordu?',
+        options: ['Yalnızca Akhilleus’un Thessalia/Phthia’daki kavmini ve bölgesini', 'Tüm Yunan dünyasını ve kolonilerini', 'Sadece Atina ve Sparta’yı'],
+        answerIdx: 0,
+        explain: 'Homeros’ta genel Yunan kavramı yoktur; Hellas yalnızca Phthia’da Hellen kavminin yaşadığı yerdir (Il. 2.683, 9.395).',
+      },
+      {
+        q: 'Klasik 24 harfli Yunan alfabesinden önce var olan 28 harften kaybolan 4 harf hangileridir?',
+        options: ['digamma (Ϝ), koppa (Ϙ), sampi (Ϡ) ve jod/yod (j/y)', 'theta, phi, khi ve psi', 'epsilon, omikron, ēta ve ōmega'],
+        answerIdx: 0,
+        explain: 'digamma (rakam: stigma Ϛ), koppa, sampi yalnız rakam işareti olarak kalmış; jod/yod ise erkenden yok olmuştur.',
+      },
+      {
+        q: 'Kelime başında DAİMA spiritus asper (῾ — sert nefes) alan tek ünlü harf hangisidir?',
+        options: ['Ypsilon (Ὑ / ὑ → hü)', 'Omikron (Ὁ / ὁ)', 'Alpha (Ἁ / ἁ)'],
+        answerIdx: 0,
+        explain: 'Kelime başındaki ypsilon her zaman sert nefes (spiritus asper) alarak önünde “h” sesiyle okunur!',
+      },
+      {
+        q: 'Herodotos’a göre (5.58.2) Yunanlar yeni alfabelerini kimlerden uyarlamış ve ona ne eklemişlerdir?',
+        options: ['Fenikelilerin 22 ünsüzlü alfabesine sesli harfleri icat edip eklediler', 'Girit Linear A yazısına yeni ünsüzler eklediler', 'Romalılardan alıp 24 harfe indirdiler'],
+        answerIdx: 0,
+        explain: 'Yunanlar M.Ö. 8. yy’da “phoinikeia grammata” dedikleri 22 ünsüzlü Fenike alfabesine ünlü harfleri icat ederek eklediler.',
+      },
+    ],
+  },
+  {
     id: 'ders-1',
     number: 1,
     title: 'Tonlama, Cümle Mantığı ve İlk Fiiller',
@@ -711,6 +889,120 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
         options: ['Nitelediği λαγών (Obiectum directum) Accusativus olduğu için', 'Fiil her zaman Accusativus alır', 'Çoğul özne olduğu için'],
         answerIdx: 0,
         explain: 'Participium (ortaç) sıfat gibi davranır; nitelediği λαγών (Acc. Sg. m.) ile cins, sayı ve hâl uyumu kurar.',
+      },
+    ],
+  },
+  {
+    id: 'ders-6-polis',
+    number: 6,
+    title: 'Polis, Asty (πόλις καὶ ἄστυ) & Panhellenizm',
+    greekTitle: 'ΠΟΛΙΣ, ΑΣΤΥ ΚΑΙ ΠΑΝΕΛΛΗΝΙΣΜΟΣ',
+    subtitle: 'Kent devletinin yapısı (akropolis · asty · agora · khora), proksenia, 5 Panhellenik unsur, Homeros ve Aristoteles (eu zēn).',
+    blocks: [
+      {
+        id: 'd6-polis',
+        title: '1. Polis (πόλις) Nedir? Nüfus, Bağımsızlık & Proksenia',
+        badge: 'POLİS',
+        summary:
+          'Yunan kavimleri soy ve dil birliğine karşın tek bir politik birlik kuramamıştı; en temel birlikleri Türkçeye “kent”, “devlet” ya da “kent devleti” diye çevrilen {{polis_asty|πόλις (polis)}} idi.',
+        bullets: [
+          'En Basit Tanımı: Toprak bütünlüğü olan, ekonomik olarak kendine yeten, içte ve dışta bağımsız; politik, askerî ve dinsel bir birlik.',
+          'Nüfus Ölçeği (Bederman 2001): Klasik Devir’de belki yalnızca bir düzine polis’te nüfus 10.000 yurttaşın (veya göçmenlerle 50.000 kişinin) üzerindeydi. M.Ö. 5. yüzyılda nüfusu 300.000’in üzerine çıkan yalnızca iki polis vardı: Atina ve Sparta!',
+          'Neden hem “kent” hem “devlet”?: Tek kentten oluşup seçilmiş/atanmış görevlilerin kamu hizmeti yürütmesi belediyeye benzer (“kent”); ancak ekonomik/politik bağımsızlığı, kendi yasaları ve elçilik (proksenia) kurumuyla bağımsız bir “devlet” gibi yönetilir.',
+        ],
+      },
+      {
+        id: 'd6-layers',
+        title: '2. Polis’in 3 Katmanı: Akropolis + Asty + Khora',
+        badge: 'YAPI',
+        summary:
+          '{{polis_asty|Polis}} yalnızca surların içindeki evlerden ibaret değildir; hem surlarla korunan iki katmanlı iç yapıyı (ἀκρόπολις + ἄστυ) hem de sur dışındaki kırsal alanı (χώρα) birlikte kapsar!',
+        formula: 'πόλις  =  ἀκρόπολις (tepe / dinsel merkez)  +  ἄστυ (surlu kent merkezi & agora)  +  χώρα (kırsal alan & ἀγρός’lar)',
+        table: {
+          title: 'Polis’in Mekânsal Bölümleri ve Görevleri',
+          headers: ['Yunanca Kavram', 'Konumu', 'İşlevi & İçindeki Yapılar'],
+          rows: [
+            {
+              label: 'ἀκρόπολις (akropolis)',
+              labelTip: 'ἄκρος (“en üstteki”) + πόλις',
+              cells: [
+                { text: 'Surların içi · En üst tepe', highlight: true },
+                { text: 'Dinsel yaşamın merkezi ve savaş durumunda halkın çekildiği en korunaklı sığınak (etrafı surlu)', tip: 'Etimoloji: ἄκρος + πόλις!' },
+              ],
+            },
+            {
+              label: 'ἄστυ (asty)',
+              labelTip: 'Romalıların “urbs” kullanımı gibi!',
+              cells: [
+                { text: 'Surların içi · Kent merkezi', highlight: true },
+                { text: 'Evler, kamu binaları, agora, dükkânlar, tapınak, tiyatro, stadion, liman ve Prytaneis’in yuvarlak kamu binası (tholos)', tip: 'Atinalılar kent anlamında ἄστυ kullanmıştır.' },
+              ],
+            },
+            {
+              label: 'ἀγορά (agora)',
+              labelTip: 'Asty’nin toplumsal kalbi',
+              cells: [
+                { text: 'Asty’nin içinde (“kent meydanı / çarşı”)' },
+                { text: 'Yurttaş buluşması, ticari/ekonomik etkinlikler, politik konuşmalar, kamu gösterileri ve etrafında dükkânlar', highlight: true },
+              ],
+            },
+            {
+              label: 'χώρα (khōra)',
+              labelTip: 'Surların içi kadar önemlidir!',
+              cells: [
+                { text: 'Surların dışı · Kırsal alan' },
+                { text: 'İçinde ekim-dikim işlerinin yapıldığı ἀγρός’lar (tarlalar/araziler) bulunur ve polis’e dâhildir', highlight: true },
+              ],
+            },
+          ],
+        },
+        watchOut:
+          'Kritik Sınav Ayrımı: Eğer ἄστυ ve πόλις aynı cümlede birlikte kullanılmışsa, ἄστυ maddi anlamda içinde binalar bulunan kenti, πόλις ise yurttaş topluluğunu ifade eder!',
+      },
+      {
+        id: 'd6-panhellen',
+        title: '3. Panhellenizm, 5 Birleştirici Unsur, Homeros & Aristoteles (eu zēn)',
+        badge: 'PANHELLENİZM',
+        summary:
+          '{{panhellenizm|Panhellenizm}}, Homeros’ta geçen Panhellēnes (“bütün Hellenler”) sözcüğünden türetilmiş modern bir terimdir. M.Ö. 8. yüzyıldan itibaren ticari ilişkilerle Yunanlar kendilerine Hellēnes, Yunanca konuşmayan diğer halklara barbaroi (“bar bar” diye anlaşılmayan dil konuşan yabancılar) demeye başladı.',
+        bullets: [
+          'Bağımsız polis’leri birleştiren 5 TEMEL PANHELLENİK UNSUR: (1) Ortak bir dil ve yazı · (2) Olympia Zeus’u onuruna düzenlenen oyunlar (agōn’lar) · (3) Delphoi kehanet merkezi · (4) Mystērion’lar (gizem kültleri) · (5) Homeros şiirleri ile onun yarattığı tanrılar ve ortak ata kahramanlar.',
+          'Homeros, Ilias & Odysseia: Diğer epik şiirler yerel kalırken Ilias ile Odysseia Panhelleniktir (bütün Yunanlara seslenir). İlk yazıya geçirilen Ilias görünür; Solon (MÖ ca. 638–558) veya Peisistratos’un (MÖ ca. 608–527) Ilias’a Atinalılarla ilgili eklemeler yaptığı aktarılır.',
+          '{{eu_zen|Aristoteles’e Göre Polis (Arist. Pol. 1252b.30; 1280a.31–32)}}: Polis yalnızca “yaşam” uğruna değil, “iyi bir yaşam” (eu zēn) uğruna vardır! Yurttaşların kendilerini geliştirdikleri bir okuldu; bu yüzden Yunanlar polis’ten büyük tek bir devlette birleşmek istemiyordu.',
+          'Kutsal Ateşkes: Polis’ler birbirleriyle her zaman savaşma potansiyeline sahipti; ancak aralarında savaş çıkmış olsa bile Panhellenik festivallerde “kutsal ateşkes” ilan edilirdi!',
+        ],
+      },
+    ],
+    quickChecks: [
+      {
+        q: '“ἄστυ” ve “πόλις” aynı bağlamda birlikte kullanıldığında aralarındaki anlam farkı nedir?',
+        options: ['ἄστυ maddi/binalı kenti, πόλις ise yurttaş topluluğunu ifade eder', 'ἄστυ kırsal tarlaları, πόλις ise yalnız akropolisi ifade eder', 'İkisi de yalnızca sur dışını ifade eder'],
+        answerIdx: 0,
+        explain: 'Atinalılar Romalıların urbs kullanımı gibi maddi kent için ἄστυ, yurttaş topluluğu için πόλις derdi!',
+      },
+      {
+        q: 'Mekânsal olarak bir polis hangi 3 ana parçanın toplamından oluşur?',
+        options: ['ἀκρόπολις + ἄστυ + χώρα', 'ἀγορά + θόλος + στάδιον', 'Hellas + İonia + Attika'],
+        answerIdx: 0,
+        explain: 'Polis sur içindeki ἀκρόπολις ve ἄστυ ile sur dışındaki tarımsal kırsal alan olan χώρα’nın (ἀγρός’lar) tamamını kapsar.',
+      },
+      {
+        q: 'Polis’lerde dış temsil / elçilik işlevi gören kurumun ve Prytaneis’in yuvarlak kamu binasının adları nedir?',
+        options: ['proksenia ve tholos', 'agora ve khora', 'agōn ve mystērion'],
+        answerIdx: 0,
+        explain: 'Elçilik kurumu proksenia, Prytaneis’in çalışmalarını yürüttüğü yuvarlak kamu binası ise tholos’tur.',
+      },
+      {
+        q: 'Aşağıdakilerden hangisi bağımsız polis’leri birleştiren 5 temel Panhellenik unsurdan biri DEĞİLDİR?',
+        options: ['Tek bir merkezî Panhellenik ordu ve ortak kral', 'Delphoi kehanet merkezi ve Olympia agōn oyunları', 'Ortak dil/yazı, Mystērion kültleri ve Homeros şiirleri'],
+        answerIdx: 0,
+        explain: 'Polis’ler asla tek bir politik yönetim veya ortak kral altında birleşmedi; onları birleştiren 5 kültürel bağ vardı.',
+      },
+      {
+        q: 'Aristoteles’e göre (Politika) polis hangi temel amaç uğruna vardır?',
+        options: ['Yalnızca biyolojik yaşam için değil, “iyi bir yaşam” (eu zēn) uğruna', 'Yalnızca dış ticaret ve liman kurmak için', 'Yalnızca imparatorluk kurmak için'],
+        answerIdx: 0,
+        explain: 'Aristoteles (Pol. 1252b.30; 1280a.31–32) polis’in “iyi bir yaşam” (eu zēn) için var olan bir yurttaş okulu olduğunu söyler.',
       },
     ],
   },

@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { TRANSLIT_ITEMS, TRANSLIT_RULES } from '../data/transliteration';
 import type { TranslitItem } from '../data/types';
+import { GreekAlphabetPad } from '../components/GreekAlphabetPad';
 import { IconCheck, IconPen, IconSliders } from '../components/Icons';
 
 interface Props {
@@ -8,9 +9,10 @@ interface Props {
   onGlitch: () => void;
 }
 
-type GroupId = TranslitItem['group'];
+type GroupId = TranslitItem['group'] | 'alphabet_pad';
 
 const GROUPS: { id: GroupId; label: string }[] = [
+  { id: 'alphabet_pad', label: 'Alfabe Yazım (24 Harf)' },
   { id: 'pdf1_roots', label: 'Kökler & -λογος' },
   { id: 'pdf1_gods', label: '12 Olympos Tanrısı' },
   { id: 'pdf2_gr_to_lat', label: 'Diftonglar (Gr→Lat)' },
@@ -37,8 +39,11 @@ export const TransliterationModule: React.FC<Props> = ({ onCelebrate, onGlitch }
   const [showRules, setShowRules] = useState(false);
   const [solved, setSolved] = useState<Record<string, boolean>>({});
 
-  const items = useMemo(() => TRANSLIT_ITEMS.filter((x) => x.group === group), [group]);
-  const current = items[idx % items.length];
+  const items = useMemo(
+    () => (group === 'alphabet_pad' ? [] : TRANSLIT_ITEMS.filter((x) => x.group === group)),
+    [group]
+  );
+  const current = items[idx % Math.max(1, items.length)];
   const isLatToGr = group === 'pdf2_lat_to_gr';
 
   const check = () => {
@@ -96,27 +101,34 @@ export const TransliterationModule: React.FC<Props> = ({ onCelebrate, onGlitch }
           </div>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-          <div style={{ width: 80 }}>
-            <div className="progress-track">
-              <div className="progress-fill" style={{ width: `${pct}%` }} />
+        {group !== 'alphabet_pad' && (
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <div style={{ width: 80 }}>
+              <div className="progress-track">
+                <div className="progress-fill" style={{ width: `${pct}%` }} />
+              </div>
             </div>
+            <span style={{ fontSize: 12.5, color: 'var(--col-exam)', fontWeight: 900 }}>
+              {solvedCount}/{items.length}
+            </span>
+            <button
+              type="button"
+              className={`fun-btn subtle ${showRules ? 'gold-solid' : ''}`}
+              onClick={() => setShowRules((v) => !v)}
+            >
+              <IconSliders size={13} />
+              <span>{showRules ? 'Kuralları Gizle' : 'Kurallar'}</span>
+            </button>
           </div>
-          <span style={{ fontSize: 12.5, color: 'var(--col-exam)', fontWeight: 900 }}>
-            {solvedCount}/{items.length}
-          </span>
-          <button
-            className={`fun-btn subtle ${showRules ? 'gold-solid' : ''}`}
-            onClick={() => setShowRules((v) => !v)}
-          >
-            <IconSliders size={13} />
-            <span>{showRules ? 'Kuralları Gizle' : 'Kurallar'}</span>
-          </button>
-        </div>
+        )}
       </div>
 
       {/* BODY */}
       <div className="panel-scroll">
+        {group === 'alphabet_pad' ? (
+          <GreekAlphabetPad />
+        ) : (
+        <>
         {showRules && (
           <div
             className="grammar-card"
@@ -277,6 +289,8 @@ export const TransliterationModule: React.FC<Props> = ({ onCelebrate, onGlitch }
             </div>
           )}
         </div>
+        </>
+        )}
       </div>
     </section>
   );

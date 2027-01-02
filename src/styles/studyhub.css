@@ -472,7 +472,7 @@ body.greek-sans .greek-hero {
   color: var(--text-body);
 }
 
-.fun-btn.subtle:hover:not(:disabled) {
+.fun-btn.subtle:hover:not(:disabled):not(.active):not(.good):not(.warn):not(.gold-solid):not(.bad) {
   background: rgba(255, 255, 255, 0.08);
   color: #fff;
   box-shadow: none;
@@ -874,8 +874,16 @@ body.greek-sans .word-chip .chip-text {
   gap: 5px;
 }
 
+.polis-lab-grid {
+  display: grid;
+  grid-template-columns: minmax(250px, 340px) minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+}
+
 @media (max-width: 860px) {
-  .grammar-split {
+  .grammar-split,
+  .polis-lab-grid {
     grid-template-columns: 1fr;
   }
   .grammar-sidebar {

@@ -401,4 +401,76 @@ export const GLOSSARY: Record<string, GlossaryTerm> = {
       { greek: 'λαγὼν τρέχοντα ὁρᾷ', tr: 'koşan (Acc. m.) bir tavşan görüyor' },
     ],
   },
+  linear_b: {
+    id: 'linear_b',
+    label: 'Linear A & Linear B (İlk Yunan Yazısı)',
+    greekOrLatin: 'Miken Tabletleri · Ventris & Chadwick (1952)',
+    simple: 'Giritlilerin çözülmemiş yazısı Linear A (Yunanca değil); Mikenlerin uyarladığı hece yazısı Linear B ise Yunan dilinin en eski yazılı biçimidir!',
+    detail:
+      'Mikenler (Akhalar / Mykēnaioi), Girit Linear A yazısını uyarlayarak yaklaşık 90 hece/ünlü işaretinden oluşan Linear B’yi kurdular (Knossos, Pylos, Mykēnai tabletleri). İngiliz mimar Michael G. Ventris ve Eski Yunan lehçeleri uzmanı John Chadwick 1952’de çözüp Yunanca olduğunu saptadı. Miken uygarlığı M.Ö. ~1200’de çökünce Linear B de yok oldu.',
+    tip: 'Sınav ayrımı: Linear A = Girit (çözülmedi, Yunanca değil) · Linear B = Miken (1952’de çözüldü, Homeros’a yakın çok eski Yunanca!).',
+  },
+  lehceler: {
+    id: 'lehceler',
+    label: 'Eski Yunan Lehçeleri (Aiol · Dor · İon · Attika · Koinē)',
+    greekOrLatin: 'M.Ö. 700’ler → Attika → Koinē',
+    simple: 'Yunanlar M.Ö. 700’lerde üç ana kavme/lehçeye ayrılıyordu: Aioller, Dorlar ve İonlar; klasik öğretim Atina’nın Attika lehçesiyle başlar.',
+    detail:
+      '• Aiol: Aiolis (Manisa), Lesbos, Boiotia, Thessalia.\n• Dor: Doris, Güney/Doğu Peloponnesos, Girit, Karia, Güney İtalya, Sicilya.\n• İon: Eski İon (Homeros), Yeni İon (M.Ö. 5. yy, Herodotos) ve Attika (M.Ö. 500–300, Sophokles, Thukydides, Platon).\n• Arkadia–Kıbrıs: Edebî eser yoktur.\n• Koinē (Ortak Lehçe): Büyük İskender fetihleri + M.Ö. 285’te II. Ptolemaios & İskenderiye sonrası doğdu; ardından Bizans lehçesi ve Romaikē (Rumca) geldi.',
+    tip: 'Aiol ve Dor lehçeleri birbirine İon lehçesinden daha yakındır; Attika ise İon’dan doğmuştur!',
+  },
+  phoinikeia: {
+    id: 'phoinikeia',
+    label: 'Phoinikeia Grammata (Fenike Harfleri)',
+    greekOrLatin: 'Herodotos 5.58.2 · M.Ö. 8. yy',
+    simple: 'Yunanların M.Ö. 8. yüzyılda Fenikelilerden alıp sesli harfleri icat ederek ekledikleri yeni alfabe.',
+    detail:
+      'Herodotos (5.58.2) Yunanların alfabeyi Fenikelilerden alıp kendi dillerine uyarladıklarını ve buna "Fenike harfleri" (phoinikeia grammata) dediklerini aktarır. Fenike alfabesi 22 harften oluşuyordu ve hepsi ünsüzdü; Hellenler kendi ihtiyaçlarına göre sesli harfleri (vocalis) icat edip eklediler.',
+    tip: 'Fenike = 22 ünsüz → Klasik Yunan = 24 harf (17 ünsüz consonans + 7 ünlü vocalis)!',
+  },
+  digamma: {
+    id: 'digamma',
+    label: 'Kaybolan 4 Eski Harf (28 → 24 Harf)',
+    greekOrLatin: 'Ϝ digamma · Ϙ koppa · Ϡ sampi · j/y jod',
+    simple: 'Daha eski Yunan alfabesi 28 harfliydi; Klasik Devir’de 4 harf yazıdan düşüp rakam işareti olarak kaldı.',
+    detail:
+      'Alfabe.pdf Dipnot 2’deki sınav bilgisi: Klasik 24 harften önce 4 harf daha vardı:\n• Ϝ (digamma): rakam işareti olarak Ϛ (stigma) biçiminde korundu.\n• Ϙ (koppa) ve Ϡ (sampi): yalnızca rakam işareti olarak kaldı.\n• j / y (jod / yod): erkenden kayboldu ama bazı kelimelerde eski varlığını hissettirir.',
+    tip: 'Sınav sorusu: “Klasik alfabede 24 harf vardır, eskiden kaçtı ve düşenler hangileridir?” → 28 harf (digamma, koppa, sampi, jod)!',
+  },
+  polis_asty: {
+    id: 'polis_asty',
+    label: 'Polis (πόλις) vs Asty (ἄστυ)',
+    greekOrLatin: 'πόλις = ἀκρόπολις + ἄστυ + χώρα',
+    simple: 'Polis tüm bağımsız kent devletini ve yurttaş topluluğunu; Asty ise surların içindeki maddi kent merkezini ifade eder.',
+    detail:
+      'Polis toprak bütünlüğü olan, ekonomik olarak kendine yeten, içte/dışta bağımsız politik, askerî ve dinsel birliktir (elçilik kurumu: proksenia). Mekânsal olarak 3 parçayı kapsar: ἀκρόπολις (en tepedeki dinsel/korunaklı merkez) + ἄστυ (surlu kent merkezi) + χώρα (sur dışı kırsal tarım alanı). ἄστυ ile πόλις birlikte kullanılırsa ἄστυ maddi/binalı kenti, πόλις ise yurttaş topluluğunu gösterir (Romalıların urbs kullanımı gibi).',
+    tip: 'M.Ö. 5. yüzyılda nüfusu 300.000’i aşan yalnızca iki polis vardı: Atina ve Sparta!',
+  },
+  agora_khora: {
+    id: 'agora_khora',
+    label: 'Akropolis · Agora · Tholos · Khora',
+    greekOrLatin: 'ἀκρόπολις · ἀγορά · θόλος · χώρα',
+    simple: 'Polis’in dört temel mekânsal kurumu: tepe tapınağı, kent meydanı, meclis binası ve kırsal tarlalar.',
+    detail:
+      '• ἀκρόπολις (ἄκρος + πόλις): Surlarla çevrili tepe, dinsel yaşam merkezi ve savaşta son sığınak.\n• ἀγορά (agora): Asty içindeki "kent meydanı / çarşı" — yurttaş buluşması, ticaret, politik konuşma, kamu gösterileri ve dükkânlar.\n• θόλος (tholos): Prytaneis’in çalışmalarını yürüttüğü yuvarlak kamu binası.\n• χώρα (khōra): Surların dışındaki, içinde ἀγρός’ların (tarlaların) bulunduğu kırsal alan — sur içi kadar önemlidir!',
+    tip: 'Agora = asty’nin kalbi; khōra = sur dışı tarım alanı (ἀγρός’lar).',
+  },
+  panhellenizm: {
+    id: 'panhellenizm',
+    label: 'Panhellenizm (5 Birleştirici Unsur)',
+    greekOrLatin: 'Panhellēnes · Hellēnes ↔ barbaroi',
+    simple: 'Bağımsız polis’leri tek devlet olmadan "Hellen" ortak kimliğinde birleştiren 5 temel kültürel bağ.',
+    detail:
+      'M.Ö. 8. yüzyıldan itibaren Yunanlar kendilerine Hellēnes, Yunanca konuşmayanlara barbaroi ("bar bar") dedi. Polis’leri birleştiren 5 temel Panhellenik unsur:\n1) Ortak dil ve yazı\n2) Olympia Zeus’u onuruna oyunlar (agōn’lar)\n3) Delphoi kehanet merkezi\n4) Mystērion’lar (gizem kültleri)\n5) Homeros şiirleri (Ilias & Odysseia) ile tanrılar ve kahramanlar.\nAralarında savaş olsa bile Panhellenik festivallerde "kutsal ateşkes" ilan edilirdi!',
+    tip: 'Diğer epikler yerel kalırken Ilias ve Odysseia Panhelleniktir; Solon veya Peisistratos’un Ilias’a Atina eklemeleri yaptığı aktarılır.',
+  },
+  eu_zen: {
+    id: 'eu_zen',
+    label: 'Eu Zēn (İyi Bir Yaşam · Aristoteles)',
+    greekOrLatin: 'Arist. Pol. 1252b.30; 1280a.31–32',
+    simple: 'Aristoteles’e göre polis yalnızca biyolojik yaşam için değil, "iyi bir yaşam" (eu zēn) uğruna vardır.',
+    detail:
+      'Yunan polis’lerinin Panhellenik bağlara rağmen tek bir devlette birleşmek istememesinin temel nedeni polis anlayışıydı: Polis, yurttaşların kendilerini geliştirmelerine olanak sağlayan bir okuldu ve "iyi bir yaşam" (εὖ ζῆν / eu zēn) yalnızca polis’te mümkündü.',
+    tip: 'Sınav anahtar kelimesi: Aristoteles · Politika → polis = sadece yaşam değil, "iyi bir yaşam" (eu zēn) için!',
+  },
 };

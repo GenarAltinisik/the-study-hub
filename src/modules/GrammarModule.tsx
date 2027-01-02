@@ -3,9 +3,18 @@ import { GRAMMAR_LESSONS } from '../data/grammar';
 import { GLOSSARY } from '../data/glossary';
 import { RichGrammarText, SimpleTooltipWrap, TermTrigger } from '../components/HoverPopup';
 import { GrammarLessonQuiz } from '../components/GrammarLessonQuiz';
+import { GREEK_ALPHABET_GUIDE } from '../components/GreekAlphabetPad';
 import { IconBolt, IconLayers, IconPuzzle, IconSpark, IconTarget } from '../components/Icons';
 
 const QUICK_TERMS = [
+  'linear_b',
+  'lehceler',
+  'phoinikeia',
+  'digamma',
+  'polis_asty',
+  'agora_khora',
+  'panhellenizm',
+  'eu_zen',
   'accentus',
   'spiritus',
   'contractio',
@@ -25,16 +34,260 @@ const QUICK_TERMS = [
   'men_de',
 ];
 
+const VOWEL_SPIRITUS: Record<string, { lenis?: string; asper: string; lenisRead?: string; asperRead: string; note?: string }> = {
+  Α: { lenis: 'Ἀ / ἀ', asper: 'Ἁ / ἁ', lenisRead: 'a', asperRead: 'ha' },
+  Ε: { lenis: 'Ἐ / ἐ', asper: 'Ἑ / ἑ', lenisRead: 'e', asperRead: 'he' },
+  Η: { lenis: 'Ἠ / ἠ', asper: 'Ἡ / ἡ', lenisRead: 'ē', asperRead: 'hē' },
+  Ι: { lenis: 'Ἰ / ἰ', asper: 'Ἱ / ἱ', lenisRead: 'i', asperRead: 'hi' },
+  Ο: { lenis: 'Ὀ / ὀ', asper: 'Ὁ / ὁ', lenisRead: 'o', asperRead: 'ho' },
+  Υ: { asper: 'Ὑ / ὑ', asperRead: 'hü', note: 'Kelime başındaki Ypsilon DAİMA spiritus asper (῾) alır!' },
+  Ω: { lenis: 'Ὠ / ὠ', asper: 'Ὡ / ὡ', lenisRead: 'ō', asperRead: 'hō' },
+};
+
+type PolisLayerId = 'akropolis' | 'asty' | 'agora' | 'khora' | 'polis_vs_asty';
+
+const POLIS_LAYERS: Record<
+  PolisLayerId,
+  { title: string; greek: string; badge: string; desc: string; examTip: string; color: string }
+> = {
+  akropolis: {
+    title: 'Akropolis (En Üst Kent)',
+    greek: 'ἀκρόπολις (ἄκρος + πόλις)',
+    badge: 'SURLARIN İÇİ · TEPE',
+    desc: 'Polis’in en yüksek ve en korunaklı tepesi. Dinsel yaşamın merkezi olan tapınaklar buradadır; savaş durumunda halkın çekildiği son sığınaktır ve çevresi surlarla korunur.',
+    examTip: 'Etimoloji: ἄκρος (“en üstteki, en tepedeki”) + πόλις.',
+    color: '#e879f9',
+  },
+  asty: {
+    title: 'Asty (Kent Merkezi)',
+    greek: 'ἄστυ',
+    badge: 'SURLARIN İÇİ · MERKEZ',
+    desc: 'Akropolis’in altında yer alan surlarla çevrili kent merkezi. Evler, kamu binaları, tiyatro, stadion, dükkânlar, liman, Prytaneis’in yuvarlak kamu binası (tholos) ve agora buradadır.',
+    examTip: 'Atinalılar kent anlamında ἄστυ kullanmıştır (tıpkı Romalıların “urbs” demesi gibi).',
+    color: '#2dd4bf',
+  },
+  agora: {
+    title: 'Agora & Tholos',
+    greek: 'ἀγορά · θόλος',
+    badge: 'ASTY’NİN KALBİ',
+    desc: 'Agora; yurttaşların buluştuğu, ticari/ekonomik etkinliklerin yürütüldüğü, politik konuşmaların yapıldığı, kamu gösterilerinin sunulduğu etrafı dükkânlarla çevrili kent meydanıdır. Tholos ise Prytaneis’in yuvarlak kamu binasıdır.',
+    examTip: 'Elçilik kurumu = proksenia; Prytaneis’in yuvarlak binası = tholos!',
+    color: '#f472b6',
+  },
+  khora: {
+    title: 'Khora & Agroslar (Kırsal Alan)',
+    greek: 'χώρα · ἀγρός',
+    badge: 'SURLARIN DIŞI · TARIM',
+    desc: 'Surların dışında kalan, içinde ekim-dikim işlerinin yapıldığı ἀγρός’ların (tarlaların) bulunduğu kırsal alandır. Polis’e dâhildir ve surların içi kadar yaşamsal öneme sahiptir!',
+    examTip: 'Formül: πόλις = ἀκρόπολις + ἄστυ + χώρα (üçünün toplamı!).',
+    color: '#34d399',
+  },
+  polis_vs_asty: {
+    title: 'Polis vs Asty & Eu Zēn',
+    greek: 'πόλις ↔ ἄστυ · εὖ ζῆν',
+    badge: 'SINAV AYRIMI',
+    desc: 'Eğer ἄστυ ve πόλις birlikte kullanılmışsa: ἄστυ maddi anlamda içinde binalar bulunan kenti, πόλις ise yurttaş topluluğunu ifade eder. Aristoteles’e göre polis yalnız yaşam değil “iyi bir yaşam” (eu zēn) uğruna vardır!',
+    examTip: 'M.Ö. 5. yy’da nüfusu 300.000’i aşan yalnız iki polis vardı: Atina ve Sparta!',
+    color: '#c084fc',
+  },
+};
+
 /**
  * Her dersin başında konuyu görsel efektlerle sezdiren minik interaktif laboratuvar!
  */
 const InteractiveGrammarLab: React.FC<{ lessonNum: number }> = ({ lessonNum }) => {
+  const [alphaIdx, setAlphaIdx] = useState(0);
+  const [polisLayer, setPolisLayer] = useState<PolisLayerId>('akropolis');
   const [contractIdx, setContractIdx] = useState(0);
   const [adjMode, setAdjMode] = useState<'attr' | 'pred'>('attr');
   const [prepIdx, setPrepIdx] = useState(0);
   const [caseIdx, setCaseIdx] = useState(0);
   const [l5Mode, setL5Mode] = useState<'contract' | 'autos'>('contract');
   const [l5Idx, setL5Idx] = useState(0);
+
+  if (lessonNum === 0) {
+    const ch = GREEK_ALPHABET_GUIDE[alphaIdx];
+    const sp = VOWEL_SPIRITUS[ch.upper];
+    return (
+      <div className="grammar-card" style={{ borderColor: 'rgba(192, 132, 252, 0.5)', background: 'rgba(192, 132, 252, 0.08)' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
+          <span style={{ color: '#e9d5ff', fontWeight: 900, fontSize: 13.5, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+            <IconSpark size={14} /> Canlı 24 Harf & Spīritus İnceleyici (Harfe Tıkla!)
+          </span>
+          <span className="pill-tag pill-cyan">
+            {ch.kind === 'vocalis' ? `7 Ünlü (Vocalis) · ${ch.length}` : '17 Ünsüz (Consonans)'}
+          </span>
+        </div>
+
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5, marginBottom: 12 }}>
+          {GREEK_ALPHABET_GUIDE.map((item, i) => (
+            <button
+              key={item.upper}
+              type="button"
+              className={`fun-btn subtle greek ${i === alphaIdx ? 'active' : item.kind === 'vocalis' ? '' : ''}`}
+              style={{
+                minWidth: 42,
+                padding: '3px 6px',
+                fontSize: 14,
+                borderColor: i !== alphaIdx && item.kind === 'vocalis' ? 'rgba(52, 211, 153, 0.45)' : undefined,
+              }}
+              onClick={() => setAlphaIdx(i)}
+            >
+              {item.upper}{item.lower}
+            </button>
+          ))}
+        </div>
+
+        <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
+          <span
+            className="greek"
+            style={{
+              fontSize: '2.1rem',
+              padding: '6px 16px',
+              borderRadius: 14,
+              background: 'rgba(10, 10, 16, 0.85)',
+              border: '2px solid rgba(192, 132, 252, 0.55)',
+              color: '#fff',
+            }}
+          >
+            {ch.upper} {ch.lower}{ch.alt ? ` · ${ch.alt}` : ''}
+          </span>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 4, flex: '1 1 280px' }}>
+            <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+              <span className="greek" style={{ color: '#5eead4', fontSize: 17 }}>{ch.greekName}</span>
+              <span style={{ color: '#fff', fontWeight: 900 }}>{ch.name}</span>
+              <span className="pill-tag pill-exam">Okunuş: “{ch.sound}”</span>
+            </div>
+            <div style={{ fontSize: 13.2, color: 'var(--text-body)' }}>{ch.tip}</div>
+            {sp && (
+              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 4 }}>
+                {sp.lenis && (
+                  <span className="pill-tag">
+                    Lenis (᾿): <strong className="greek" style={{ marginLeft: 4, color: '#fff' }}>{sp.lenis}</strong> = {sp.lenisRead}
+                  </span>
+                )}
+                <span className="pill-tag pill-purple">
+                  Asper (῾): <strong className="greek" style={{ marginLeft: 4, color: '#fff' }}>{sp.asper}</strong> = {sp.asperRead}
+                </span>
+                {sp.note && <span className="pill-tag pill-orange">{sp.note}</span>}
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (lessonNum === 6) {
+    const active = POLIS_LAYERS[polisLayer];
+    return (
+      <div className="grammar-card" style={{ borderColor: 'rgba(45, 212, 191, 0.5)', background: 'rgba(45, 212, 191, 0.06)' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
+          <span style={{ color: '#5eead4', fontWeight: 900, fontSize: 13.5, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+            <IconTarget size={14} /> İnteraktif Polis Katman Haritası (Bölgelere Tıkla!)
+          </span>
+          <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap' }}>
+            {(
+              [
+                ['akropolis', 'Akropolis'],
+                ['asty', 'Asty'],
+                ['agora', 'Agora & Tholos'],
+                ['khora', 'Khora (Tarlalar)'],
+                ['polis_vs_asty', 'Polis vs Asty'],
+              ] as [PolisLayerId, string][]
+            ).map(([id, lbl]) => (
+              <button
+                key={id}
+                type="button"
+                className={`fun-btn subtle ${polisLayer === id ? 'active' : ''}`}
+                style={{ fontSize: 12, padding: '4px 9px' }}
+                onClick={() => setPolisLayer(id)}
+              >
+                {lbl}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="polis-lab-grid">
+          {/* Özel İnteraktif SVG Polis Şeması (Mavi/Sarı YOK!) */}
+          <svg viewBox="0 0 360 220" style={{ width: '100%', height: 'auto', borderRadius: 14, background: 'rgba(9, 9, 14, 0.92)', border: '1px solid var(--border-soft)' }}>
+            {/* Dış Bölge: KHORA (Kırsal alan + tarlalar) */}
+            <rect
+              x="10" y="10" width="340" height="200" rx="16"
+              fill={polisLayer === 'khora' ? 'rgba(52, 211, 153, 0.22)' : 'rgba(52, 211, 153, 0.08)'}
+              stroke={polisLayer === 'khora' ? '#34d399' : 'rgba(52, 211, 153, 0.4)'}
+              strokeWidth={polisLayer === 'khora' ? 2.5 : 1.2}
+              style={{ cursor: 'pointer', transition: 'all 0.2s' }}
+              onClick={() => setPolisLayer('khora')}
+            />
+            <text x="24" y="30" fill="#6ee7b7" fontSize="11" fontWeight="900" style={{ pointerEvents: 'none' }}>χώρα · KHORA (sur dışı ἀγρός tarlaları)</text>
+
+            {/* Orta Surlu Alan: ASTY */}
+            <rect
+              x="44" y="44" width="272" height="148" rx="16"
+              fill={polisLayer === 'asty' ? 'rgba(45, 212, 191, 0.22)' : 'rgba(45, 212, 191, 0.08)'}
+              stroke={polisLayer === 'asty' ? '#2dd4bf' : 'rgba(45, 212, 191, 0.48)'}
+              strokeWidth={polisLayer === 'asty' ? 2.5 : 1.5}
+              strokeDasharray="6 4"
+              style={{ cursor: 'pointer', transition: 'all 0.2s' }}
+              onClick={() => setPolisLayer('asty')}
+            />
+            <text x="58" y="64" fill="#5eead4" fontSize="11" fontWeight="900" style={{ pointerEvents: 'none' }}>ἄστυ · ASTY (surlar, evler, tiyatro, stadion, liman)</text>
+
+            {/* Üst Tepe Surlu Alan: AKROPOLIS */}
+            <rect
+              x="74" y="76" width="110" height="58" rx="12"
+              fill={polisLayer === 'akropolis' ? 'rgba(232, 121, 249, 0.28)' : 'rgba(232, 121, 249, 0.11)'}
+              stroke={polisLayer === 'akropolis' ? '#e879f9' : 'rgba(232, 121, 249, 0.5)'}
+              strokeWidth={polisLayer === 'akropolis' ? 2.5 : 1.4}
+              style={{ cursor: 'pointer', transition: 'all 0.2s' }}
+              onClick={() => setPolisLayer('akropolis')}
+            />
+            <text x="129" y="102" textAnchor="middle" fill="#f5d0fe" fontSize="11.5" fontWeight="900" style={{ pointerEvents: 'none' }}>ἀκρόπολις</text>
+            <text x="129" y="118" textAnchor="middle" fill="#e9d5ff" fontSize="9.5" style={{ pointerEvents: 'none' }}>Dinsel tepe · Sığınak</text>
+
+            {/* AGORA & THOLOS */}
+            <rect
+              x="198" y="84" width="102" height="58" rx="12"
+              fill={polisLayer === 'agora' ? 'rgba(244, 114, 182, 0.28)' : 'rgba(244, 114, 182, 0.11)'}
+              stroke={polisLayer === 'agora' ? '#f472b6' : 'rgba(244, 114, 182, 0.5)'}
+              strokeWidth={polisLayer === 'agora' ? 2.5 : 1.4}
+              style={{ cursor: 'pointer', transition: 'all 0.2s' }}
+              onClick={() => setPolisLayer('agora')}
+            />
+            <text x="249" y="110" textAnchor="middle" fill="#fbcfe8" fontSize="11.5" fontWeight="900" style={{ pointerEvents: 'none' }}>ἀγορά · θόλος</text>
+            <text x="249" y="126" textAnchor="middle" fill="#fce7f3" fontSize="9.5" style={{ pointerEvents: 'none' }}>Meydan & Prytaneis</text>
+
+            {/* Alt Özet Şeridi: POLIS */}
+            <rect
+              x="64" y="152" width="232" height="28" rx="9"
+              fill={polisLayer === 'polis_vs_asty' ? 'rgba(192, 132, 252, 0.30)' : 'rgba(192, 132, 252, 0.12)'}
+              stroke={polisLayer === 'polis_vs_asty' ? '#c084fc' : 'rgba(192, 132, 252, 0.4)'}
+              strokeWidth="1.5"
+              style={{ cursor: 'pointer' }}
+              onClick={() => setPolisLayer('polis_vs_asty')}
+            />
+            <text x="180" y="170" textAnchor="middle" fill="#fff" fontSize="10.5" fontWeight="900" style={{ pointerEvents: 'none' }}>
+              πόλις = ἀκρόπολις + ἄστυ + χώρα (Yurttaş Topluluğu)
+            </text>
+          </svg>
+
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              <span className="pill-tag pill-purple" style={{ borderColor: active.color, color: active.color }}>{active.badge}</span>
+              <span className="greek" style={{ color: '#fff', fontSize: 17 }}>{active.greek}</span>
+            </div>
+            <div style={{ fontSize: 16.5, fontWeight: 900, color: '#fff' }}>{active.title}</div>
+            <div style={{ fontSize: 13.8, color: 'var(--text-body)', lineHeight: 1.6 }}>{active.desc}</div>
+            <div style={{ fontSize: 12.8, color: '#6ee7b7', background: 'rgba(52, 211, 153, 0.10)', padding: '7px 11px', borderRadius: 10, borderLeft: '3px solid #34d399' }}>
+              ✦ Sınav İpucu: {active.examTip}
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   if (lessonNum === 1) {
     const demos = [
@@ -338,7 +591,11 @@ export const GrammarModule: React.FC = () => {
                 className={`seg-btn ${i === lessonIdx ? 'active' : ''}`}
                 onClick={() => setLessonIdx(i)}
               >
-                {l.number}. Ders
+                {l.number === 0
+                  ? 'Giriş & Alfabe'
+                  : l.number === 6
+                  ? 'Polis & Asty'
+                  : `${l.number}. Ders`}
               </button>
             ))}
           </div>

@@ -83,6 +83,135 @@ const GRAMMAR_QUESTIONS: Question[] = [
   },
 ];
 
+const CULTURE_ALPHABET_QUESTIONS: Question[] = [
+  {
+    id: 'ca1',
+    prompt: 'Miken uygarlığının ~90 hece işaretlik Linear B yazısını 1952’de çözerek Yunanca olduğunu saptayan ikili kimdir?',
+    options: ['Michael G. Ventris ve John Chadwick', 'Arthur Evans ve Heinrich Schliemann', 'Herodotos ve Thukydides', 'Solon ve Peisistratos'],
+    correctIdx: 0,
+    explanation: 'İngiliz mimar Michael G. Ventris ve Eski Yunan lehçeleri uzmanı John Chadwick 1952’de Linear B’yi çözmüştür.',
+  },
+  {
+    id: 'ca2',
+    prompt: 'Girit uygarlığının (M.Ö. 2400–1400) başkenti ve henüz çözülememiş yazı sistemi hangisidir?',
+    options: ['Knossos · Linear A (Yunanca değil)', 'Mykēnai · Linear B (Yunanca)', 'Pylos · Phoinikeia Grammata', 'Atina · Koinē'],
+    correctIdx: 0,
+    explanation: 'Kral Minos’un başkenti Knossos’ta kullanılan Linear A henüz çözülmemiştir ve Yunanca olmadığı söylenir.',
+  },
+  {
+    id: 'ca3',
+    prompt: 'Homeros destanlarında “Hellenler” ve “Hellas” kavramları neyi ifade eder?',
+    options: ['Yalnızca Akhilleus’un Thessalia/Phthia’daki kavmini ve bölgesini', 'Bütün Yunan anakarasını ve tüm kolonileri', 'Sadece Atina ve Sparta polis’lerini', 'Batı Anadolu’daki İon şehirlerini'],
+    correctIdx: 0,
+    explanation: 'Homeros’ta genel Yunan kavramı yoktur; Hellas yalnızca Phthia bölgesinde Hellen kavminin yaşadığı yerdir (Il. 2.683, 9.395).',
+  },
+  {
+    id: 'ca4',
+    prompt: 'Herodotos (5.58.2) Yunanların yeni alfabeyi kimlerden uyarladığını aktarır ve Yunanlar bu alfabeye ne eklemiştir?',
+    options: ['Fenikelilerin 22 ünsüzlü alfabesine (phoinikeia grammata) sesli harfleri icat edip eklediler', 'Girit Linear A yazısına çift ünsüzleri eklediler', 'Romalılardan 23 harfi alıp omega’yı eklediler', 'Mısırlıların hiyerogliflerinden 24 harf seçtiler'],
+    correctIdx: 0,
+    explanation: 'M.Ö. 8. yy’da Yunanlar tamamı ünsüz olan 22 harfli Fenike alfabesine sesli harfleri icat ederek eklediler.',
+  },
+  {
+    id: 'ca5',
+    prompt: 'Klasik Yunan alfabesi 24 harften (17 ünsüz, 7 ünlü) oluşur. Daha eski 28 harflik alfabeden kaybolan 4 harf hangileridir?',
+    options: ['digamma (Ϝ/stigma Ϛ), koppa (Ϙ), sampi (Ϡ) ve jod/yod (j/y)', 'theta (θ), phi (φ), khi (χ) ve psi (ψ)', 'epsilon (ε), ēta (η), omikron (ο) ve ōmega (ω)', 'ksi (ξ), zēta (ζ), sigma (ς) ve rhō (ρ)'],
+    correctIdx: 0,
+    explanation: 'Alfabe.pdf Dipnot 2: digamma (rakam: stigma Ϛ), koppa ve sampi rakam işareti olarak kalmış; jod/yod erkenden yok olmuştur.',
+  },
+  {
+    id: 'ca6',
+    prompt: 'Eski Yunanca alfabede DAİMA kısa olan iki ünlü ve DAİMA uzun olan iki ünlü hangileridir?',
+    options: ['Daima kısa: ε, ο · Daima uzun: η, ω', 'Daima kısa: α, ι · Daima uzun: υ, ε', 'Daima kısa: η, ω · Daima uzun: ε, ο', 'Daima kısa: ο, υ · Daima uzun: α, ι'],
+    correctIdx: 0,
+    explanation: 'ε (epsilon) ve ο (omikron) daima kısa; η (ēta) ve ω (ōmega) daima uzundur; α, ι, υ hem kısa hem uzun olabilir.',
+  },
+  {
+    id: 'ca7',
+    prompt: 'Kelime başındaki hangi ünlü harf DAİMA spiritus asper (῾ — sert nefes, “h”) alır?',
+    options: ['Ypsilon (Ὑ / ὑ → hü)', 'Alpha (Ἁ / ἁ)', 'Omikron (Ὁ / ὁ)', 'Ēta (Ἡ / ἡ)'],
+    correctIdx: 0,
+    explanation: 'Kelime başındaki ypsilon (Υ/υ) istisnasız olarak spiritus asper alır ve önünde “h” ile (“hü”) okunur.',
+  },
+  {
+    id: 'ca8',
+    prompt: 'Bēta’nın “ϐ” biçimi ve Sigma’nın “ς” biçimi nerede kullanılır?',
+    options: ['ϐ kelime başında kullanılmaz (içte: βέϐηλος); ς yalnızca kelime sonunda kullanılır (σεισμός)', 'İkisi de yalnızca kelime başında kullanılır', 'ϐ yalnız özel isimlerde, ς yalnız kelime başında kullanılır', 'İkisi de yalnız büyük harflerde kullanılır'],
+    correctIdx: 0,
+    explanation: 'β başta/içte, ϐ yalnız içte; σ başta/içte, ς ise daima kelime sonunda (Final Sigma) yazılır.',
+  },
+  {
+    id: 'ca9',
+    prompt: 'Sophokles, Thukydides ve Platon’un eserlerini yazdığı, M.Ö. ~500–300 Atina lehçesi hangisidir?',
+    options: ['Attika lehçesi (İon lehçesinden doğmuştur)', 'Dor lehçesi', 'Aiol lehçesi', 'Arkadia–Kıbrıs lehçesi'],
+    correctIdx: 0,
+    explanation: 'Attika lehçesi İon lehçesinden doğmuş, M.Ö. 500–300’de edebiyatın doruğuna ulaşmıştır (Herodotos: Yeni İon; Homeros: Eski İon).',
+  },
+  {
+    id: 'ca10',
+    prompt: 'Büyük İskender’in fetihleri ve M.Ö. 285’te II. Ptolemaios’un İskenderiye’de yükselişiyle ortaya çıkan “Ortak Lehçe” hangisidir?',
+    options: ['Koinē (sonrasında Bizans lehçesi ve Romaikē)', 'Eski İon', 'Arkadia–Kıbrıs', 'Linear B'],
+    correctIdx: 0,
+    explanation: 'Attika’nın yerel etkilerle dönüşmesinden doğan Ortak Lehçe’ye Koinē denir; ondan Bizans lehçesi ve Romaikē (Rumca) doğmuştur.',
+  },
+  {
+    id: 'ca11',
+    prompt: 'Mekânsal olarak bir Yunan polis’i (πόλις) hangi 3 temel bölümü içerir?',
+    options: ['ἀκρόπολις (dinsel tepe) + ἄστυ (surlu kent merkezi) + χώρα (sur dışı kırsal alan)', 'ἀγορά + στάδιον + λιμήν', 'Hellas + Peloponnesos + İonia', 'Karanlık Çağ + Arkaik + Klasik'],
+    correctIdx: 0,
+    explanation: 'Polis hem surlarla korunan ἀκρόπολις ve ἄστυ’yü hem de içinde ἀγρός’ların bulunduğu kırsal χώρα’yı birlikte kapsar.',
+  },
+  {
+    id: 'ca12',
+    prompt: '“ἄστυ” ve “πόλις” aynı metinde birlikte kullanılmışsa aralarındaki kesin anlam farkı nedir?',
+    options: ['ἄστυ maddi/binalı kenti, πόλις ise yurttaş topluluğunu ifade eder', 'ἄστυ köylüleri, πόλις ise yalnızca tapınakları ifade eder', 'İkisi de yalnızca sur dışındaki tarlaları ifade eder', 'ἄστυ devlet yönetimini, πόλις ise limanı ifade eder'],
+    correctIdx: 0,
+    explanation: 'Atinalılar Romalıların urbs kullanımı gibi kent için ἄστυ derdi; birlikte kullanılınca ἄστυ maddi kent, πόλις yurttaş topluluğudur.',
+  },
+  {
+    id: 'ca13',
+    prompt: 'M.Ö. 5. yüzyılda nüfusu 300.000’in üzerine çıkan yalnızca iki Yunan polis’i hangileriydi?',
+    options: ['Atina ve Sparta', 'Korinthos ve Thebai', 'Miletos ve Ephesos', 'Knossos ve Mykēnai'],
+    correctIdx: 0,
+    explanation: 'Klasik Devir’de pek az polis 50.000’i aşarken M.Ö. 5. yy’da yalnızca Atina ve Sparta’nın nüfusu 300.000’in üzerine çıkmıştır.',
+  },
+  {
+    id: 'ca14',
+    prompt: 'Polis’lerde dış temsil/elçilik kurumuna ve Prytaneis’in çalıştığı yuvarlak kamu binasına ne ad verilir?',
+    options: ['proksenia (elçilik) ve tholos (yuvarlak kamu binası)', 'agora ve khora', 'agōn ve mystērion', 'akropolis ve stadion'],
+    correctIdx: 0,
+    explanation: 'Polis’i devlet gibi kılan elçilik kurumu proksenia; asty’de Prytaneis’in yuvarlak kamu binası ise tholos’tur.',
+  },
+  {
+    id: 'ca15',
+    prompt: 'Aşağıdakilerden hangisi bağımsız polis’leri birleştiren 5 temel Panhellenik unsurdan biri DEĞİLDİR?',
+    options: ['Ortak bir merkezî parlamento ve tek bir Hellen kralı', 'Ortak dil/yazı ve Homeros şiirleri (Ilias & Odysseia)', 'Olympia Zeus oyunları (agōn’lar) ve Delphoi kehanet merkezi', 'Mystērion’lar (gizem kültleri)'],
+    correctIdx: 0,
+    explanation: '5 Panhellenik unsur: (1) ortak dil/yazı, (2) Olympia agōn oyunları, (3) Delphoi kehanet merkezi, (4) Mystērion’lar, (5) Homeros şiirleri/tanrılar/kahramanlar.',
+  },
+  {
+    id: 'ca16',
+    prompt: 'Panhellenik ruhla ilk yazıya geçirilen Ilias’a Atinalılarla ilgili eklemeler yaptığı aktarılan devlet adamları kimlerdir?',
+    options: ['Solon veya Peisistratos', 'Perikles veya Themistokles', 'Aleksandros veya II. Ptolemaios', 'Minos veya Agamemnon'],
+    correctIdx: 0,
+    explanation: 'Kaynaklara göre Solon (MÖ ca. 638–558) ya da Peisistratos (MÖ ca. 608–527) Ilias metnine Atinalılarla ilgili eklemeler yapmıştır.',
+  },
+  {
+    id: 'ca17',
+    prompt: 'Aristoteles’in Politika’sına göre polis yalnızca “yaşam” için değil ne uğruna vardır?',
+    options: ['“İyi bir yaşam” (eu zēn) uğruna — yurttaşların kendini geliştirdiği bir okul', 'Yalnızca deniz ticareti ve koloni kurmak uğruna', 'Yalnızca yabancı barbaros’ları fethetmek uğruna', 'Yalnızca büyük bir imparatorluk kurmak uğruna'],
+    correctIdx: 0,
+    explanation: 'Arist. Pol. 1252b.30; 1280a.31–32: Polis “iyi bir yaşam” (eu zēn) uğruna vardır ve yurttaşlar için bir okuldur.',
+  },
+  {
+    id: 'ca18',
+    prompt: 'Sürekli savaş potansiyeli olan bağımsız polis’ler arasında savaş çıkmış olsa bile Panhellenik festivallerde ne ilan edilirdi?',
+    options: ['Kutsal ateşkes', 'Ortak vergi birliği', 'Proksenia iptali', 'Zorunlu göç'],
+    correctIdx: 0,
+    explanation: 'Polis’ler arasında savaş sürse bile Panhellenik festivallerde herkesin güvenle katılabilmesi için “kutsal ateşkes” ilan edilirdi.',
+  },
+];
+
 function shuffle<T>(arr: T[]): T[] {
   const copy = [...arr];
   for (let i = copy.length - 1; i > 0; i--) {
@@ -90,6 +219,16 @@ function shuffle<T>(arr: T[]): T[] {
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
   return copy;
+}
+
+function shuffleOptions(q: Question): Question {
+  const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.correctIdx }));
+  const mixed = shuffle(indexed);
+  return {
+    ...q,
+    options: mixed.map((x) => x.text),
+    correctIdx: mixed.findIndex((x) => x.isCorrect),
+  };
 }
 
 function buildVocabQuestions(pool: DictEntry[], count: number, mode: 'gr2tr' | 'tr2gr'): Question[] {
@@ -131,7 +270,7 @@ export const QuizModule: React.FC<Props> = ({
   onCelebrate,
   onGlitch,
 }) => {
-  const [mode, setMode] = useState<'gr2tr' | 'tr2gr' | 'grammar' | 'mixed'>('gr2tr');
+  const [mode, setMode] = useState<'gr2tr' | 'tr2gr' | 'grammar' | 'culture' | 'mixed'>('gr2tr');
   const [lessonFilter, setLessonFilter] = useState(0);
   const [questions, setQuestions] = useState<Question[] | null>(null);
   const [qIdx, setQIdx] = useState(0);
@@ -150,12 +289,14 @@ export const QuizModule: React.FC<Props> = ({
 
   const startRound = () => {
     let qs: Question[] = [];
-    if (mode === 'grammar') qs = shuffle(GRAMMAR_QUESTIONS);
+    if (mode === 'grammar') qs = shuffle(GRAMMAR_QUESTIONS).map(shuffleOptions);
+    else if (mode === 'culture') qs = shuffle(CULTURE_ALPHABET_QUESTIONS).slice(0, 10).map(shuffleOptions);
     else if (mode === 'mixed') {
       qs = shuffle([
-        ...buildVocabQuestions(examPool, 4, 'gr2tr'),
-        ...buildVocabQuestions(examPool, 3, 'tr2gr'),
-        ...shuffle(GRAMMAR_QUESTIONS).slice(0, 3),
+        ...buildVocabQuestions(examPool, 3, 'gr2tr'),
+        ...buildVocabQuestions(examPool, 2, 'tr2gr'),
+        ...shuffle(GRAMMAR_QUESTIONS).slice(0, 2).map(shuffleOptions),
+        ...shuffle(CULTURE_ALPHABET_QUESTIONS).slice(0, 3).map(shuffleOptions),
       ]);
     } else {
       qs = buildVocabQuestions(examPool, 10, mode);
@@ -207,6 +348,7 @@ export const QuizModule: React.FC<Props> = ({
                 ['gr2tr', 'Yunanca → Türkçe'],
                 ['tr2gr', 'Türkçe → Yunanca'],
                 ['grammar', 'Gramer'],
+                ['culture', 'Kültür & Alfabe'],
                 ['mixed', '★ Karma Final'],
               ] as const
             ).map(([m, lbl]) => (
@@ -255,13 +397,13 @@ export const QuizModule: React.FC<Props> = ({
             }}
           >
             <span className="pill-tag pill-exam" style={{ fontSize: 13, padding: '5px 14px' }}>
-              ★ Final Havuzu Hazır · {examPool.length} Siyah Kelime · 0 Turuncu Kelime
+              ★ Final Havuzu · {examPool.length} Siyah Kelime · {CULTURE_ALPHABET_QUESTIONS.length} Kültür & Alfabe · 0 Turuncu
             </span>
             <h2 style={{ margin: 0, fontSize: 24, fontWeight: 900, color: '#fff' }}>
               Athena ile Final Antrenmanı!
             </h2>
-            <p style={{ maxWidth: 480, margin: 0, color: 'var(--text-body)' }}>
-              Sözlük PDF’indeki turuncu kelimeler bu testten tamamen çıkarıldı. Sadece sınavda sorumlu olduğun kelimeler ve gramer kuralları karşına çıkar!
+            <p style={{ maxWidth: 500, margin: 0, color: 'var(--text-body)' }}>
+              Sözlük PDF’indeki turuncu kelimeler bu testten tamamen çıkarıldı. Sınavda sorumlu olduğun siyah kelimeler, gramer kuralları, dil tarihi/alfabe ve Polis–Panhellenizm soruları karşına çıkar!
             </p>
             {struggledExamCount > 0 && (
               <span className="pill-tag pill-orange">

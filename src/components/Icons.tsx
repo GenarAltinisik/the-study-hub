@@ -196,3 +196,10 @@ export const IconDownload: React.FC<IconProps> = ({ size = 15, className }) => (
     <line x1="12" y1="15" x2="12" y2="3" />
   </svg>
 );
+
+export const IconRefresh: React.FC<IconProps> = ({ size = 15, className }) => (
+  <svg {...base(size, className)}>
+    <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+    <path d="M3 3v5h5" />
+  </svg>
+);

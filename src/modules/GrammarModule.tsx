@@ -570,35 +570,30 @@ const InteractiveGrammarLab: React.FC<{ lessonNum: number }> = ({ lessonNum }) =
 };
 
 export const GrammarModule: React.FC = () => {
-  const [lessonIdx, setLessonIdx] = useState(0);
+  const [lessonId, setLessonId] = useState(GRAMMAR_LESSONS[0].id);
   const [showTerms, setShowTerms] = useState(false);
-  const lesson = GRAMMAR_LESSONS[lessonIdx];
+  const lesson = GRAMMAR_LESSONS.find((l) => l.id === lessonId) || GRAMMAR_LESSONS[0];
+
+  const introLessons = GRAMMAR_LESSONS.filter((l) => l.number === 0 || l.number === 6);
+  const grammarLessons = GRAMMAR_LESSONS.filter((l) => l.number >= 1 && l.number <= 5);
+  const isIntro = lesson.number === 0 || lesson.number === 6;
 
   return (
     <section className="glass-panel view-enter">
-      {/* TOP BAR */}
+      {/* TOP BAR — Latince Dersler ile birebir aynı tek satır düzen */}
       <div
         className="panel-topbar"
         style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}
       >
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
-          <span className="pill-tag pill-purple"><IconLayers size={13} /> DERS NOTLARI</span>
-          <div className="seg-dock">
-            {GRAMMAR_LESSONS.map((l, i) => (
-              <button
-                key={l.id}
-                type="button"
-                className={`seg-btn ${i === lessonIdx ? 'active' : ''}`}
-                onClick={() => setLessonIdx(i)}
-              >
-                {l.number === 0
-                  ? 'Giriş & Alfabe'
-                  : l.number === 6
-                  ? 'Polis & Asty'
-                  : `${l.number}. Ders`}
-              </button>
-            ))}
-          </div>
+          <span className="pill-tag pill-purple"><IconLayers size={13} /> YUNANCA DERSLER</span>
+          <span className={`pill-tag ${isIntro ? 'pill-exam' : 'pill-cyan'}`}>
+            {lesson.number === 0
+              ? '★ GİRİŞ & ALFABE'
+              : lesson.number === 6
+              ? '★ POLİS, ASTY & PANHELLENİZM'
+              : `◆ ATHENAZE · ${lesson.number}. DERS`}
+          </span>
         </div>
 
         <button
@@ -634,16 +629,90 @@ export const GrammarModule: React.FC = () => {
           </div>
         )}
 
-        {/* BAŞLIK */}
-        <div style={{ marginBottom: 14 }}>
-          <div style={{ display: 'flex', alignItems: 'baseline', gap: 12, flexWrap: 'wrap' }}>
-            <h2 style={{ margin: 0, fontSize: 22, fontWeight: 900, color: '#fff' }}>{lesson.title}</h2>
-            <span className="greek" style={{ color: '#5eead4', fontSize: '1.15rem' }}>{lesson.greekTitle}</span>
+        <div className="grammar-split">
+          {/* SOL DERS MENÜSÜ — Latince Dersler ile birebir aynı yan menü */}
+          <div className="grammar-sidebar">
+            <div>
+              <div
+                style={{
+                  fontSize: 11,
+                  fontWeight: 900,
+                  color: '#6ee7b7',
+                  letterSpacing: '0.06em',
+                  marginBottom: 6,
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 5,
+                }}
+              >
+                <IconTarget size={12} /> ★ GİRİŞ & KÜLTÜR
+              </div>
+              <div className="grammar-sidebar-list">
+                {introLessons.map((l) => (
+                  <button
+                    key={l.id}
+                    type="button"
+                    className={`text-menu-item ${l.id === lesson.id ? 'active' : ''}`}
+                    onClick={() => setLessonId(l.id)}
+                  >
+                    <div style={{ fontSize: 12.5, fontWeight: 900, color: '#fff', textAlign: 'left' }}>
+                      {l.number === 0 ? 'Giriş & Alfabe' : 'Polis, Asty & Panhellenizm'}
+                    </div>
+                    <div className="greek" style={{ fontSize: 11.5, color: 'var(--text-muted)', textAlign: 'left' }}>
+                      {l.greekTitle}
+                    </div>
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <div
+                style={{
+                  fontSize: 11,
+                  fontWeight: 900,
+                  color: '#e9d5ff',
+                  letterSpacing: '0.06em',
+                  marginBottom: 6,
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 5,
+                }}
+              >
+                <IconPuzzle size={12} /> ◆ ATHENAZE (DERS 1–5)
+              </div>
+              <div className="grammar-sidebar-list">
+                {grammarLessons.map((l) => (
+                  <button
+                    key={l.id}
+                    type="button"
+                    className={`text-menu-item ${l.id === lesson.id ? 'active' : ''}`}
+                    onClick={() => setLessonId(l.id)}
+                  >
+                    <div style={{ fontSize: 12.5, fontWeight: 900, color: '#fff', textAlign: 'left' }}>
+                      Ders {l.number} · {l.title}
+                    </div>
+                    <div className="greek" style={{ fontSize: 11.5, color: 'var(--text-muted)', textAlign: 'left' }}>
+                      {l.greekTitle}
+                    </div>
+                  </button>
+                ))}
+              </div>
+            </div>
           </div>
-          <div style={{ color: 'var(--text-muted)', fontSize: 14, marginTop: 3 }}>
-            {lesson.subtitle} · <span style={{ color: '#f0abfc' }}>Mor altı çizili terimlerin üzerine gelince Athena pop-up açılır!</span>
-          </div>
-        </div>
+
+          {/* SAĞ DERS İÇERİĞİ */}
+          <div style={{ minWidth: 0 }}>
+            {/* BAŞLIK */}
+            <div style={{ marginBottom: 14 }}>
+              <div style={{ display: 'flex', alignItems: 'baseline', gap: 12, flexWrap: 'wrap' }}>
+                <h2 style={{ margin: 0, fontSize: 21, fontWeight: 900, color: '#fff' }}>{lesson.title}</h2>
+                <span className="greek" style={{ color: '#5eead4', fontSize: '1.1rem' }}>{lesson.greekTitle}</span>
+              </div>
+              <div style={{ color: 'var(--text-muted)', fontSize: 14, marginTop: 3 }}>
+                {lesson.subtitle} · <span style={{ color: '#f0abfc' }}>Mor altı çizili terimlerin üzerine gelince Athena pop-up açılır!</span>
+              </div>
+            </div>
 
         {/* CANLI İNTERAKTİF LABORATUVAR */}
         <InteractiveGrammarLab lessonNum={lesson.number} />
@@ -794,6 +863,8 @@ export const GrammarModule: React.FC = () => {
 
         {/* 3 SORULUK DERS SONU KONTROLÜ */}
         <GrammarLessonQuiz lessonId={lesson.id} checks={lesson.quickChecks} assistantName="Athena" />
+          </div>
+        </div>
       </div>
     </section>
   );

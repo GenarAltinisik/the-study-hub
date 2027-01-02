@@ -180,6 +180,120 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
     ],
   },
   {
+    id: 'ders-6-polis',
+    number: 6,
+    title: 'Polis, Asty (πόλις καὶ ἄστυ) & Panhellenizm',
+    greekTitle: 'ΠΟΛΙΣ, ΑΣΤΥ ΚΑΙ ΠΑΝΕΛΛΗΝΙΣΜΟΣ',
+    subtitle: 'Kent devletinin yapısı (akropolis · asty · agora · khora), proksenia, 5 Panhellenik unsur, Homeros ve Aristoteles (eu zēn).',
+    blocks: [
+      {
+        id: 'd6-polis',
+        title: '1. Polis (πόλις) Nedir? Nüfus, Bağımsızlık & Proksenia',
+        badge: 'POLİS',
+        summary:
+          'Yunan kavimleri soy ve dil birliğine karşın tek bir politik birlik kuramamıştı; en temel birlikleri Türkçeye “kent”, “devlet” ya da “kent devleti” diye çevrilen {{polis_asty|πόλις (polis)}} idi.',
+        bullets: [
+          'En Basit Tanımı: Toprak bütünlüğü olan, ekonomik olarak kendine yeten, içte ve dışta bağımsız; politik, askerî ve dinsel bir birlik.',
+          'Nüfus Ölçeği (Bederman 2001): Klasik Devir’de belki yalnızca bir düzine polis’te nüfus 10.000 yurttaşın (veya göçmenlerle 50.000 kişinin) üzerindeydi. M.Ö. 5. yüzyılda nüfusu 300.000’in üzerine çıkan yalnızca iki polis vardı: Atina ve Sparta!',
+          'Neden hem “kent” hem “devlet”?: Tek kentten oluşup seçilmiş/atanmış görevlilerin kamu hizmeti yürütmesi belediyeye benzer (“kent”); ancak ekonomik/politik bağımsızlığı, kendi yasaları ve elçilik (proksenia) kurumuyla bağımsız bir “devlet” gibi yönetilir.',
+        ],
+      },
+      {
+        id: 'd6-layers',
+        title: '2. Polis’in 3 Katmanı: Akropolis + Asty + Khora',
+        badge: 'YAPI',
+        summary:
+          '{{polis_asty|Polis}} yalnızca surların içindeki evlerden ibaret değildir; hem surlarla korunan iki katmanlı iç yapıyı (ἀκρόπολις + ἄστυ) hem de sur dışındaki kırsal alanı (χώρα) birlikte kapsar!',
+        formula: 'πόλις  =  ἀκρόπολις (tepe / dinsel merkez)  +  ἄστυ (surlu kent merkezi & agora)  +  χώρα (kırsal alan & ἀγρός’lar)',
+        table: {
+          title: 'Polis’in Mekânsal Bölümleri ve Görevleri',
+          headers: ['Yunanca Kavram', 'Konumu', 'İşlevi & İçindeki Yapılar'],
+          rows: [
+            {
+              label: 'ἀκρόπολις (akropolis)',
+              labelTip: 'ἄκρος (“en üstteki”) + πόλις',
+              cells: [
+                { text: 'Surların içi · En üst tepe', highlight: true },
+                { text: 'Dinsel yaşamın merkezi ve savaş durumunda halkın çekildiği en korunaklı sığınak (etrafı surlu)', tip: 'Etimoloji: ἄκρος + πόλις!' },
+              ],
+            },
+            {
+              label: 'ἄστυ (asty)',
+              labelTip: 'Romalıların “urbs” kullanımı gibi!',
+              cells: [
+                { text: 'Surların içi · Kent merkezi', highlight: true },
+                { text: 'Evler, kamu binaları, agora, dükkânlar, tapınak, tiyatro, stadion, liman ve Prytaneis’in yuvarlak kamu binası (tholos)', tip: 'Atinalılar kent anlamında ἄστυ kullanmıştır.' },
+              ],
+            },
+            {
+              label: 'ἀγορά (agora)',
+              labelTip: 'Asty’nin toplumsal kalbi',
+              cells: [
+                { text: 'Asty’nin içinde (“kent meydanı / çarşı”)' },
+                { text: 'Yurttaş buluşması, ticari/ekonomik etkinlikler, politik konuşmalar, kamu gösterileri ve etrafında dükkânlar', highlight: true },
+              ],
+            },
+            {
+              label: 'χώρα (khōra)',
+              labelTip: 'Surların içi kadar önemlidir!',
+              cells: [
+                { text: 'Surların dışı · Kırsal alan' },
+                { text: 'İçinde ekim-dikim işlerinin yapıldığı ἀγρός’lar (tarlalar/araziler) bulunur ve polis’e dâhildir', highlight: true },
+              ],
+            },
+          ],
+        },
+        watchOut:
+          'Kritik Sınav Ayrımı: Eğer ἄστυ ve πόλις aynı cümlede birlikte kullanılmışsa, ἄστυ maddi anlamda içinde binalar bulunan kenti, πόλις ise yurttaş topluluğunu ifade eder!',
+      },
+      {
+        id: 'd6-panhellen',
+        title: '3. Panhellenizm, 5 Birleştirici Unsur, Homeros & Aristoteles (eu zēn)',
+        badge: 'PANHELLENİZM',
+        summary:
+          '{{panhellenizm|Panhellenizm}}, Homeros’ta geçen Panhellēnes (“bütün Hellenler”) sözcüğünden türetilmiş modern bir terimdir. M.Ö. 8. yüzyıldan itibaren ticari ilişkilerle Yunanlar kendilerine Hellēnes, Yunanca konuşmayan diğer halklara barbaroi (“bar bar” diye anlaşılmayan dil konuşan yabancılar) demeye başladı.',
+        bullets: [
+          'Bağımsız polis’leri birleştiren 5 TEMEL PANHELLENİK UNSUR: (1) Ortak bir dil ve yazı · (2) Olympia Zeus’u onuruna düzenlenen oyunlar (agōn’lar) · (3) Delphoi kehanet merkezi · (4) Mystērion’lar (gizem kültleri) · (5) Homeros şiirleri ile onun yarattığı tanrılar ve ortak ata kahramanlar.',
+          'Homeros, Ilias & Odysseia: Diğer epik şiirler yerel kalırken Ilias ile Odysseia Panhelleniktir (bütün Yunanlara seslenir). İlk yazıya geçirilen Ilias görünür; Solon (MÖ ca. 638–558) veya Peisistratos’un (MÖ ca. 608–527) Ilias’a Atinalılarla ilgili eklemeler yaptığı aktarılır.',
+          '{{eu_zen|Aristoteles’e Göre Polis (Arist. Pol. 1252b.30; 1280a.31–32)}}: Polis yalnızca “yaşam” uğruna değil, “iyi bir yaşam” (eu zēn) uğruna vardır! Yurttaşların kendilerini geliştirdikleri bir okuldu; bu yüzden Yunanlar polis’ten büyük tek bir devlette birleşmek istemiyordu.',
+          'Kutsal Ateşkes: Polis’ler birbirleriyle her zaman savaşma potansiyeline sahipti; ancak aralarında savaş çıkmış olsa bile Panhellenik festivallerde “kutsal ateşkes” ilan edilirdi!',
+        ],
+      },
+    ],
+    quickChecks: [
+      {
+        q: '“ἄστυ” ve “πόλις” aynı bağlamda birlikte kullanıldığında aralarındaki anlam farkı nedir?',
+        options: ['ἄστυ maddi/binalı kenti, πόλις ise yurttaş topluluğunu ifade eder', 'ἄστυ kırsal tarlaları, πόλις ise yalnız akropolisi ifade eder', 'İkisi de yalnızca sur dışını ifade eder'],
+        answerIdx: 0,
+        explain: 'Atinalılar Romalıların urbs kullanımı gibi maddi kent için ἄστυ, yurttaş topluluğu için πόλις derdi!',
+      },
+      {
+        q: 'Mekânsal olarak bir polis hangi 3 ana parçanın toplamından oluşur?',
+        options: ['ἀκρόπολις + ἄστυ + χώρα', 'ἀγορά + θόλος + στάδιον', 'Hellas + İonia + Attika'],
+        answerIdx: 0,
+        explain: 'Polis sur içindeki ἀκρόπολις ve ἄστυ ile sur dışındaki tarımsal kırsal alan olan χώρα’nın (ἀγρός’lar) tamamını kapsar.',
+      },
+      {
+        q: 'Polis’lerde dış temsil / elçilik işlevi gören kurumun ve Prytaneis’in yuvarlak kamu binasının adları nedir?',
+        options: ['proksenia ve tholos', 'agora ve khora', 'agōn ve mystērion'],
+        answerIdx: 0,
+        explain: 'Elçilik kurumu proksenia, Prytaneis’in çalışmalarını yürüttüğü yuvarlak kamu binası ise tholos’tur.',
+      },
+      {
+        q: 'Aşağıdakilerden hangisi bağımsız polis’leri birleştiren 5 temel Panhellenik unsurdan biri DEĞİLDİR?',
+        options: ['Tek bir merkezî Panhellenik ordu ve ortak kral', 'Delphoi kehanet merkezi ve Olympia agōn oyunları', 'Ortak dil/yazı, Mystērion kültleri ve Homeros şiirleri'],
+        answerIdx: 0,
+        explain: 'Polis’ler asla tek bir politik yönetim veya ortak kral altında birleşmedi; onları birleştiren 5 kültürel bağ vardı.',
+      },
+      {
+        q: 'Aristoteles’e göre (Politika) polis hangi temel amaç uğruna vardır?',
+        options: ['Yalnızca biyolojik yaşam için değil, “iyi bir yaşam” (eu zēn) uğruna', 'Yalnızca dış ticaret ve liman kurmak için', 'Yalnızca imparatorluk kurmak için'],
+        answerIdx: 0,
+        explain: 'Aristoteles (Pol. 1252b.30; 1280a.31–32) polis’in “iyi bir yaşam” (eu zēn) için var olan bir yurttaş okulu olduğunu söyler.',
+      },
+    ],
+  },
+  {
     id: 'ders-1',
     number: 1,
     title: 'Tonlama, Cümle Mantığı ve İlk Fiiller',
@@ -889,120 +1003,6 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
         options: ['Nitelediği λαγών (Obiectum directum) Accusativus olduğu için', 'Fiil her zaman Accusativus alır', 'Çoğul özne olduğu için'],
         answerIdx: 0,
         explain: 'Participium (ortaç) sıfat gibi davranır; nitelediği λαγών (Acc. Sg. m.) ile cins, sayı ve hâl uyumu kurar.',
-      },
-    ],
-  },
-  {
-    id: 'ders-6-polis',
-    number: 6,
-    title: 'Polis, Asty (πόλις καὶ ἄστυ) & Panhellenizm',
-    greekTitle: 'ΠΟΛΙΣ, ΑΣΤΥ ΚΑΙ ΠΑΝΕΛΛΗΝΙΣΜΟΣ',
-    subtitle: 'Kent devletinin yapısı (akropolis · asty · agora · khora), proksenia, 5 Panhellenik unsur, Homeros ve Aristoteles (eu zēn).',
-    blocks: [
-      {
-        id: 'd6-polis',
-        title: '1. Polis (πόλις) Nedir? Nüfus, Bağımsızlık & Proksenia',
-        badge: 'POLİS',
-        summary:
-          'Yunan kavimleri soy ve dil birliğine karşın tek bir politik birlik kuramamıştı; en temel birlikleri Türkçeye “kent”, “devlet” ya da “kent devleti” diye çevrilen {{polis_asty|πόλις (polis)}} idi.',
-        bullets: [
-          'En Basit Tanımı: Toprak bütünlüğü olan, ekonomik olarak kendine yeten, içte ve dışta bağımsız; politik, askerî ve dinsel bir birlik.',
-          'Nüfus Ölçeği (Bederman 2001): Klasik Devir’de belki yalnızca bir düzine polis’te nüfus 10.000 yurttaşın (veya göçmenlerle 50.000 kişinin) üzerindeydi. M.Ö. 5. yüzyılda nüfusu 300.000’in üzerine çıkan yalnızca iki polis vardı: Atina ve Sparta!',
-          'Neden hem “kent” hem “devlet”?: Tek kentten oluşup seçilmiş/atanmış görevlilerin kamu hizmeti yürütmesi belediyeye benzer (“kent”); ancak ekonomik/politik bağımsızlığı, kendi yasaları ve elçilik (proksenia) kurumuyla bağımsız bir “devlet” gibi yönetilir.',
-        ],
-      },
-      {
-        id: 'd6-layers',
-        title: '2. Polis’in 3 Katmanı: Akropolis + Asty + Khora',
-        badge: 'YAPI',
-        summary:
-          '{{polis_asty|Polis}} yalnızca surların içindeki evlerden ibaret değildir; hem surlarla korunan iki katmanlı iç yapıyı (ἀκρόπολις + ἄστυ) hem de sur dışındaki kırsal alanı (χώρα) birlikte kapsar!',
-        formula: 'πόλις  =  ἀκρόπολις (tepe / dinsel merkez)  +  ἄστυ (surlu kent merkezi & agora)  +  χώρα (kırsal alan & ἀγρός’lar)',
-        table: {
-          title: 'Polis’in Mekânsal Bölümleri ve Görevleri',
-          headers: ['Yunanca Kavram', 'Konumu', 'İşlevi & İçindeki Yapılar'],
-          rows: [
-            {
-              label: 'ἀκρόπολις (akropolis)',
-              labelTip: 'ἄκρος (“en üstteki”) + πόλις',
-              cells: [
-                { text: 'Surların içi · En üst tepe', highlight: true },
-                { text: 'Dinsel yaşamın merkezi ve savaş durumunda halkın çekildiği en korunaklı sığınak (etrafı surlu)', tip: 'Etimoloji: ἄκρος + πόλις!' },
-              ],
-            },
-            {
-              label: 'ἄστυ (asty)',
-              labelTip: 'Romalıların “urbs” kullanımı gibi!',
-              cells: [
-                { text: 'Surların içi · Kent merkezi', highlight: true },
-                { text: 'Evler, kamu binaları, agora, dükkânlar, tapınak, tiyatro, stadion, liman ve Prytaneis’in yuvarlak kamu binası (tholos)', tip: 'Atinalılar kent anlamında ἄστυ kullanmıştır.' },
-              ],
-            },
-            {
-              label: 'ἀγορά (agora)',
-              labelTip: 'Asty’nin toplumsal kalbi',
-              cells: [
-                { text: 'Asty’nin içinde (“kent meydanı / çarşı”)' },
-                { text: 'Yurttaş buluşması, ticari/ekonomik etkinlikler, politik konuşmalar, kamu gösterileri ve etrafında dükkânlar', highlight: true },
-              ],
-            },
-            {
-              label: 'χώρα (khōra)',
-              labelTip: 'Surların içi kadar önemlidir!',
-              cells: [
-                { text: 'Surların dışı · Kırsal alan' },
-                { text: 'İçinde ekim-dikim işlerinin yapıldığı ἀγρός’lar (tarlalar/araziler) bulunur ve polis’e dâhildir', highlight: true },
-              ],
-            },
-          ],
-        },
-        watchOut:
-          'Kritik Sınav Ayrımı: Eğer ἄστυ ve πόλις aynı cümlede birlikte kullanılmışsa, ἄστυ maddi anlamda içinde binalar bulunan kenti, πόλις ise yurttaş topluluğunu ifade eder!',
-      },
-      {
-        id: 'd6-panhellen',
-        title: '3. Panhellenizm, 5 Birleştirici Unsur, Homeros & Aristoteles (eu zēn)',
-        badge: 'PANHELLENİZM',
-        summary:
-          '{{panhellenizm|Panhellenizm}}, Homeros’ta geçen Panhellēnes (“bütün Hellenler”) sözcüğünden türetilmiş modern bir terimdir. M.Ö. 8. yüzyıldan itibaren ticari ilişkilerle Yunanlar kendilerine Hellēnes, Yunanca konuşmayan diğer halklara barbaroi (“bar bar” diye anlaşılmayan dil konuşan yabancılar) demeye başladı.',
-        bullets: [
-          'Bağımsız polis’leri birleştiren 5 TEMEL PANHELLENİK UNSUR: (1) Ortak bir dil ve yazı · (2) Olympia Zeus’u onuruna düzenlenen oyunlar (agōn’lar) · (3) Delphoi kehanet merkezi · (4) Mystērion’lar (gizem kültleri) · (5) Homeros şiirleri ile onun yarattığı tanrılar ve ortak ata kahramanlar.',
-          'Homeros, Ilias & Odysseia: Diğer epik şiirler yerel kalırken Ilias ile Odysseia Panhelleniktir (bütün Yunanlara seslenir). İlk yazıya geçirilen Ilias görünür; Solon (MÖ ca. 638–558) veya Peisistratos’un (MÖ ca. 608–527) Ilias’a Atinalılarla ilgili eklemeler yaptığı aktarılır.',
-          '{{eu_zen|Aristoteles’e Göre Polis (Arist. Pol. 1252b.30; 1280a.31–32)}}: Polis yalnızca “yaşam” uğruna değil, “iyi bir yaşam” (eu zēn) uğruna vardır! Yurttaşların kendilerini geliştirdikleri bir okuldu; bu yüzden Yunanlar polis’ten büyük tek bir devlette birleşmek istemiyordu.',
-          'Kutsal Ateşkes: Polis’ler birbirleriyle her zaman savaşma potansiyeline sahipti; ancak aralarında savaş çıkmış olsa bile Panhellenik festivallerde “kutsal ateşkes” ilan edilirdi!',
-        ],
-      },
-    ],
-    quickChecks: [
-      {
-        q: '“ἄστυ” ve “πόλις” aynı bağlamda birlikte kullanıldığında aralarındaki anlam farkı nedir?',
-        options: ['ἄστυ maddi/binalı kenti, πόλις ise yurttaş topluluğunu ifade eder', 'ἄστυ kırsal tarlaları, πόλις ise yalnız akropolisi ifade eder', 'İkisi de yalnızca sur dışını ifade eder'],
-        answerIdx: 0,
-        explain: 'Atinalılar Romalıların urbs kullanımı gibi maddi kent için ἄστυ, yurttaş topluluğu için πόλις derdi!',
-      },
-      {
-        q: 'Mekânsal olarak bir polis hangi 3 ana parçanın toplamından oluşur?',
-        options: ['ἀκρόπολις + ἄστυ + χώρα', 'ἀγορά + θόλος + στάδιον', 'Hellas + İonia + Attika'],
-        answerIdx: 0,
-        explain: 'Polis sur içindeki ἀκρόπολις ve ἄστυ ile sur dışındaki tarımsal kırsal alan olan χώρα’nın (ἀγρός’lar) tamamını kapsar.',
-      },
-      {
-        q: 'Polis’lerde dış temsil / elçilik işlevi gören kurumun ve Prytaneis’in yuvarlak kamu binasının adları nedir?',
-        options: ['proksenia ve tholos', 'agora ve khora', 'agōn ve mystērion'],
-        answerIdx: 0,
-        explain: 'Elçilik kurumu proksenia, Prytaneis’in çalışmalarını yürüttüğü yuvarlak kamu binası ise tholos’tur.',
-      },
-      {
-        q: 'Aşağıdakilerden hangisi bağımsız polis’leri birleştiren 5 temel Panhellenik unsurdan biri DEĞİLDİR?',
-        options: ['Tek bir merkezî Panhellenik ordu ve ortak kral', 'Delphoi kehanet merkezi ve Olympia agōn oyunları', 'Ortak dil/yazı, Mystērion kültleri ve Homeros şiirleri'],
-        answerIdx: 0,
-        explain: 'Polis’ler asla tek bir politik yönetim veya ortak kral altında birleşmedi; onları birleştiren 5 kültürel bağ vardı.',
-      },
-      {
-        q: 'Aristoteles’e göre (Politika) polis hangi temel amaç uğruna vardır?',
-        options: ['Yalnızca biyolojik yaşam için değil, “iyi bir yaşam” (eu zēn) uğruna', 'Yalnızca dış ticaret ve liman kurmak için', 'Yalnızca imparatorluk kurmak için'],
-        answerIdx: 0,
-        explain: 'Aristoteles (Pol. 1252b.30; 1280a.31–32) polis’in “iyi bir yaşam” (eu zēn) için var olan bir yurttaş okulu olduğunu söyler.',
       },
     ],
   },

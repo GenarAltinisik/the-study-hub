@@ -2,8 +2,8 @@
 
 ## 1. Teknoloji Yığını
 - **Framework:** React 19 + TypeScript + Vite 6 (`vite.config.ts` → `base: './'`)
-- **Durum & Kalıcılık:** `localStorage` (`src/hooks/useStudyProgress.ts`, mevcut anahtar: `thestudyhub_athena_v3`)
-- **PWA:** `public/manifest.webmanifest`, `public/sw.js`, `public/icons/*`, `src/hooks/usePwaInstall.ts`
+- **Durum & Kalıcılık:** `localStorage` — Eski Yunanca: `thestudyhub_athena_v3` (`useStudyProgress.ts`), Latince: `thestudyhub_minerva_v1` (`useLatinProgress.ts`), aktif dil: `thestudyhub_lang_v1`
+- **PWA:** `public/manifest.webmanifest`, `public/sw.js` (`thestudyhub-athena-v2`), `public/icons/*`, `src/hooks/usePwaInstall.ts`
 - **Stil:** Tek düzenli karanlık tasarım sistemi (`src/styles/studyhub.css`) + parçacıklı ortam tuvali (`src/visual/AmbientCanvas.tsx`)
 
 ---
@@ -24,8 +24,9 @@
 | Dosya | Görev |
 |---|---|
 | `src/main.tsx` | React root + `./sw.js` Service Worker kaydı (`scope: './'`) |
-| `src/App.tsx` | Üst bar, 6 ana sekme (`Metinler`, `Sözlük`, `Dersler`, `Ton & Hece`, `Yazım`, `Pratik`), tema döngüsü (`Obsidyen/Zümrüt/Bordo`), Yunanca font geçişi (`Αα`), Final sayacı ve PWA `Yükle` butonu |
-| `src/hooks/useStudyProgress.ts` | Öğrenilen kelimeler, zorlanılanlar, tamamlanan cümleler, quiz geçmişi, seri ve görsel tercihler |
+| `src/App.tsx` | Çift dilli kabuk (`Yunanca \| Latince` geçişi): Athena (6 Yunanca sekmesi) ↔ Minerva (6 Latince sekmesi), tema döngüsü (`Obsidyen/Zümrüt/Bordo`), font geçişi (`Αα/Aa`), ilerleme sayacı ve PWA `Yükle` butonu |
+| `src/hooks/useStudyProgress.ts` | Eski Yunanca ilerleme kaydı (`thestudyhub_athena_v3`) ve görsel tercihler |
+| `src/hooks/useLatinProgress.ts` | Latince izole ilerleme kaydı (`thestudyhub_minerva_v1`) |
 | `src/hooks/usePwaInstall.ts` | `beforeinstallprompt`, `appinstalled`, `display-mode: standalone` ve iOS Safari kurulum rehberi |
 | `src/visual/AmbientCanvas.tsx` | Temaya duyarlı yumuşak arka plan ışımaları + kutlama/hata görsel geri bildirimi |
 | `src/styles/studyhub.css` | Tüm karanlık tema değişkenleri, X-Ray yayları, yüzen rozetler, harf üstü işaret balonu (`.letter-mark-popover`), güvenli alan (`safe-area-inset`) stilleri |
@@ -59,6 +60,16 @@
 | `grammar.ts` + `glossary.ts` | 5 ders gramer içeriği ve Athena pop-up terim sözlüğü |
 | `prosodyData.ts` + `prosodyGenerator.ts` | Politonik NFC birleştirici (`parseWordLetters` / `composeGreekLetter`), 36/36 doğrulamalı Attika heceleme motoru (`syllabifyGreek`), tüm sözlük + çekim çeşitleri üreticisi (`2.096` kelime/biçim, `167` cümle, `2.026` heceleme) ve Fisher–Yates `shuffleArray` |
 | `transliteration.ts` | Harf çevirisi kök/tanrı/kelime alıştırma verisi |
+
+### Latince · Minerva Modülleri (`src/modules/latin/`) & Verileri (`src/data/latin/`)
+| Dosya | Sekme / Kapsam |
+|---|---|
+| `LatinReadingModule.tsx` + `readings.ts` + `syntaxAnalyzer.ts` | **Metinler** — 10 Latince okuma parçası (`3 Vize · D5–6`, `7 Final · D10–14`), 51 cümle, 485 analizli kelime, 168 sözdizimi yayı, X-Ray (6 lens) ↔ Çözümle |
+| `LatinDictionaryModule.tsx` + `dictionaryData.json` + `dictionary.ts` | **Sözlük** — 497 kelime (`★ Vize: 271`, `◆ Final Yeni: 226`), grup/ders filtreleri, arama ve randomize Flashcard |
+| `LatinGrammarModule.tsx` + `grammar.ts` + `glossary.ts` | **Dersler** — 12 ünite (Ders 1–6 Vize + Ders 9–14 Final), 16 Minerva terim pop-up'ı, çekim tabloları ve Canlı Fiil Çekim Laboratuvarı |
+| `LatinProsodyModule.tsx` + `inflectionGenerator.ts` | **Çekim & Vurgu** — 2.834 randomize çekim çeşidi (`İsim/Fiil/Sıfat/Zamir`), 1.864 *Paenultima* vurgu (harf üstü balon!) ve 3.224 Latince heceleme + Vize/Final filtresi & `Karıştır` |
+| `LatinTranslationModule.tsx` + `translationsData.json` | **Çeviri** — 151 gerçek ders cümlesi (`113 Lat→Tr`, `38 Tr→Lat`), Vize/Final filtresi, randomize yazmalı kontrol |
+| `LatinQuizModule.tsx` | **Pratik** — Tüm 1. Dönem / Sadece Vize / Sadece Final Yeni havuzlarında `Karma`, `Lat→Tr`, `Tr→Lat`, `Çekim`, `Gramer` turları |
 
 ---
 

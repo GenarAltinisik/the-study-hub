@@ -24,8 +24,13 @@ function computePosition(rect: DOMRect, popupWidth = 370, estHeight = 340): Popu
   return { left, top, placeAbove };
 }
 
-export const TermTrigger: React.FC<{ termId: string; children: React.ReactNode }> = ({ termId, children }) => {
-  const term: GlossaryTerm | undefined = GLOSSARY[termId];
+export const TermTrigger: React.FC<{
+  termId: string;
+  children: React.ReactNode;
+  glossary?: Record<string, GlossaryTerm>;
+  assistantName?: string;
+}> = ({ termId, children, glossary = GLOSSARY, assistantName = 'Athena' }) => {
+  const term: GlossaryTerm | undefined = glossary[termId];
   const triggerRef = useRef<HTMLSpanElement>(null);
   const [open, setOpen] = useState(false);
   const [pinned, setPinned] = useState(false);
@@ -125,7 +130,7 @@ export const TermTrigger: React.FC<{ termId: string; children: React.ReactNode }
               }}
             >
               <span style={{ color: '#e9d5ff', fontWeight: 900, fontSize: 14 }}>
-                ✦ Athena · {term.label}
+                ✦ {assistantName} · {term.label}
               </span>
               {term.greekOrLatin && (
                 <span className="pill-tag pill-cyan" style={{ fontSize: 11 }}>
@@ -184,7 +189,11 @@ export const TermTrigger: React.FC<{ termId: string; children: React.ReactNode }
   );
 };
 
-export const RichGrammarText: React.FC<{ text: string }> = ({ text }) => {
+export const RichGrammarText: React.FC<{
+  text: string;
+  glossary?: Record<string, GlossaryTerm>;
+  assistantName?: string;
+}> = ({ text, glossary = GLOSSARY, assistantName = 'Athena' }) => {
   const parts = text.split(/(\{\{[^}]+\}\})/g);
   return (
     <>
@@ -192,7 +201,7 @@ export const RichGrammarText: React.FC<{ text: string }> = ({ text }) => {
         const m = /^\{\{([^|}]+)\|([^}]+)\}\}$/.exec(part);
         if (!m) return <React.Fragment key={idx}>{part}</React.Fragment>;
         return (
-          <TermTrigger key={idx} termId={m[1].trim()}>
+          <TermTrigger key={idx} termId={m[1].trim()} glossary={glossary} assistantName={assistantName}>
             {m[2]}
           </TermTrigger>
         );
@@ -203,9 +212,10 @@ export const RichGrammarText: React.FC<{ text: string }> = ({ text }) => {
 
 export const SimpleTooltipWrap: React.FC<{
   tip?: string;
+  assistantName?: string;
   className?: string;
   children: React.ReactNode;
-}> = ({ tip, className = '', children }) => {
+}> = ({ tip, assistantName = 'Athena', className = '', children }) => {
   const ref = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState<PopupPosition | null>(null);
 
@@ -237,7 +247,7 @@ export const SimpleTooltipWrap: React.FC<{
             }}
           >
             <div style={{ color: '#e9d5ff', fontSize: 12, fontWeight: 900, marginBottom: 4 }}>
-              ✦ Athena İpucu
+              ✦ {assistantName} İpucu
             </div>
             <div style={{ color: '#fff', fontSize: 13, fontWeight: 700 }}>{tip}</div>
           </div>,

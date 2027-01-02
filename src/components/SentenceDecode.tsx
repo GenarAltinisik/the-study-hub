@@ -15,6 +15,8 @@ interface Props {
   onCelebrate: () => void;
   onGlitch: () => void;
   onMarkSentenceDone: () => void;
+  assistantName?: string;
+  langLabel?: string;
 }
 
 interface CardRect {
@@ -33,6 +35,8 @@ export const SentenceDecode: React.FC<Props> = ({
   onCelebrate,
   onGlitch,
   onMarkSentenceDone,
+  assistantName = 'Athena',
+  langLabel = 'Yunanca',
 }) => {
   const [guesses, setGuesses] = useState<Record<number, string>>({});
   const [results, setResults] = useState<Record<number, DecodeCheckResult> | null>(null);
@@ -611,7 +615,7 @@ export const SentenceDecode: React.FC<Props> = ({
 
               {activeToken.note && (
                 <div style={{ fontSize: 13, color: '#99f6e4' }}>
-                  <strong>Athena · </strong>
+                  <strong>{assistantName} · </strong>
                   {activeToken.note}
                 </div>
               )}
@@ -677,7 +681,7 @@ export const SentenceDecode: React.FC<Props> = ({
         ) : (
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
             <span style={{ fontSize: 13.5, color: 'var(--text-muted)' }}>
-              Athena · Yukarıda herhangi bir Yunanca kelimenin üzerine gelip Türkçe anlamını yaz, bitince <strong style={{ color: '#6ee7b7' }}>Kontrol Et</strong> tuşuna bas!
+              {assistantName} · Yukarıda herhangi bir {langLabel} kelimenin üzerine gelip Türkçe anlamını yaz, bitince <strong style={{ color: '#6ee7b7' }}>Kontrol Et</strong> tuşuna bas!
             </span>
             {targetIndices.length > 0 && !results && (
               <button

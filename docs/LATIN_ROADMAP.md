@@ -1,6 +1,6 @@
-# TheStudyHub — Latince Modülü Yol Haritası
+# TheStudyHub — Latince Modülü Durumu (1. Dönem TAMAMLANDI ✓)
 
-> Bu belge, **TheStudyHub**'ı mevcut **Eski Yunanca · Athena** yapısını hiç bozmadan **çift dilli (Eski Yunanca ↔ Latince)** bir Klasik Filoloji merkezine genişletmek için hazırlanmış mimari plandır.
+> **Durum:** **Latince 1. Dönem · Minerva** (Ders 1–6 Vize & Ders 9–14 Final — 26 sunum, 560 slayt) başarıyla entegre edildi ve yayına hazır! İleride **Latince 2. Dönem** (ör. *Perfectum / Plusquamperfectum / Passivum / Participium / 4.–5. Grup İsimler / Coniunctivus*) eklenmek istendiğinde aynı `src/data/latin/` yapısına `examPeriod` / `term` alanı genişletilerek sıfır kırılmayla eklenebilir.
 
 ---
 

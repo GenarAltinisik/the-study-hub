@@ -1,0 +1,8107 @@
+[
+  {
+    "id": "lat_001_ne",
+    "latin": "-ne",
+    "headword": "-ne",
+    "searchLatin": "-ne",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "mi? mı? (soru eki, ilk kelimenin sonuna bitişir)",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_002_que",
+    "latin": "-que",
+    "headword": "-que",
+    "searchLatin": "-que",
+    "pos": "baglac",
+    "gender": null,
+    "group": "Bağlaç",
+    "meaningTr": "ve (ikinci kelimenin sonuna bitişir: filii filiaeque)",
+    "lessons": [
+      6,
+      14
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "q"
+  },
+  {
+    "id": "lat_003_ab",
+    "latin": "a / ab (+ abl.)",
+    "headword": "ab",
+    "searchLatin": "ab",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "-den, tarafından",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_004_absurdus",
+    "latin": "absurdus, -a, -um, adj.",
+    "headword": "absurdus",
+    "searchLatin": "absurdus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "saçma, absürt, mantıksız",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_005_abyssus",
+    "latin": "abyssus, -i, f.",
+    "headword": "abyssus",
+    "searchLatin": "abyssus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "uçurum",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_006_accipio",
+    "latin": "accĭpĭo, -ipere, cēpi, ceptum, 5, v.",
+    "headword": "accĭpĭo",
+    "searchLatin": "accipio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "almak, kabul etmek",
+    "lessons": [
+      10,
+      12
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_007_accola",
+    "latin": "accola, -ae, m.",
+    "headword": "accola",
+    "searchLatin": "accola",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "komşu",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_008_ad",
+    "latin": "ad (+ acc.)",
+    "headword": "ad",
+    "searchLatin": "ad",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "-e doğru, yanına, kadar",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_009_advena",
+    "latin": "advena, -ae, m.",
+    "headword": "advena",
+    "searchLatin": "advena",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "yabancı",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_010_adversus",
+    "latin": "adversus, -a, um, adj.",
+    "headword": "adversus",
+    "searchLatin": "adversus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "aksi, ters, karşıt, tersine dönmüş",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_011_aegyptus",
+    "latin": "Aegyptus, -ī, f.",
+    "headword": "Aegyptus",
+    "searchLatin": "aegyptus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "Mısır",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_012_afficio",
+    "latin": "affĭcĭo (adficio), -icere, affēci, affectum, 5, v.",
+    "headword": "affĭcĭo",
+    "searchLatin": "afficio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "etkilemek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_013_ago",
+    "latin": "ăgo, agĕre, ēgi, actum, 3, v.",
+    "headword": "ăgo",
+    "searchLatin": "ago",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "sürmek, götürmek, önderlik etmek, yapmak, icra etmek; (zaman) hacamak",
+    "lessons": [
+      9,
+      13
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_014_agricola",
+    "latin": "agricola, -ae, m.",
+    "headword": "agricola",
+    "searchLatin": "agricola",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "çiftçi",
+    "lessons": [
+      2,
+      4,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_015_alius",
+    "latin": "alius, alia, aliud",
+    "headword": "alius",
+    "searchLatin": "alius",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "başka, diğeri (UNUS NAUTA)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_016_alter",
+    "latin": "alter, altera, alterum",
+    "headword": "alter",
+    "searchLatin": "alter",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "ikisinden diğeri, öteki (UNUS NAUTA)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_017_altus",
+    "latin": "altus, -a, -um, adj.",
+    "headword": "altus",
+    "searchLatin": "altus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "yüksek",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_018_amica",
+    "latin": "amica, -ae, f.",
+    "headword": "amica",
+    "searchLatin": "amica",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kız arkadaş",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_019_amicitia",
+    "latin": "amicitia, -ae, f.",
+    "headword": "amicitia",
+    "searchLatin": "amicitia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "dostluk, arkadaşlık",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_020_amicus",
+    "latin": "amicus, -i, m.",
+    "headword": "amicus",
+    "searchLatin": "amicus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "arkadaş, dost",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_021_amo",
+    "latin": "ămo, -āre, -āvi, -ātum, 1, v.",
+    "headword": "ămo",
+    "searchLatin": "amo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "sevmek",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_022_amoenus",
+    "latin": "amoenus, -a, -um, adj.",
+    "headword": "amoenus",
+    "searchLatin": "amoenus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "sevimli, hoş, göz hoş gelen",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_023_amor",
+    "latin": "amor, -oris, m.",
+    "headword": "amor",
+    "searchLatin": "amor",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "aşk",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_024_angustus",
+    "latin": "angustus, -a, -um, adj.",
+    "headword": "angustus",
+    "searchLatin": "angustus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "dar",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_025_anima",
+    "latin": "anima, -ae, f.",
+    "headword": "anima",
+    "searchLatin": "anima",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "can, ruh",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_026_animal",
+    "latin": "animal, animalis, n.",
+    "headword": "animal",
+    "searchLatin": "animal",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "hayvan",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_027_animi",
+    "latin": "animi, -orum, pl.",
+    "headword": "animi",
+    "searchLatin": "animi",
+    "pos": "isim",
+    "gender": null,
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "cesaret, yüreklilik",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_028_animus",
+    "latin": "animus, -i, m.",
+    "headword": "animus",
+    "searchLatin": "animus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "ruh, zihin",
+    "lessons": [
+      3,
+      9
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_029_antiquus",
+    "latin": "antiquus, -a, -um, eski",
+    "headword": "antiquus",
+    "searchLatin": "antiquus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "kadim",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_030_aper",
+    "latin": "aper, apri, m.",
+    "headword": "aper",
+    "searchLatin": "aper",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "domuz",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_031_aperio",
+    "latin": "ăpĕrĭo, aperire, aperŭi, apertum",
+    "headword": "ăpĕrĭo",
+    "searchLatin": "aperio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "açmak",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_032_apud",
+    "latin": "apud (+ acc.)",
+    "headword": "apud",
+    "searchLatin": "apud",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "yanında, arasında, nezdinde",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_033_aqua",
+    "latin": "aqua, -ae, f.",
+    "headword": "aqua",
+    "searchLatin": "aqua",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "su",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_034_arbiter",
+    "latin": "arbiter, arbitri, m.",
+    "headword": "arbiter",
+    "searchLatin": "arbiter",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "hakem, başkan",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_035_arbor",
+    "latin": "arbor, arboris, f.",
+    "headword": "arbor",
+    "searchLatin": "arbor",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "ağaç",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_036_arca",
+    "latin": "arca, ae, f.",
+    "headword": "arca",
+    "searchLatin": "arca",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kutu, sandık",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_037_argentum",
+    "latin": "argentum, -i, n.",
+    "headword": "argentum",
+    "searchLatin": "argentum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "gümüş",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_038_ars",
+    "latin": "ars, artis, f.",
+    "headword": "ars",
+    "searchLatin": "ars",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "sanat",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_039_arx",
+    "latin": "arx, arcis, f.",
+    "headword": "arx",
+    "searchLatin": "arx",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "kale, hisar",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_040_asper",
+    "latin": "asper, aspera, asperum, adj.",
+    "headword": "asper",
+    "searchLatin": "asper",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "sert, kaba, zorlu, çetin",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_041_ater",
+    "latin": "ater, atra, atrum, adj.",
+    "headword": "ater",
+    "searchLatin": "ater",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "kara, kömür karası",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_042_audacia",
+    "latin": "audacia, -ae, f.",
+    "headword": "audacia",
+    "searchLatin": "audacia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "cüret",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_043_audeo",
+    "latin": "audeo, audere, ausus sum, 2, v.",
+    "headword": "audeo",
+    "searchLatin": "audeo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "cesaret etmek, cüret etmek",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_044_audio",
+    "latin": "audĭo, -īre, īvi veya ii, itum, 4, v.",
+    "headword": "audĭo",
+    "searchLatin": "audio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "işitmek",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_045_auriga",
+    "latin": "auriga, -ae, m.",
+    "headword": "auriga",
+    "searchLatin": "auriga",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "atlı araba sürücüsü",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_046_ausculto",
+    "latin": "ausculto, -are",
+    "headword": "ausculto",
+    "searchLatin": "ausculto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "dinlemek, duymak",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "a"
+  },
+  {
+    "id": "lat_047_auxilium",
+    "latin": "auxilium, -i, n.",
+    "headword": "auxilium",
+    "searchLatin": "auxilium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "yardım",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_048_avaritia",
+    "latin": "avaritia, -ae, f.",
+    "headword": "avaritia",
+    "searchLatin": "avaritia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "açgözlülük, doyumsuzluk",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_049_avarus",
+    "latin": "avarus, -a, -um, adj.",
+    "headword": "avarus",
+    "searchLatin": "avarus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "iştahlı, açgözlü",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "a"
+  },
+  {
+    "id": "lat_050_barba",
+    "latin": "barba, -ae, f.",
+    "headword": "barba",
+    "searchLatin": "barba",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "sakal",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_051_basio",
+    "latin": "basio, -are",
+    "headword": "basio",
+    "searchLatin": "basio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "öpmek, öpücük vermek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_052_basium",
+    "latin": "basium, -ii, n.",
+    "headword": "basium",
+    "searchLatin": "basium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "öpücük",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_053_beatus",
+    "latin": "beatus, -a, -um, adj.",
+    "headword": "beatus",
+    "searchLatin": "beatus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "mutlu, kutlu, mesut, bahtiyar",
+    "lessons": [
+      4,
+      9
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_054_bellum",
+    "latin": "bellum, -i, n.",
+    "headword": "bellum",
+    "searchLatin": "bellum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "savaş",
+    "lessons": [
+      1,
+      5
+    ],
+    "firstLesson": 1,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_055_bellus",
+    "latin": "bellus, -a, um, adj.",
+    "headword": "bellus",
+    "searchLatin": "bellus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "güzel, hoş",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_056_beneficium",
+    "latin": "beneficium, -i, n.",
+    "headword": "beneficium",
+    "searchLatin": "beneficium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "iyilik, ihsan",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_057_benevolentia",
+    "latin": "benevolentia, -ae, f.",
+    "headword": "benevolentia",
+    "searchLatin": "benevolentia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "iyilik",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_058_bestia",
+    "latin": "bestia, -ae, f.",
+    "headword": "bestia",
+    "searchLatin": "bestia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "vahşi hayvan",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_059_bibo",
+    "latin": "bibo, bibĕre, bibi, bibitum, 3, v.",
+    "headword": "bibo",
+    "searchLatin": "bibo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "içmek",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "b"
+  },
+  {
+    "id": "lat_060_bis",
+    "latin": "bis",
+    "headword": "bis",
+    "searchLatin": "bis",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "iki kere, iki defa",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_061_bonus",
+    "latin": "bonus, bona, bonum, adj.",
+    "headword": "bonus",
+    "searchLatin": "bonus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "iyi 2. Eril nominativus biçimleri -er şeklinde biten 1. ve 2. Grup sıfatlar:",
+    "lessons": [
+      4,
+      10
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "b"
+  },
+  {
+    "id": "lat_062_cado",
+    "latin": "cado, cadĕre, cecidi, casum, 3, v.",
+    "headword": "cado",
+    "searchLatin": "cado",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "düşmek; (gökcisimleri) batmak",
+    "lessons": [
+      9,
+      13
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_063_caecus",
+    "latin": "caecus, -a, -um, adj.",
+    "headword": "caecus",
+    "searchLatin": "caecus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "kör",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_064_caedes",
+    "latin": "caedes, caedis, f.",
+    "headword": "caedes",
+    "searchLatin": "caedes",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "cinayet",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_065_caelum",
+    "latin": "caelum, -i, n.",
+    "headword": "caelum",
+    "searchLatin": "caelum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "gökyüzü",
+    "lessons": [
+      5,
+      13,
+      14
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_066_cancer",
+    "latin": "cancer, cancri, m.",
+    "headword": "cancer",
+    "searchLatin": "cancer",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "yengeç",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_067_canis",
+    "latin": "canis, canis, m./f.",
+    "headword": "canis",
+    "searchLatin": "canis",
+    "pos": "isim",
+    "gender": "m/f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "köpek",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_068_cano",
+    "latin": "cano, canĕre, cecini, cantum 3, v.",
+    "headword": "cano",
+    "searchLatin": "cano",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "şarkı söylemek; (kuşlar) ötmek, şakımak",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_069_caper",
+    "latin": "caper, capri, m.",
+    "headword": "caper",
+    "searchLatin": "caper",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "keçi",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_070_capio",
+    "latin": "căpĭo, capĕre, cēpi, captum, 5.",
+    "headword": "căpĭo",
+    "searchLatin": "capio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "v., almak, ele geçirmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_071_caput",
+    "latin": "caput, capitis, n.",
+    "headword": "caput",
+    "searchLatin": "caput",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "kafa, baş",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_072_carrus",
+    "latin": "carrus, -i, m.",
+    "headword": "carrus",
+    "searchLatin": "carrus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "iki tekerlekli yük arabası",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_073_casa",
+    "latin": "casa, -ae, f.",
+    "headword": "casa",
+    "searchLatin": "casa",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "ev, kulübe",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_074_castra",
+    "latin": "castra, -orum, n.",
+    "headword": "castra",
+    "searchLatin": "castra",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "pl., kamp, karargâh, ordugâh (çoğul olarak kullanılır)",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_075_catena",
+    "latin": "catena, -ae, f.",
+    "headword": "catena",
+    "searchLatin": "catena",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "zincir, pranga",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_076_causa",
+    "latin": "causa, -ae, f.",
+    "headword": "causa",
+    "searchLatin": "causa",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "neden, sebep",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_077_ceno",
+    "latin": "ceno, -are, 1",
+    "headword": "ceno",
+    "searchLatin": "ceno",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "v.,",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_078_cibus",
+    "latin": "cibus, -i, m.",
+    "headword": "cibus",
+    "searchLatin": "cibus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "yiyecek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_079_cito",
+    "latin": "cito",
+    "headword": "cito",
+    "searchLatin": "cito",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "çabucak, hızlıca",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_080_civis",
+    "latin": "civis, civis",
+    "headword": "civis",
+    "searchLatin": "civis",
+    "pos": "isim",
+    "gender": "m/f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "m./f.",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_081_civitas",
+    "latin": "civitas, -atis, f.",
+    "headword": "civitas",
+    "searchLatin": "civitas",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "devlet, yurttaş topluluğu",
+    "lessons": [
+      11,
+      14
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_082_clarus",
+    "latin": "clarus, -a, -um, adj.",
+    "headword": "clarus",
+    "searchLatin": "clarus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "parlak, ışıltılı; ünlü, meşhur",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_083_clementia",
+    "latin": "clementia, -ae, f.",
+    "headword": "clementia",
+    "searchLatin": "clementia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "hoşgörü",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_084_codex",
+    "latin": "codex, codicis, m.",
+    "headword": "codex",
+    "searchLatin": "codex",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "ağaç gövdesi; kitap",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_085_cogito",
+    "latin": "cōgĭto, -āre, -āvi, -ātum, 1, v.",
+    "headword": "cōgĭto",
+    "searchLatin": "cogito",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "düşünmek",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_086_collatinus",
+    "latin": "Collatinus, -i, m.",
+    "headword": "Collatinus",
+    "searchLatin": "collatinus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "Romalı bir soylu",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_087_conficio",
+    "latin": "confĭcĭo, -icere, -ēci, -ectum, 5, v.",
+    "headword": "confĭcĭo",
+    "searchLatin": "conficio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "tamamlamak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_088_conlega",
+    "latin": "conlega (collega), -ae, m.",
+    "headword": "conlega",
+    "searchLatin": "conlega",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "meslektaş",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_089_conservo",
+    "latin": "conservo, -āre, -āvi, -ātum, 1, v.",
+    "headword": "conservo",
+    "searchLatin": "conservo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "sıkıca korumak, muhafaza etmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_090_consilium",
+    "latin": "consilium, -i, n.",
+    "headword": "consilium",
+    "searchLatin": "consilium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "düşünce, tasarı, karar",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_091_conspicio",
+    "latin": "conspĭcĭo, -icere, -exi, -ectum, 5, v.",
+    "headword": "conspĭcĭo",
+    "searchLatin": "conspicio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "dikkatle bakmak, gözlemlemek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_092_consul",
+    "latin": "consul, consulis, m.",
+    "headword": "consul",
+    "searchLatin": "consul",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "konsül",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_093_conviva",
+    "latin": "conviva, -ae, m.",
+    "headword": "conviva",
+    "searchLatin": "conviva",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "misafir",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_094_copia",
+    "latin": "copia, -ae, f.",
+    "headword": "copia",
+    "searchLatin": "copia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "bolluk, çokluk",
+    "lessons": [
+      6
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_095_coquus",
+    "latin": "coquus, -i, m.",
+    "headword": "coquus",
+    "searchLatin": "coquus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "aşçı",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_096_cor",
+    "latin": "cor, cordis, n.",
+    "headword": "cor",
+    "searchLatin": "cor",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "yürek",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_097_corinthus",
+    "latin": "Corinthus, -ī, f.",
+    "headword": "Corinthus",
+    "searchLatin": "corinthus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "Yunanistan’da Peloponnesos bölgesinde bir kent.",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_098_corpus",
+    "latin": "corpus, corporis, n.",
+    "headword": "corpus",
+    "searchLatin": "corpus",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "beden, vücut",
+    "lessons": [
+      11,
+      14
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_099_creo",
+    "latin": "creo, creare",
+    "headword": "creo",
+    "searchLatin": "creo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "yaratmak, meydana getirmek, neden olmak",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_100_crustulum",
+    "latin": "crustulum, -i, n.",
+    "headword": "crustulum",
+    "searchLatin": "crustulum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "kurabiye",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_101_culina",
+    "latin": "culina, -ae, f.",
+    "headword": "culina",
+    "searchLatin": "culina",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "mutfak",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_102_culpa",
+    "latin": "culpa, -ae, f.",
+    "headword": "culpa",
+    "searchLatin": "culpa",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "suç, cürüm",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_103_culpo",
+    "latin": "culpo, -are, -avi, -atum, 1., v.",
+    "headword": "culpo",
+    "searchLatin": "culpo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "suçlamak, itham etmek",
+    "lessons": [
+      3,
+      5,
+      14
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_104_cum",
+    "latin": "cum (+ abl.)",
+    "headword": "cum",
+    "searchLatin": "cum",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "ile, ile birlikte",
+    "lessons": [
+      5,
+      12
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_105_cura",
+    "latin": "cura, -ae, f.",
+    "headword": "cura",
+    "searchLatin": "cura",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "ilgi, özen, ihtimam; gayret, emek",
+    "lessons": [
+      2,
+      5,
+      13
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_106_curiosus",
+    "latin": "cūrĭōsus, -a, -um, adj.",
+    "headword": "cūrĭōsus",
+    "searchLatin": "curiosus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "meraklı",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_107_curo",
+    "latin": "curo, -āre, -āvi, -ātum, 1, v.",
+    "headword": "curo",
+    "searchLatin": "curo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "ilgilenmek, bakmak, özen göstermek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "c"
+  },
+  {
+    "id": "lat_108_curro",
+    "latin": "curro, currĕre, cucurri, cursum, 3, v.",
+    "headword": "curro",
+    "searchLatin": "curro",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "koşmak",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_109_currus",
+    "latin": "currus, -us, m.",
+    "headword": "currus",
+    "searchLatin": "currus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "4. Grup İsim (-us)",
+    "meaningTr": "yarış arabası, savaş arabası",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "c"
+  },
+  {
+    "id": "lat_110_de",
+    "latin": "de (+ abl.)",
+    "headword": "de",
+    "searchLatin": "de",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "hakkında, konusunda, üzerine; -den aşağı",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_111_dea",
+    "latin": "dea, -ae, f.",
+    "headword": "dea",
+    "searchLatin": "dea",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "tanrıça",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_112_debeo",
+    "latin": "dēbĕo, -ēre, -ŭi, -ĭtum, 2, v.",
+    "headword": "dēbĕo",
+    "searchLatin": "debeo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "borçlu olmak; zorunda olmak do, dăre, dĕdi, dătum, 1. v., vermek",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_113_decipio",
+    "latin": "dēcĭpĭo, -ipere, -ēpi, -eptum, 5, v.",
+    "headword": "dēcĭpĭo",
+    "searchLatin": "decipio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "aldatmak, tuzağa düşürmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_114_delecto",
+    "latin": "delecto, -are, avi, -atum, 1, v.",
+    "headword": "delecto",
+    "searchLatin": "delecto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "hoşnut etmek, memnun etmek",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_115_dens",
+    "latin": "dens, dentis, m.",
+    "headword": "dens",
+    "searchLatin": "dens",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "diş",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_116_deporto",
+    "latin": "deporto, -āre, -āvi, -ātum, 1, v.",
+    "headword": "deporto",
+    "searchLatin": "deporto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "taşımak, alıp götürmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_117_desidero",
+    "latin": "desidero, -are",
+    "headword": "desidero",
+    "searchLatin": "desidero",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "arzu etmek",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_118_despicio",
+    "latin": "dēspĭcĭo, -icere, -exi, -ectum, 3, v.",
+    "headword": "dēspĭcĭo",
+    "searchLatin": "despicio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "yukarıdan bakmak; küçük görmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_119_deus",
+    "latin": "deus, dei, m.",
+    "headword": "deus",
+    "searchLatin": "deus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "tanrı",
+    "lessons": [
+      1,
+      5
+    ],
+    "firstLesson": 1,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_120_dexter",
+    "latin": "dexter, dextera, dexterum, adj.",
+    "headword": "dexter",
+    "searchLatin": "dexter",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "sağ taraf, sağ",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_121_dionysius",
+    "latin": "Dionysius, -ii, m.",
+    "headword": "Dionysius",
+    "searchLatin": "dionysius",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "özel isim, Syracusae tiranı",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_122_discipula",
+    "latin": "discipula, -ae, f.",
+    "headword": "discipula",
+    "searchLatin": "discipula",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kız öğrenci",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_123_discipulus",
+    "latin": "discipulus, -i, m.",
+    "headword": "discipulus",
+    "searchLatin": "discipulus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "öğrenci",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_124_disco",
+    "latin": "disco, discĕre, dĭdĭci, 3, v.",
+    "headword": "disco",
+    "searchLatin": "disco",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "öğrenmek",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_125_divinus",
+    "latin": "divinus, -a, -um",
+    "headword": "divinus",
+    "searchLatin": "divinus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "tanrısal, ilahi",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_126_do",
+    "latin": "do, dare, dedi, v.",
+    "headword": "do",
+    "searchLatin": "do",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "vermek, sunmak; adamak, ithaf etmek",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_127_doceo",
+    "latin": "dŏcĕo, -ēre, -cŭi, -ctum, 2, v.",
+    "headword": "dŏcĕo",
+    "searchLatin": "doceo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "öğretmek, anlatmak",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_128_doctus",
+    "latin": "doctus, -a, -um, adj.",
+    "headword": "doctus",
+    "searchLatin": "doctus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "bilen, bilgili, âlim",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_129_dolor",
+    "latin": "dolor, -oris, m.",
+    "headword": "dolor",
+    "searchLatin": "dolor",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "acı",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_130_domina",
+    "latin": "domina, -ae, f.",
+    "headword": "domina",
+    "searchLatin": "domina",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "sahibe, hanım",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_131_dominus",
+    "latin": "dominus, -i, m.",
+    "headword": "dominus",
+    "searchLatin": "dominus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "efendi, sahip",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_132_domus",
+    "latin": "domus, -i, f.",
+    "headword": "domus",
+    "searchLatin": "domus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "ev, hane",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_133_donum",
+    "latin": "donum, -i, n.",
+    "headword": "donum",
+    "searchLatin": "donum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "hediye, armağan",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_134_dormio",
+    "latin": "dormĭo, -īre, -īvi (-ii), -ītum, 4, v.",
+    "headword": "dormĭo",
+    "searchLatin": "dormio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "uyumak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_135_dos",
+    "latin": "dos, dotis, f.",
+    "headword": "dos",
+    "searchLatin": "dos",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "çeyiz",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_136_dubito",
+    "latin": "dubito, -are",
+    "headword": "dubito",
+    "searchLatin": "dubito",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "şüphelenmek",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_137_duco",
+    "latin": "dūco, ducĕre, duxi, ductum, 3, v.",
+    "headword": "dūco",
+    "searchLatin": "duco",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "liderlik etmek, komuta etmek; düşünmek, zannetmek",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_138_durus",
+    "latin": "durus, -a, -um, adj.",
+    "headword": "durus",
+    "searchLatin": "durus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "sert",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "d"
+  },
+  {
+    "id": "lat_139_dux",
+    "latin": "dux, ducis, m.",
+    "headword": "dux",
+    "searchLatin": "dux",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "önder, komutan",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "d"
+  },
+  {
+    "id": "lat_140_efficio",
+    "latin": "effĭcĭo, -icere, -ēci, -ectum, 5, v.",
+    "headword": "effĭcĭo",
+    "searchLatin": "efficio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "yapmak, tamamlamak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_141_effugio",
+    "latin": "effŭgĭo, -ugere, -fūgi, 5, v.",
+    "headword": "effŭgĭo",
+    "searchLatin": "effugio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "kaçmak, kaçıp kurtulmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_142_egeo",
+    "latin": "egeo, -ere",
+    "headword": "egeo",
+    "searchLatin": "egeo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "yoksun olmak, ihtiyaç duymak",
+    "lessons": [
+      6
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_143_ego",
+    "latin": "ego, mei",
+    "headword": "ego",
+    "searchLatin": "ego",
+    "pos": "zamir",
+    "gender": null,
+    "group": "Şahıs Zamiri",
+    "meaningTr": "ben (1. tekil şahıs zamiri)",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_144_elementum",
+    "latin": "elementum, -i, n.",
+    "headword": "elementum",
+    "searchLatin": "elementum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "element, öğe, ilk ilke",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_145_epimetheus",
+    "latin": "Epimetheus, -ei, m.",
+    "headword": "Epimetheus",
+    "searchLatin": "epimetheus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "5. Grup İsim (-ei)",
+    "meaningTr": "Epimetheus",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_146_eques",
+    "latin": "eques, equitis, m.",
+    "headword": "eques",
+    "searchLatin": "eques",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "atlı, süvari",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_147_equus",
+    "latin": "equus, -i, m.",
+    "headword": "equus",
+    "searchLatin": "equus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "at",
+    "lessons": [
+      5,
+      13
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_148_erro",
+    "latin": "erro, āre, -āvi, -ātum, 1, v.",
+    "headword": "erro",
+    "searchLatin": "erro",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "hata yapmak do, dăre, dĕdi, dătum, 1. v., vermek",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_149_erudio",
+    "latin": "ērŭdĭo, -īre, -īvi (-ii), -ītum, 4, v.",
+    "headword": "ērŭdĭo",
+    "searchLatin": "erudio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "öğretmek, bilgi vermek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_150_et",
+    "latin": "et",
+    "headword": "et",
+    "searchLatin": "et",
+    "pos": "baglac",
+    "gender": null,
+    "group": "Bağlaç",
+    "meaningTr": "ve, ile; et ... et = hem ... hem de",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_151_etiam",
+    "latin": "etiam",
+    "headword": "etiam",
+    "searchLatin": "etiam",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "hatta, bile, ayrıca",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_152_etymologia",
+    "latin": "etymologia, -ae, f.",
+    "headword": "etymologia",
+    "searchLatin": "etymologia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "etimoloji",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_153_europa",
+    "latin": "Europa, -ae, f.",
+    "headword": "Europa",
+    "searchLatin": "europa",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "Avrupa",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_154_evenio",
+    "latin": "ēvĕnĭo, -īre, -ēni, -entum, 4, v.",
+    "headword": "ēvĕnĭo",
+    "searchLatin": "evenio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "meydana çıkmak, vuku bulmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_155_ex",
+    "latin": "e / ex (+ abl.)",
+    "headword": "ex",
+    "searchLatin": "ex",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "-den dışarı, içinden",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_156_excipio",
+    "latin": "excĭpĭo, -ere, -ēpi, -eptum, 5, v.",
+    "headword": "excĭpĭo",
+    "searchLatin": "excipio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "çekip almak, kurtarmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_157_exclamo",
+    "latin": "exclamo, -are, bağırmak, haykırmak cum (+ abl.)",
+    "headword": "exclamo",
+    "searchLatin": "exclamo",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "ile, ile birlikte apud (+ acc.), arasında",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_158_exercitus",
+    "latin": "exercitus, -us, m.",
+    "headword": "exercitus",
+    "searchLatin": "exercitus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "4. Grup İsim (-us)",
+    "meaningTr": "ordu",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "e"
+  },
+  {
+    "id": "lat_159_exitium",
+    "latin": "exitium, -ii, n.",
+    "headword": "exitium",
+    "searchLatin": "exitium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "yıkım, tahribat",
+    "lessons": [
+      5,
+      10,
+      13
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_160_experimentum",
+    "latin": "experimentum, -i, n.",
+    "headword": "experimentum",
+    "searchLatin": "experimentum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "deney, tecrübe",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "e"
+  },
+  {
+    "id": "lat_161_faber",
+    "latin": "faber, fabri, m.",
+    "headword": "faber",
+    "searchLatin": "faber",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "demirci, nalbant",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_162_fabula",
+    "latin": "fabula, -ae, f.",
+    "headword": "fabula",
+    "searchLatin": "fabula",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "hikâye, masal",
+    "lessons": [
+      2,
+      5,
+      13
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_163_fagus",
+    "latin": "fagus, -ī, f.",
+    "headword": "fagus",
+    "searchLatin": "fagus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "kayın ağacı",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_164_fama",
+    "latin": "fama, -ae, f.",
+    "headword": "fama",
+    "searchLatin": "fama",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "ün, şöhret",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_165_familia",
+    "latin": "familia, -ae, f.",
+    "headword": "familia",
+    "searchLatin": "familia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "aile",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_166_femina",
+    "latin": "femina, -ae, f.",
+    "headword": "femina",
+    "searchLatin": "femina",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kadın",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_167_festino",
+    "latin": "festino, āre, -āvi, -ātum, 1, v.",
+    "headword": "festino",
+    "searchLatin": "festino",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "acele etmek",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_168_ficus",
+    "latin": "ficus, -ī, f.",
+    "headword": "ficus",
+    "searchLatin": "ficus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "incir ağacı",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_169_fidus",
+    "latin": "fidus, -a, -um, adj.",
+    "headword": "fidus",
+    "searchLatin": "fidus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "sadık, sadakatli, güvenilir",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "f"
+  },
+  {
+    "id": "lat_170_filia",
+    "latin": "filia, -ae, f.",
+    "headword": "filia",
+    "searchLatin": "filia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kız evlat",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_171_filius",
+    "latin": "filius, filii, m.",
+    "headword": "filius",
+    "searchLatin": "filius",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "oğul, evlat",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_172_finio",
+    "latin": "fīnĭo, -īre, -īvi (ĭi), -ītum, 4, v.",
+    "headword": "fīnĭo",
+    "searchLatin": "finio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "sınırlamak, belirlemek, sona erdirmek, sonlandırmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "f"
+  },
+  {
+    "id": "lat_173_flos",
+    "latin": "flos, floris, m.",
+    "headword": "flos",
+    "searchLatin": "flos",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "çiçek",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "f"
+  },
+  {
+    "id": "lat_174_flumen",
+    "latin": "flumen, fluminis, n.",
+    "headword": "flumen",
+    "searchLatin": "flumen",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "nehir",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "f"
+  },
+  {
+    "id": "lat_175_fluvius",
+    "latin": "fluvius, -i, m.",
+    "headword": "fluvius",
+    "searchLatin": "fluvius",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "nehir",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_176_fodio",
+    "latin": "fŏdĭo, -ere, fōdi, fossum, 5, v.",
+    "headword": "fŏdĭo",
+    "searchLatin": "fodio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "kazmak, kazıp çıkarmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "f"
+  },
+  {
+    "id": "lat_177_fons",
+    "latin": "fons, fontis, m.",
+    "headword": "fons",
+    "searchLatin": "fons",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "pınar",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "f"
+  },
+  {
+    "id": "lat_178_forma",
+    "latin": "forma, -ae, f.",
+    "headword": "forma",
+    "searchLatin": "forma",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "biçim, şekil",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_179_fortasse",
+    "latin": "fortasse",
+    "headword": "fortasse",
+    "searchLatin": "fortasse",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "belki, muhtemelen",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "f"
+  },
+  {
+    "id": "lat_180_fortuna",
+    "latin": "fortuna, -ae, f.",
+    "headword": "fortuna",
+    "searchLatin": "fortuna",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "şans, talih, baht; durum, koşul, gidişat",
+    "lessons": [
+      2,
+      14
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_181_frater",
+    "latin": "frater, fratris, m.",
+    "headword": "frater",
+    "searchLatin": "frater",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "erkek kardeş",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "f"
+  },
+  {
+    "id": "lat_182_fratricida",
+    "latin": "fratricida, -ae, m.",
+    "headword": "fratricida",
+    "searchLatin": "fratricida",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kardeş katili",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "f"
+  },
+  {
+    "id": "lat_183_gemma",
+    "latin": "gemma, ae, f.",
+    "headword": "gemma",
+    "searchLatin": "gemma",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "mücevher",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "g"
+  },
+  {
+    "id": "lat_184_gens",
+    "latin": "gens, gentis, f.",
+    "headword": "gens",
+    "searchLatin": "gens",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "kabile",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "g"
+  },
+  {
+    "id": "lat_185_gero",
+    "latin": "gĕro, gerĕre gessi, gestum, 3, v.",
+    "headword": "gĕro",
+    "searchLatin": "gero",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "taşımak, götürmek; yönetmek, idare etmek; başarmak, gerçekleştimek",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "g"
+  },
+  {
+    "id": "lat_186_gloria",
+    "latin": "gloria, -ae, f.",
+    "headword": "gloria",
+    "searchLatin": "gloria",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "şan ve şöhret",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "g"
+  },
+  {
+    "id": "lat_187_graecia",
+    "latin": "Graecia, -ae, f.",
+    "headword": "Graecia",
+    "searchLatin": "graecia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "Yunanistan",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "g"
+  },
+  {
+    "id": "lat_188_graecus",
+    "latin": "Graecus, -a, -um, adj.",
+    "headword": "Graecus",
+    "searchLatin": "graecus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "Yunanlara ait, Yunan",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "g"
+  },
+  {
+    "id": "lat_189_gusto",
+    "latin": "gusto, -āre, -āvi, -ātum, 1, v.",
+    "headword": "gusto",
+    "searchLatin": "gusto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "tatmak, tadına bakmak",
+    "lessons": [
+      5,
+      13
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "g"
+  },
+  {
+    "id": "lat_190_guttur",
+    "latin": "guttur, gutturis, n.",
+    "headword": "guttur",
+    "searchLatin": "guttur",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "boğaz, gırtlak",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "g"
+  },
+  {
+    "id": "lat_191_gymnasium",
+    "latin": "gymnasium, -ii, n.",
+    "headword": "gymnasium",
+    "searchLatin": "gymnasium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "beden eğitimi yapılan yer, talim yeri, gymnasion",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "g"
+  },
+  {
+    "id": "lat_192_habena",
+    "latin": "habena, -ae, f.",
+    "headword": "habena",
+    "searchLatin": "habena",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "(pl.) dizgin",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "h"
+  },
+  {
+    "id": "lat_193_habeo",
+    "latin": "habeo, -ēre, -ŭi, -itum, 2, v.",
+    "headword": "habeo",
+    "searchLatin": "habeo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "sahip olmak, elinde bulundurmak; saymak, addetmek, düşünmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "h"
+  },
+  {
+    "id": "lat_194_haurio",
+    "latin": "haurĭo, -īre, hausi, haustum, 4, v.",
+    "headword": "haurĭo",
+    "searchLatin": "haurio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "çekmek, yutmak, tüketmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "h"
+  },
+  {
+    "id": "lat_195_heri",
+    "latin": "heri, adv.",
+    "headword": "heri",
+    "searchLatin": "heri",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "dün",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "h"
+  },
+  {
+    "id": "lat_196_historia",
+    "latin": "historia, -ae, f.",
+    "headword": "historia",
+    "searchLatin": "historia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "tarih",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "h"
+  },
+  {
+    "id": "lat_197_hoc",
+    "latin": "hoc, pron.",
+    "headword": "hoc",
+    "searchLatin": "hoc",
+    "pos": "zamir",
+    "gender": null,
+    "group": "İşaret Zamiri",
+    "meaningTr": "bu (cinssiz acc. halinde)",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "h"
+  },
+  {
+    "id": "lat_198_hodie",
+    "latin": "hodie",
+    "headword": "hodie",
+    "searchLatin": "hodie",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "bugün",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "h"
+  },
+  {
+    "id": "lat_199_honestus",
+    "latin": "honestus, -a, -um, adj.",
+    "headword": "honestus",
+    "searchLatin": "honestus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "onurlu, erdemli",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "h"
+  },
+  {
+    "id": "lat_200_hortus",
+    "latin": "hortus, -i, m.",
+    "headword": "hortus",
+    "searchLatin": "hortus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "bahçe",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "h"
+  },
+  {
+    "id": "lat_201_hostis",
+    "latin": "hostis, -is, m.",
+    "headword": "hostis",
+    "searchLatin": "hostis",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "düşman",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "h"
+  },
+  {
+    "id": "lat_202_humanus",
+    "latin": "humanus, -a, -um, adj.",
+    "headword": "humanus",
+    "searchLatin": "humanus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "insani, insana ait, insana mahsus",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "h"
+  },
+  {
+    "id": "lat_203_iapetus",
+    "latin": "Iapetus, -i, m.",
+    "headword": "Iapetus",
+    "searchLatin": "iapetus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "Iapetus, Gaia ile Ouranus’un oğlu",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_204_ibi",
+    "latin": "ibi, adv.",
+    "headword": "ibi",
+    "searchLatin": "ibi",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "orada",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_205_igitur",
+    "latin": "igitur",
+    "headword": "igitur",
+    "searchLatin": "igitur",
+    "pos": "baglac",
+    "gender": null,
+    "group": "Bağlaç",
+    "meaningTr": "öyleyse, bu nedenle, dolayısıyla (2. sırada)",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_206_immodicus",
+    "latin": "immodicus, -a, -um",
+    "headword": "immodicus",
+    "searchLatin": "immodicus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "aşırı, ölçüsüz ars: sanat",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_207_in",
+    "latin": "in (+ abl. / + acc.)",
+    "headword": "in",
+    "searchLatin": "in",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "+abl.: içinde, -de/-da; +acc.: içine, -e doğru",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_208_incipio",
+    "latin": "incĭpĭo, -ipere, -ēpi, -eptum, 5, v.",
+    "headword": "incĭpĭo",
+    "searchLatin": "incipio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "başlamak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_209_incola",
+    "latin": "incola, -ae, m./f.",
+    "headword": "incola",
+    "searchLatin": "incola",
+    "pos": "isim",
+    "gender": "m/f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "yerli (bir yerin, bir ülkenin vs yerlisi)",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_210_inferi",
+    "latin": "inferi, -orum",
+    "headword": "inferi",
+    "searchLatin": "inferi",
+    "pos": "isim",
+    "gender": null,
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "(pl.), ölüler, yeraltı dünyasının sâkinleri (inferus, -a, -um, aşağısı)",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_211_infinitus",
+    "latin": "infinitus, -a, -um, adj.",
+    "headword": "infinitus",
+    "searchLatin": "infinitus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "sınırı olmayan, sınırsız, bitimsiz",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_212_infirmus",
+    "latin": "infirmus, -a, -um, adj.",
+    "headword": "infirmus",
+    "searchLatin": "infirmus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "zayıf, güçsüz",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_213_infortunatus",
+    "latin": "infortunatus, -a, -um, adj.",
+    "headword": "infortunatus",
+    "searchLatin": "infortunatus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "talihsiz",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_214_initium",
+    "latin": "initium, -i, n.",
+    "headword": "initium",
+    "searchLatin": "initium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "başlangıç",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_215_inquit",
+    "latin": "inquit (eksik çekimli)",
+    "headword": "inquit",
+    "searchLatin": "inquit",
+    "pos": "fiil",
+    "gender": null,
+    "group": "Düzensiz Fiil",
+    "meaningTr": "söyler, der, dedi",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_216_insania",
+    "latin": "insania, -ae, f.",
+    "headword": "insania",
+    "searchLatin": "insania",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "delilik",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_217_insidiae",
+    "latin": "insidiae, -arum, pl.",
+    "headword": "insidiae",
+    "searchLatin": "insidiae",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "pusu, tuzak",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_218_inspicio",
+    "latin": "inspĭcĭo, -icere, -exi, -ectum, 5, v.",
+    "headword": "inspĭcĭo",
+    "searchLatin": "inspicio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "içine bakmak, incelemek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_219_insula",
+    "latin": "insula, -ae, f.",
+    "headword": "insula",
+    "searchLatin": "insula",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "ada",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_220_intro",
+    "latin": "intro, -āre, -āvi, -ātum, 1, v.",
+    "headword": "intro",
+    "searchLatin": "intro",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "içeri girmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_221_invenio",
+    "latin": "invĕnĭo, -īre, -ēni, -entum, 4, v.",
+    "headword": "invĕnĭo",
+    "searchLatin": "invenio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "bulmak, icat etmek, keşfetmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_222_invidia",
+    "latin": "invidia, -ae, f.",
+    "headword": "invidia",
+    "searchLatin": "invidia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kıskançlık",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_223_ira",
+    "latin": "ira, -ae, f.",
+    "headword": "ira",
+    "searchLatin": "ira",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "öfke",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_224_iratus",
+    "latin": "iratus, -a, -um, adj.",
+    "headword": "iratus",
+    "searchLatin": "iratus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "kızgın, öfkeli",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_225_irrito",
+    "latin": "irrito, -āre, -āvi, -ātum, 1, v.",
+    "headword": "irrito",
+    "searchLatin": "irrito",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "tahrik etmek, kışkırtmak",
+    "lessons": [
+      5,
+      6
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_226_is",
+    "latin": "is, ea, id",
+    "headword": "is",
+    "searchLatin": "is",
+    "pos": "zamir",
+    "gender": null,
+    "group": "Şahıs Zamiri",
+    "meaningTr": "o (3. şahıs / işaret zamiri)",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_227_italia",
+    "latin": "Italia, -ae, f.",
+    "headword": "Italia",
+    "searchLatin": "italia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "İtalya",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_228_iubeo",
+    "latin": "iubeo, -ere",
+    "headword": "iubeo",
+    "searchLatin": "iubeo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "emretmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_229_iuppiter",
+    "latin": "Iuppiter, Iovis, m.",
+    "headword": "Iuppiter",
+    "searchLatin": "iuppiter",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "Iuppiter",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_230_ius",
+    "latin": "ius, iuris, n.",
+    "headword": "ius",
+    "searchLatin": "ius",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "hak, hukuk",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_231_iustitia",
+    "latin": "iustitia, -ae, f.",
+    "headword": "iustitia",
+    "searchLatin": "iustitia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "adalet",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_232_iuvenis",
+    "latin": "iuvenis, iuvenis, m.",
+    "headword": "iuvenis",
+    "searchLatin": "iuvenis",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "genç, delikanlı",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "i"
+  },
+  {
+    "id": "lat_233_iuvo",
+    "latin": "iuvo / adiuvo, iuvāre, iuvi, iutum, 1, v.",
+    "headword": "iuvo",
+    "searchLatin": "iuvo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "yardım etmek",
+    "lessons": [
+      5,
+      14
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "i"
+  },
+  {
+    "id": "lat_234_labor",
+    "latin": "labor, -oris, m.",
+    "headword": "labor",
+    "searchLatin": "labor",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "iş, çalışma; eser, ürün",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_235_laboriosus",
+    "latin": "laboriosus, -a, -um, adj.",
+    "headword": "laboriosus",
+    "searchLatin": "laboriosus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "emek gerektiren, zorlu, yorucu",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_236_laboro",
+    "latin": "laboro, āre, -āvi, -ātum, 1, v.",
+    "headword": "laboro",
+    "searchLatin": "laboro",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "çalışmak",
+    "lessons": [
+      2,
+      3
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_237_lac",
+    "latin": "lac, lactis, n.",
+    "headword": "lac",
+    "searchLatin": "lac",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "süt",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_238_lacedaemonius",
+    "latin": "Lacedaemonius, -a, -um, adj.",
+    "headword": "Lacedaemonius",
+    "searchLatin": "lacedaemonius",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "Lakedaimonialı",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_239_laetitia",
+    "latin": "laetitia, -ae, f.",
+    "headword": "laetitia",
+    "searchLatin": "laetitia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "sevinç",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_240_laudo",
+    "latin": "laudo, -āre, -āvi, -ātum, 1, v.",
+    "headword": "laudo",
+    "searchLatin": "laudo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "övmek, yüceltmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_241_laus",
+    "latin": "laus, laudis, f.",
+    "headword": "laus",
+    "searchLatin": "laus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "övgü",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_242_legio",
+    "latin": "legio, -onis, f.",
+    "headword": "legio",
+    "searchLatin": "legio",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "lejyon",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_243_lego",
+    "latin": "lĕgo, -ere, lēgi, lectum, 3.",
+    "headword": "lĕgo",
+    "searchLatin": "lego",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "v., okumak",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_244_lente",
+    "latin": "lente",
+    "headword": "lente",
+    "searchLatin": "lente",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "yavaşça, yavaş yavaş",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_245_leo",
+    "latin": "leo, leonis, m.",
+    "headword": "leo",
+    "searchLatin": "leo",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "aslan",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_246_lex",
+    "latin": "lex, -legis, f.",
+    "headword": "lex",
+    "searchLatin": "lex",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "yasa, kanun",
+    "lessons": [
+      11,
+      14
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_247_libellus",
+    "latin": "libellus, -i, m.",
+    "headword": "libellus",
+    "searchLatin": "libellus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "küçük kitap, kitapçık",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_248_liber",
+    "latin": "Liber, Liberi, m.",
+    "headword": "Liber",
+    "searchLatin": "liber",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "şarap tanrısı, Bacchus",
+    "lessons": [
+      3,
+      5,
+      14
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_249_liber",
+    "latin": "liber, -era, -erum, adj.",
+    "headword": "liber",
+    "searchLatin": "liber",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "özgür",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_250_liberi",
+    "latin": "liberi, -orum, m., pl.",
+    "headword": "liberi",
+    "searchLatin": "liberi",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "çocuklar",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_251_libertas",
+    "latin": "libertas, -atis, f.",
+    "headword": "libertas",
+    "searchLatin": "libertas",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "özgürlük",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_252_licet",
+    "latin": "licet (şahıssız)",
+    "headword": "licet",
+    "searchLatin": "licet",
+    "pos": "fiil",
+    "gender": null,
+    "group": "Düzensiz Fiil",
+    "meaningTr": "izin verilir, caizdir (+ mastar)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_253_lingua",
+    "latin": "lingua, -ae, f.",
+    "headword": "lingua",
+    "searchLatin": "lingua",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "dil, lisan",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_254_littera",
+    "latin": "littera, -ae, f.",
+    "headword": "littera",
+    "searchLatin": "littera",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "harf",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_255_litterae",
+    "latin": "litterae, -arum, f., pl.",
+    "headword": "litterae",
+    "searchLatin": "litterae",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "mektup; edebiyat",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_256_locus",
+    "latin": "locus, -i, m.",
+    "headword": "locus",
+    "searchLatin": "locus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "yer, mekân; konu, mevzu",
+    "lessons": [
+      3,
+      4,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_257_longus",
+    "latin": "longus, longa, longum, adj.",
+    "headword": "longus",
+    "searchLatin": "longus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "uzun",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_258_lucifer",
+    "latin": "lucifer, -i, m.",
+    "headword": "lucifer",
+    "searchLatin": "lucifer",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "sabah yıldızı",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "l"
+  },
+  {
+    "id": "lat_259_lumen",
+    "latin": "lumen, -inis, n.",
+    "headword": "lumen",
+    "searchLatin": "lumen",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "ışık",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_260_luna",
+    "latin": "luna, -ae, f.",
+    "headword": "luna",
+    "searchLatin": "luna",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "ay",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "l"
+  },
+  {
+    "id": "lat_261_magis",
+    "latin": "magis, adv.",
+    "headword": "magis",
+    "searchLatin": "magis",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "daha fazla, daha çok",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_262_magister",
+    "latin": "magister, -tri, m.",
+    "headword": "magister",
+    "searchLatin": "magister",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "erkek öğretmen",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_263_magistra",
+    "latin": "magistra, -ae, f.",
+    "headword": "magistra",
+    "searchLatin": "magistra",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kadın öğretmen",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_264_magnus",
+    "latin": "magnus, magna, magnum, adj.",
+    "headword": "magnus",
+    "searchLatin": "magnus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "büyük",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_265_malum",
+    "latin": "malum, -i, n.",
+    "headword": "malum",
+    "searchLatin": "malum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "kötülük",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_266_malus",
+    "latin": "malus, -a, -um, adj.",
+    "headword": "malus",
+    "searchLatin": "malus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "kötü",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_267_maneo",
+    "latin": "maneo, -ēre, -nsi, -nsum, 2, v.",
+    "headword": "maneo",
+    "searchLatin": "maneo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "durmak, beklemek",
+    "lessons": [
+      2,
+      3
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_268_mare",
+    "latin": "mare, maris, n.",
+    "headword": "mare",
+    "searchLatin": "mare",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "deniz",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_269_mater",
+    "latin": "mater, matris, f.",
+    "headword": "mater",
+    "searchLatin": "mater",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "anne",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_270_mathematicus",
+    "latin": "mathematicus, -a, um, adj.",
+    "headword": "mathematicus",
+    "searchLatin": "mathematicus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "matematikle ilgili",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_271_memoria",
+    "latin": "memoria, -ae, f.",
+    "headword": "memoria",
+    "searchLatin": "memoria",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "hafıza",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_272_mensis",
+    "latin": "mensis, -is, m.",
+    "headword": "mensis",
+    "searchLatin": "mensis",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "ay (yıl için)",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_273_meus",
+    "latin": "meus, -a, -um",
+    "headword": "meus",
+    "searchLatin": "meus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Mülkiyet Sıfatı",
+    "meaningTr": "benim, bana ait (voc. m. sg.: mi!)",
+    "lessons": [
+      5,
+      6,
+      13
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_274_miles",
+    "latin": "miles, militis, m.",
+    "headword": "miles",
+    "searchLatin": "miles",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "asker",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_275_miser",
+    "latin": "miser, misera, miserum, adj.",
+    "headword": "miser",
+    "searchLatin": "miser",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "zavallı, sefil",
+    "lessons": [
+      4,
+      10
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_276_mitto",
+    "latin": "mitto, mittĕre, misi, missum, 3, v.",
+    "headword": "mitto",
+    "searchLatin": "mitto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "yollamak, göndermek",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_277_modus",
+    "latin": "modus, -i, m.",
+    "headword": "modus",
+    "searchLatin": "modus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "ölçü",
+    "lessons": [
+      6
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_278_moneo",
+    "latin": "moneo, -ēre, -ŭi, -ĭtum, 2, v.",
+    "headword": "mŏnĕo",
+    "searchLatin": "moneo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "uyarmak, ikaz etmek",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_279_mons",
+    "latin": "mons, montis, m.",
+    "headword": "mons",
+    "searchLatin": "mons",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "dağ",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_280_mora",
+    "latin": "mora, -ae, f.",
+    "headword": "mora",
+    "searchLatin": "mora",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "gecikme, erteleme",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_281_mores",
+    "latin": "mores, morum, m., pl.",
+    "headword": "mores",
+    "searchLatin": "mores",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "âdet, karakter, ahlak",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_282_mors",
+    "latin": "mors, -tis, f.",
+    "headword": "mors",
+    "searchLatin": "mors",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "ölüm",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_283_mos",
+    "latin": "mos, moris, m.",
+    "headword": "mos",
+    "searchLatin": "mos",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "alışkanlık, huy",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_284_moveo",
+    "latin": "moveo, -ere",
+    "headword": "moveo",
+    "searchLatin": "moveo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "hareket etmek/ettirmek",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_285_multus",
+    "latin": "multus, -a, -um, adj.",
+    "headword": "multus",
+    "searchLatin": "multus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "çok, fazla",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "m"
+  },
+  {
+    "id": "lat_286_munio",
+    "latin": "mūnĭo, -īre, -īvi (-ĭi), -ītum, 4, v.",
+    "headword": "mūnĭo",
+    "searchLatin": "munio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "sağlamlaştırmak, güçlendirmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "m"
+  },
+  {
+    "id": "lat_287_natura",
+    "latin": "natura, -ae, f.",
+    "headword": "natura",
+    "searchLatin": "natura",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "doğa",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_288_nauta",
+    "latin": "nauta, -ae, m.",
+    "headword": "nauta",
+    "searchLatin": "nauta",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "denizci",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_289_nec",
+    "latin": "nec ... nec",
+    "headword": "nec",
+    "searchLatin": "nec",
+    "pos": "baglac",
+    "gender": null,
+    "group": "Bağlaç",
+    "meaningTr": "ne ... ne de",
+    "lessons": [
+      13,
+      14
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_290_neco",
+    "latin": "neco, -are, -avi, -atum",
+    "headword": "neco",
+    "searchLatin": "neco",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "öldürmek, katletmek",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_291_nectar",
+    "latin": "nectar, nectaris, n.",
+    "headword": "nectar",
+    "searchLatin": "nectar",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "nektar",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_292_negotium",
+    "latin": "negotium, -i, n.",
+    "headword": "negotium",
+    "searchLatin": "negotium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "iş, meşguliyet",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_293_nescio",
+    "latin": "nescĭo, -īre, -īvi (-ĭi), -ītum, 4, v.",
+    "headword": "nescĭo",
+    "searchLatin": "nescio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "bilmemek, habersiz olmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_294_neuter",
+    "latin": "neuter, neutra, neutrum",
+    "headword": "neuter",
+    "searchLatin": "neuter",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "ikisinden hiçbiri (UNUS NAUTA)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_295_niger",
+    "latin": "niger, nigra, nigrum, adj.",
+    "headword": "niger",
+    "searchLatin": "niger",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "siyah",
+    "lessons": [
+      4,
+      10
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_296_nihil",
+    "latin": "nihil",
+    "headword": "nihil",
+    "searchLatin": "nihil",
+    "pos": "isim",
+    "gender": "n",
+    "group": "Çekimsiz İsim",
+    "meaningTr": "hiçbir şey (indecl.)",
+    "lessons": [
+      6,
+      14
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_297_nomen",
+    "latin": "nomen, -inis, n.",
+    "headword": "nomen",
+    "searchLatin": "nomen",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "isim, ad",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_298_non",
+    "latin": "non",
+    "headword": "non",
+    "searchLatin": "non",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "hayır, değil (olumsuzluk)",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_299_nos",
+    "latin": "nos, nostri / nostrum",
+    "headword": "nos",
+    "searchLatin": "nos",
+    "pos": "zamir",
+    "gender": null,
+    "group": "Şahıs Zamiri",
+    "meaningTr": "biz (1. çoğul şahıs zamiri)",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_300_noster",
+    "latin": "noster, nostra, nostrum",
+    "headword": "noster",
+    "searchLatin": "noster",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Mülkiyet Sıfatı",
+    "meaningTr": "bizim, bize ait",
+    "lessons": [
+      10,
+      12,
+      13
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_301_novus",
+    "latin": "novus, -a, -um, adj.",
+    "headword": "novus",
+    "searchLatin": "novus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "yeni, taze",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_302_nox",
+    "latin": "nox, noctis, f.",
+    "headword": "nox",
+    "searchLatin": "nox",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "gece",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_303_nullus",
+    "latin": "nūllus, -a, -um (gen. nullīus)",
+    "headword": "nūllus",
+    "searchLatin": "nullus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "hiçbir, hiçbiri (UNUS NAUTA)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_304_numerus",
+    "latin": "numerus, -i, m.",
+    "headword": "numerus",
+    "searchLatin": "numerus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "sayı",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_305_nunc",
+    "latin": "nunc",
+    "headword": "nunc",
+    "searchLatin": "nunc",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "şimdi, şu anda, artık",
+    "lessons": [
+      13,
+      14
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_306_nutrio",
+    "latin": "nūtrĭo, -īre, -īvi (-ii), -ītum, 4, v.",
+    "headword": "nūtrĭo",
+    "searchLatin": "nutrio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "beslemek, büyütmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "n"
+  },
+  {
+    "id": "lat_307_nympha",
+    "latin": "nympha, -ae, f.",
+    "headword": "nympha",
+    "searchLatin": "nympha",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "su perisi",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "n"
+  },
+  {
+    "id": "lat_308_o",
+    "latin": "Ō",
+    "headword": "Ō",
+    "searchLatin": "o",
+    "pos": "unlem",
+    "gender": null,
+    "group": "Ünlem",
+    "meaningTr": "Ey! Hey! (seslenme ünlemi)",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "o"
+  },
+  {
+    "id": "lat_309_obduro",
+    "latin": "obduro, -are",
+    "headword": "obduro",
+    "searchLatin": "obduro",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "sağlam durmak, dayanmak, direnmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "o"
+  },
+  {
+    "id": "lat_310_oculus",
+    "latin": "oculus, -i, m.",
+    "headword": "oculus",
+    "searchLatin": "oculus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "göz",
+    "lessons": [
+      3,
+      9,
+      14
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "o"
+  },
+  {
+    "id": "lat_311_officium",
+    "latin": "officium, -i, n.",
+    "headword": "officium",
+    "searchLatin": "officium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "iş, görev",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "o"
+  },
+  {
+    "id": "lat_312_omnino",
+    "latin": "omnino",
+    "headword": "omnino",
+    "searchLatin": "omnino",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "tümüyle, tamamen",
+    "lessons": [
+      5,
+      9
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "o"
+  },
+  {
+    "id": "lat_313_onero",
+    "latin": "onero, -are",
+    "headword": "onero",
+    "searchLatin": "onero",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "yük bindirmek, zulmetmek, eziyet etmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "o"
+  },
+  {
+    "id": "lat_314_oppidum",
+    "latin": "oppidum, -i, n.",
+    "headword": "oppidum",
+    "searchLatin": "oppidum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "kasaba",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "o"
+  },
+  {
+    "id": "lat_315_opto",
+    "latin": "opto, -are, -avi, -atum, 1, v.",
+    "headword": "opto",
+    "searchLatin": "opto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "istemek, arzualamak",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "o"
+  },
+  {
+    "id": "lat_316_ordo",
+    "latin": "ordo, ordinis, m.",
+    "headword": "ordo",
+    "searchLatin": "ordo",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "sıra, düzen",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "o"
+  },
+  {
+    "id": "lat_317_origo",
+    "latin": "origo, originis, f.",
+    "headword": "origo",
+    "searchLatin": "origo",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "kaynak, köken",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "o"
+  },
+  {
+    "id": "lat_318_os",
+    "latin": "os, oris, n.",
+    "headword": "os",
+    "searchLatin": "os",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "ağız",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "o"
+  },
+  {
+    "id": "lat_319_otium",
+    "latin": "otium, -ii, n.",
+    "headword": "otium",
+    "searchLatin": "otium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "boş vakit, tatil, dinlence",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "o"
+  },
+  {
+    "id": "lat_320_ovum",
+    "latin": "ovum, -i, n.",
+    "headword": "ovum",
+    "searchLatin": "ovum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "yumurta",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "o"
+  },
+  {
+    "id": "lat_321_pagina",
+    "latin": "pagina, -ae, f.",
+    "headword": "pagina",
+    "searchLatin": "pagina",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "sayfa",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_322_palam",
+    "latin": "palam, adv.",
+    "headword": "palam",
+    "searchLatin": "palam",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "açıkça, herkesin içinde",
+    "lessons": [
+      6
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_323_pandora",
+    "latin": "Pandora, -ae, f.",
+    "headword": "Pandora",
+    "searchLatin": "pandora",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "Pandora",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_324_parens",
+    "latin": "parens, parentis, m./f.",
+    "headword": "parens",
+    "searchLatin": "parens",
+    "pos": "isim",
+    "gender": "m/f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "ebeveyn, ana-baba",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_325_pareo",
+    "latin": "pārĕo (parrĕo), -ēre, -ŭi, pārĭtum, 2, v.",
+    "headword": "pārĕo",
+    "searchLatin": "pareo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "görünür olmak",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_326_pario",
+    "latin": "părĭo, -ere, pĕpĕri, părĭtum (partum), 5, v.",
+    "headword": "părĭo",
+    "searchLatin": "pario",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "doğurmak, üretmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_327_parvus",
+    "latin": "parvus, -a, -um, adj.",
+    "headword": "parvus",
+    "searchLatin": "parvus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "küçük",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_328_passer",
+    "latin": "passer, passeris, m.",
+    "headword": "passer",
+    "searchLatin": "passer",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "serçe",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_329_pater",
+    "latin": "pater, patris, m.",
+    "headword": "pater",
+    "searchLatin": "pater",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "baba",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_330_patientia",
+    "latin": "patientia, -ae, f.",
+    "headword": "patientia",
+    "searchLatin": "patientia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "sabır",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_331_patria",
+    "latin": "patria, -ae, f.",
+    "headword": "patria",
+    "searchLatin": "patria",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "vatan, ülke",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_332_paucus",
+    "latin": "paucus, -a, -um",
+    "headword": "paucus",
+    "searchLatin": "paucus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "az, biraz, birkaç; (genelde çoğul olarak kullanılır): pauci, paucae: birkaç",
+    "lessons": [
+      6
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_333_pax",
+    "latin": "pax, pacis, f.",
+    "headword": "pax",
+    "searchLatin": "pax",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "barış",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_334_pecco",
+    "latin": "pecco, -āre, -āvi, -ātum, 1, v.",
+    "headword": "pecco",
+    "searchLatin": "pecco",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "hata yapmak, kabahat işlemek, haddini aşmak",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_335_pecunia",
+    "latin": "pecunia, -ae, f.",
+    "headword": "pecunia",
+    "searchLatin": "pecunia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "para",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_336_pelagus",
+    "latin": "pelagus, -ī, n.",
+    "headword": "pelagus",
+    "searchLatin": "pelagus",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "deniz",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_337_peninsula",
+    "latin": "peninsula, -ae, f.",
+    "headword": "peninsula",
+    "searchLatin": "peninsula",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "yarımada",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_338_perdo",
+    "latin": "perdo, perdĕre, perdidi, perditum, 3, v.",
+    "headword": "perdo",
+    "searchLatin": "perdo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "bozmak, mahvetmek",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_339_periculum",
+    "latin": "periculum, -i, n.",
+    "headword": "periculum",
+    "searchLatin": "periculum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "tehllike",
+    "lessons": [
+      3,
+      5,
+      13
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_340_peritus",
+    "latin": "peritus, -a, -um, adj.",
+    "headword": "peritus",
+    "searchLatin": "peritus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "becerikli, usta",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_341_perpetuus",
+    "latin": "perpetuus, -a, -um, adj.",
+    "headword": "perpetuus",
+    "searchLatin": "perpetuus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "devamlı, kesintisiz devam eden, sürekli",
+    "lessons": [
+      4,
+      13
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_342_persicus",
+    "latin": "Persicus, -a, -um, adj.",
+    "headword": "Persicus",
+    "searchLatin": "persicus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "Persli inquit, (eksik çekimli bir fiil), söyler, der, dedi",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_343_perspicio",
+    "latin": "perspĭcĭo, -icere, -exi, -ectum, 5, v.",
+    "headword": "perspĭcĭo",
+    "searchLatin": "perspicio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "baştan aşağı bakmak, süzmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_344_pervenio",
+    "latin": "pervĕnĭo, -īre, -ēni, -entum, 4, v.",
+    "headword": "pervĕnĭo",
+    "searchLatin": "pervenio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "varmak, ulaşmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_345_phaethon",
+    "latin": "Phaethon, -ontis, m.",
+    "headword": "Phaethon",
+    "searchLatin": "phaethon",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "(acc. -ontem), Phaethon",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_346_philosophia",
+    "latin": "philosophia, -ae, f.",
+    "headword": "philosophia",
+    "searchLatin": "philosophia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "felsefe, bilgelik sevgisi",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_347_philosophus",
+    "latin": "philosophus, -i, m.",
+    "headword": "philosophus",
+    "searchLatin": "philosophus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "filozof",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_348_phoebus",
+    "latin": "Phoebus, -i, m.",
+    "headword": "Phoebus",
+    "searchLatin": "phoebus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "Phoebus, güneş tanrısı",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_349_pirata",
+    "latin": "pirata, -ae, m.",
+    "headword": "pirata",
+    "searchLatin": "pirata",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "korsan",
+    "lessons": [
+      2,
+      4
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_350_plenus",
+    "latin": "plenus, -a, -um, adj.",
+    "headword": "plenus",
+    "searchLatin": "plenus",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "dolu, ile dolu (+ gen.)",
+    "lessons": [
+      10,
+      14
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_351_plenus",
+    "latin": "plenus, -a, -um, adj.",
+    "headword": "plenus",
+    "searchLatin": "plenus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "çok, çok fazla, (bir şeyle) dolu (bir şey) bakımından",
+    "lessons": [
+      4,
+      14
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_352_poena",
+    "latin": "poena, -ae, f.",
+    "headword": "poena",
+    "searchLatin": "poena",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "ceza",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_353_poeta",
+    "latin": "poeta, -ae, m.",
+    "headword": "poeta",
+    "searchLatin": "poeta",
+    "pos": "isim",
+    "gender": "m",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "şair",
+    "lessons": [
+      2,
+      4,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_354_pons",
+    "latin": "pons, pontis, m.",
+    "headword": "pons",
+    "searchLatin": "pons",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "köprü",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_355_populus",
+    "latin": "populus, -i, m.",
+    "headword": "populus",
+    "searchLatin": "populus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "halk",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_356_porta",
+    "latin": "porta, -ae, f.",
+    "headword": "porta",
+    "searchLatin": "porta",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kapı, şehir kapısı",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_357_possum",
+    "latin": "possum, posse, potui",
+    "headword": "possum",
+    "searchLatin": "possum",
+    "pos": "fiil",
+    "gender": null,
+    "group": "Düzensiz Fiil",
+    "meaningTr": "-ebilmek, muktedir olmak, gücü yetmek (+ mastar)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_358_post",
+    "latin": "post, prep.",
+    "headword": "post",
+    "searchLatin": "post",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "(+ acc.)",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_359_primus",
+    "latin": "primus, -a, -um, adj.",
+    "headword": "primus",
+    "searchLatin": "primus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "birinci sırada gelen, ilk, birinci",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_360_principium",
+    "latin": "principium, -i, n.",
+    "headword": "principium",
+    "searchLatin": "principium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "başlangıç, ilke",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_361_priscus",
+    "latin": "priscus, -a, -um, adj.",
+    "headword": "priscus",
+    "searchLatin": "priscus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "eski, eski devirlere ait",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_362_prometheus",
+    "latin": "Prometheus, -ei, m.",
+    "headword": "Prometheus",
+    "searchLatin": "prometheus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "5. Grup İsim (-ei)",
+    "meaningTr": "Prometheus",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_363_propter",
+    "latin": "propter (+ acc.)",
+    "headword": "propter",
+    "searchLatin": "propter",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "nedeniyle, yüzünden, -den ötürü",
+    "lessons": [
+      12,
+      13,
+      14
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_364_prospicio",
+    "latin": "prōspĭcĭo, -icere, -exi, -ectum, 5, v.",
+    "headword": "prōspĭcĭo",
+    "searchLatin": "prospicio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "ileriye bakmak, gözlemek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_365_provincia",
+    "latin": "provincia, -ae, f.",
+    "headword": "provincia",
+    "searchLatin": "provincia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "eyalet",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_366_puella",
+    "latin": "puella, -ae, f.",
+    "headword": "puella",
+    "searchLatin": "puella",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kız",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_367_puer",
+    "latin": "puer, -i, m.",
+    "headword": "puer",
+    "searchLatin": "puer",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "çocuk, oğlan",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_368_pugno",
+    "latin": "pugno, -āre, -āvi, -ātum, 1, v.",
+    "headword": "pugno",
+    "searchLatin": "pugno",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "savaşmak",
+    "lessons": [
+      2,
+      3,
+      5,
+      12
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_369_pulcher",
+    "latin": "pulcher, pulchra, pulchrum, adj.",
+    "headword": "pulcher",
+    "searchLatin": "pulcher",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "güzel",
+    "lessons": [
+      4,
+      14
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_370_punicus",
+    "latin": "Punicus, -a, -um, adj.",
+    "headword": "Punicus",
+    "searchLatin": "punicus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "Kartacalı, Kartaca’ya ait / dair",
+    "lessons": [
+      4,
+      14
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_371_punio",
+    "latin": "pūnĭo, -īre, -īvi (-ii), -ītum, 4, v.",
+    "headword": "pūnĭo",
+    "searchLatin": "punio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "cezalandırmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "p"
+  },
+  {
+    "id": "lat_372_puto",
+    "latin": "pŭto, -āre, -āvi, -ātum, 1, v.",
+    "headword": "pŭto",
+    "searchLatin": "puto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "düşünmek, sanmak",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "p"
+  },
+  {
+    "id": "lat_373_quam",
+    "latin": "quam, adv.",
+    "headword": "quam",
+    "searchLatin": "quam",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "(mukayese ifade ederken), -den, -dan",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "q"
+  },
+  {
+    "id": "lat_374_quando",
+    "latin": "quando, adv.",
+    "headword": "quando",
+    "searchLatin": "quando",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "ne zaman?",
+    "lessons": [
+      13,
+      14
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "q"
+  },
+  {
+    "id": "lat_375_quare",
+    "latin": "quare",
+    "headword": "quare",
+    "searchLatin": "quare",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "bu nedenle, bundan dolayı, niçin?",
+    "lessons": [
+      13,
+      14
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "q"
+  },
+  {
+    "id": "lat_376_quid",
+    "latin": "quid",
+    "headword": "quid",
+    "searchLatin": "quid",
+    "pos": "zamir",
+    "gender": null,
+    "group": "Soru Zamiri",
+    "meaningTr": "ne? neyi?",
+    "lessons": [
+      5,
+      10
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "q"
+  },
+  {
+    "id": "lat_377_quoque",
+    "latin": "quoque",
+    "headword": "quoque",
+    "searchLatin": "quoque",
+    "pos": "baglac",
+    "gender": null,
+    "group": "Bağlaç",
+    "meaningTr": "de, dahi, bile (vurguladığı kelimeden sonra gelir)",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "q"
+  },
+  {
+    "id": "lat_378_rapio",
+    "latin": "rapio, -ere, rapui, raptum",
+    "headword": "rapio",
+    "searchLatin": "rapio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "tutup kaçırmak, kapmak, yağmalamak",
+    "lessons": [
+      12,
+      14
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "r"
+  },
+  {
+    "id": "lat_379_ratio",
+    "latin": "ratio, -onis, f.",
+    "headword": "ratio",
+    "searchLatin": "ratio",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "akıl",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "r"
+  },
+  {
+    "id": "lat_380_rector",
+    "latin": "rector, rectoris, m.",
+    "headword": "rector",
+    "searchLatin": "rector",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "yönetici, idareci",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "r"
+  },
+  {
+    "id": "lat_381_recuso",
+    "latin": "recuso, -are",
+    "headword": "recuso",
+    "searchLatin": "recuso",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "reddetmek",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "r"
+  },
+  {
+    "id": "lat_382_regina",
+    "latin": "regina, -ae, f.",
+    "headword": "regina",
+    "searchLatin": "regina",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kraliçe",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "r"
+  },
+  {
+    "id": "lat_383_remedium",
+    "latin": "remedium, -ii, n.",
+    "headword": "remedium",
+    "searchLatin": "remedium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "ilaç, çare, deva",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "r"
+  },
+  {
+    "id": "lat_384_reperio",
+    "latin": "rĕpĕrĭo, -īre, repperi, rĕpertum, 4, v.",
+    "headword": "rĕpĕrĭo",
+    "searchLatin": "reperio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "bulmak, ortaya çıkarmak, elde etmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "r"
+  },
+  {
+    "id": "lat_385_rete",
+    "latin": "rete, retis, n.",
+    "headword": "rete",
+    "searchLatin": "rete",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "ağ",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "r"
+  },
+  {
+    "id": "lat_386_rex",
+    "latin": "rex, regis, m.",
+    "headword": "rex",
+    "searchLatin": "rex",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "kral",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "r"
+  },
+  {
+    "id": "lat_387_rhodus",
+    "latin": "Rhodus, -ī, f.",
+    "headword": "Rhodus",
+    "searchLatin": "rhodus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "Rodos adası",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "r"
+  },
+  {
+    "id": "lat_388_rogo",
+    "latin": "rŏgo, -āre, -āvi, -ātum, 1, v.",
+    "headword": "rŏgo",
+    "searchLatin": "rogo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "sormak, istemek",
+    "lessons": [
+      2,
+      3,
+      5,
+      13
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "r"
+  },
+  {
+    "id": "lat_389_roma",
+    "latin": "Roma, -ae, f.",
+    "headword": "Roma",
+    "searchLatin": "roma",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "Roma",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "r"
+  },
+  {
+    "id": "lat_390_romanus",
+    "latin": "Romanus, -a, -um, adj.",
+    "headword": "Romanus",
+    "searchLatin": "romanus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "Roma’ya ait, Roma’ya dair, Romalı",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "r"
+  },
+  {
+    "id": "lat_391_rosa",
+    "latin": "rosa, -ae, f.",
+    "headword": "rosa",
+    "searchLatin": "rosa",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "gül",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "r"
+  },
+  {
+    "id": "lat_392_rota",
+    "latin": "rota, -ae, f.",
+    "headword": "rota",
+    "searchLatin": "rota",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "tekerlek, çark",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "r"
+  },
+  {
+    "id": "lat_393_sabidius",
+    "latin": "Sabidius, -ii, m.",
+    "headword": "Sabidius",
+    "searchLatin": "sabidius",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "özel isim",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_394_saepe",
+    "latin": "saepe",
+    "headword": "saepe",
+    "searchLatin": "saepe",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "sıklıkla, sık sık",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_395_saevus",
+    "latin": "saevus, -a, -um",
+    "headword": "saevus",
+    "searchLatin": "saevus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "acımasız",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_396_sagitta",
+    "latin": "sagitta, -ae, f.",
+    "headword": "sagitta",
+    "searchLatin": "sagitta",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "ok",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_397_sagittarius",
+    "latin": "sagittarius, -ii, m.",
+    "headword": "sagittarius",
+    "searchLatin": "sagittarius",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "okçu",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_398_salus",
+    "latin": "salus, salutis, f.",
+    "headword": "salus",
+    "searchLatin": "salus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "sağlık",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_399_saluto",
+    "latin": "saluto, -āre, -āvi, -ātum, 1, v.",
+    "headword": "saluto",
+    "searchLatin": "saluto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "selamlamak",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_400_salvus",
+    "latin": "salvus, -a, -um, adj.",
+    "headword": "salvus",
+    "searchLatin": "salvus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "iyi, emniyette, güvende, sağ salim",
+    "lessons": [
+      10,
+      13
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_401_sano",
+    "latin": "sāno, -āre, -āvi, -ātum, 1, v.",
+    "headword": "sāno",
+    "searchLatin": "sano",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "iyileştirmek",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_402_sanus",
+    "latin": "sanus, -a, -um, adj.",
+    "headword": "sanus",
+    "searchLatin": "sanus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "sağlıklı",
+    "lessons": [
+      4,
+      14
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_403_sapientia",
+    "latin": "sapientia, -ae, f.",
+    "headword": "sapientia",
+    "searchLatin": "sapientia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "bilgelik",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_404_sapio",
+    "latin": "săpĭo, sapere, īvi (-ĭi), 5, v.",
+    "headword": "săpĭo",
+    "searchLatin": "sapio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "tatmak, tadını/kokusunu almak, akıllı olmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_405_satio",
+    "latin": "satio, -āre, -āvi, -ātum, 1, v.",
+    "headword": "satio",
+    "searchLatin": "satio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "doyurmak, tatmin etmek",
+    "lessons": [
+      5,
+      6,
+      10
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_406_satis",
+    "latin": "satis, adv.",
+    "headword": "satis",
+    "searchLatin": "satis",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "yeter, yeteri kadar (+ gen.)",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_407_satur",
+    "latin": "satur, satura, saturum, adj.",
+    "headword": "satur",
+    "searchLatin": "satur",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "doymuş, doygun",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_408_saxum",
+    "latin": "saxum, -i, n.",
+    "headword": "saxum",
+    "searchLatin": "saxum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "taş",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_409_schema",
+    "latin": "schema, -atis, n.",
+    "headword": "schema",
+    "searchLatin": "schema",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "biçim, şekil, şema",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_410_schola",
+    "latin": "schola, -ae, f.",
+    "headword": "schola",
+    "searchLatin": "schola",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "okul",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_411_scientia",
+    "latin": "scientia, -ae, f.",
+    "headword": "scientia",
+    "searchLatin": "scientia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "bilgi, bilim",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_412_scio",
+    "latin": "scĭo, -īre, -īvi, -ītum, 4, v.",
+    "headword": "scĭo",
+    "searchLatin": "scio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "bilmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_413_scribo",
+    "latin": "scrībo, scribĕre, scripsi, scriptum, 3, v.",
+    "headword": "scrībo",
+    "searchLatin": "scribo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "yazmak",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_414_se",
+    "latin": "se (sui, sibi, se)",
+    "headword": "se",
+    "searchLatin": "se",
+    "pos": "zamir",
+    "gender": null,
+    "group": "Şahıs Zamiri",
+    "meaningTr": "kendisi, kendisini (dönüşlü zamir)",
+    "lessons": [
+      13,
+      14
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_415_secrete",
+    "latin": "secrete, adv.",
+    "headword": "secrete",
+    "searchLatin": "secrete",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "gizlice",
+    "lessons": [
+      6
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_416_secundus",
+    "latin": "secundus, -a, -um, adj.",
+    "headword": "secundus",
+    "searchLatin": "secundus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "ikinci sırada gelen, ikinci",
+    "lessons": [
+      4,
+      14
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_417_sed",
+    "latin": "sed",
+    "headword": "sed",
+    "searchLatin": "sed",
+    "pos": "baglac",
+    "gender": null,
+    "group": "Bağlaç",
+    "meaningTr": "ama, fakat, aksine",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_418_sedeo",
+    "latin": "sedeo, -ēre, sedi, sessum, 2, v.",
+    "headword": "sedeo",
+    "searchLatin": "sedeo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "oturmak",
+    "lessons": [
+      2,
+      3
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_419_semper",
+    "latin": "semper",
+    "headword": "semper",
+    "searchLatin": "semper",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "her zaman, daima",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_420_senex",
+    "latin": "senex, senis, m.",
+    "headword": "senex",
+    "searchLatin": "senex",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "yaşlı, ihtiyar",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_421_sententia",
+    "latin": "sententia, -ae, f.",
+    "headword": "sententia",
+    "searchLatin": "sententia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "düşünce, fikir, ifade, cümle",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_422_serva",
+    "latin": "serva, -ae, f.",
+    "headword": "serva",
+    "searchLatin": "serva",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kadın köle",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_423_servio",
+    "latin": "servĭo, -īre, -īvi (-ii), -ītum, 4, v.",
+    "headword": "servĭo",
+    "searchLatin": "servio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "köle olmak, kölelik etmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_424_servo",
+    "latin": "servo, -āre, -āvi, -ātum, 1, v.",
+    "headword": "servo",
+    "searchLatin": "servo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "korumak, muhafaza etmek",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_425_servus",
+    "latin": "servus, -i, m.",
+    "headword": "servus",
+    "searchLatin": "servus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "erkek köle",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_426_si",
+    "latin": "si",
+    "headword": "si",
+    "searchLatin": "si",
+    "pos": "baglac",
+    "gender": null,
+    "group": "Bağlaç",
+    "meaningTr": "eğer (şart bağlacı)",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_427_sicilia",
+    "latin": "Sicilia, -ae, f.",
+    "headword": "Sicilia",
+    "searchLatin": "sicilia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "Sicilya",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_428_signum",
+    "latin": "signum, -i, n.",
+    "headword": "signum",
+    "searchLatin": "signum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "işaret, kanıt",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_429_silva",
+    "latin": "silva, -ae, f.",
+    "headword": "silva",
+    "searchLatin": "silva",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "orman",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_430_sine",
+    "latin": "sine (+ abl.)",
+    "headword": "sine",
+    "searchLatin": "sine",
+    "pos": "edat",
+    "gender": null,
+    "group": "Edat",
+    "meaningTr": "-meksizin, -siz, -sız",
+    "lessons": [
+      5,
+      14
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_431_socius",
+    "latin": "socius, -i (-ii), m.",
+    "headword": "socius",
+    "searchLatin": "socius",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "yoldaş, müttefik",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_432_sol",
+    "latin": "sol, solis, m.",
+    "headword": "sol",
+    "searchLatin": "sol",
+    "pos": "isim",
+    "gender": "m",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "güneş",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_433_solus",
+    "latin": "sōlus, -a, -um (gen. solīus)",
+    "headword": "sōlus",
+    "searchLatin": "solus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "yalnız, tek başına (UNUS NAUTA)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_434_soror",
+    "latin": "soror, -oris, f.",
+    "headword": "soror",
+    "searchLatin": "soror",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "kızkardeş",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_435_specto",
+    "latin": "specto, -āre, -āvi, -ātum, 1, v.",
+    "headword": "specto",
+    "searchLatin": "specto",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "bakmak, seyretmek",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_436_spes",
+    "latin": "spes, spei, f.",
+    "headword": "spes",
+    "searchLatin": "spes",
+    "pos": "isim",
+    "gender": "f",
+    "group": "5. Grup İsim (-ei)",
+    "meaningTr": "umut, ümit",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_437_statua",
+    "latin": "statua, -ae, f.",
+    "headword": "statua",
+    "searchLatin": "statua",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "heykel, yontu, tasvir",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_438_stella",
+    "latin": "stella, -ae, f.",
+    "headword": "stella",
+    "searchLatin": "stella",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "yıldız-",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_439_studeo",
+    "latin": "studeo, -ere",
+    "headword": "studeo",
+    "searchLatin": "studeo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "bir şey için uğraşmak, çaba harzamak, istekli olmak (+ dat.)",
+    "lessons": [
+      6
+    ],
+    "firstLesson": 6,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_440_studium",
+    "latin": "studium, -i, n.",
+    "headword": "studium",
+    "searchLatin": "studium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "gayret, çalışma",
+    "lessons": [
+      3
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_441_stultus",
+    "latin": "stultus, -a, -um, adj.",
+    "headword": "stultus",
+    "searchLatin": "stultus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "aptal, ahmak, budala",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_442_subvenio",
+    "latin": "subvĕnĭo, -īre, -ēni, -entum, 4, v.",
+    "headword": "subvĕnĭo",
+    "searchLatin": "subvenio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "yardımına koşmak, yardım etmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_443_sum",
+    "latin": "sum, esse, fui, futurus",
+    "headword": "sum",
+    "searchLatin": "sum",
+    "pos": "fiil",
+    "gender": null,
+    "group": "Düzensiz Fiil",
+    "meaningTr": "olmak, bulunmak, var olmak",
+    "lessons": [
+      4,
+      5,
+      10
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "s"
+  },
+  {
+    "id": "lat_444_supero",
+    "latin": "supero, -are",
+    "headword": "supero",
+    "searchLatin": "supero",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "yukarıda olmak, üstün olmak, alt etmek",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_445_sus",
+    "latin": "sus, suis, f.",
+    "headword": "sus",
+    "searchLatin": "sus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "(-u gövdeli)",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_446_suscipio",
+    "latin": "suscĭpĭo, -ipere, -ēpi, -eptum, 5, v.",
+    "headword": "suscĭpĭo",
+    "searchLatin": "suscipio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "üzerine almak, üstlenmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_447_suus",
+    "latin": "suus, -a, -um",
+    "headword": "suus",
+    "searchLatin": "suus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Mülkiyet Sıfatı",
+    "meaningTr": "kendi, kendisine ait (dönüşlü)",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_448_syracusanus",
+    "latin": "Syracusanus, -a, -um, adj.",
+    "headword": "Syracusanus",
+    "searchLatin": "syracusanus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "Syracusaelı",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "s"
+  },
+  {
+    "id": "lat_449_tablinum",
+    "latin": "tablinum, -i, n.",
+    "headword": "tablinum",
+    "searchLatin": "tablinum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "çalışma odası, aile kayıtlarının muhafaza edildiği oda, arşiv odası",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "t"
+  },
+  {
+    "id": "lat_450_taceo",
+    "latin": "tăcĕo, -ēre, -cŭi, -cĭtum, 2, v.",
+    "headword": "tăcĕo",
+    "searchLatin": "taceo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "susmak",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "t"
+  },
+  {
+    "id": "lat_451_tantum",
+    "latin": "tantum, adv.",
+    "headword": "tantum",
+    "searchLatin": "tantum",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "yalnızca",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_452_templum",
+    "latin": "templum, -i, n.",
+    "headword": "templum",
+    "searchLatin": "templum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "tapınak",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "t"
+  },
+  {
+    "id": "lat_453_tempus",
+    "latin": "tempus, temporis, n.",
+    "headword": "tempus",
+    "searchLatin": "tempus",
+    "pos": "isim",
+    "gender": "n",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "zaman; fırsat, imkân",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_454_teneo",
+    "latin": "teneo, -ēre, -ŭi, -ĭtum, 2, v.",
+    "headword": "teneo",
+    "searchLatin": "teneo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "tutmak",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "t"
+  },
+  {
+    "id": "lat_455_terra",
+    "latin": "terra, -ae, f.",
+    "headword": "terra",
+    "searchLatin": "terra",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "yer, toprak",
+    "lessons": [
+      2,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "t"
+  },
+  {
+    "id": "lat_456_terreo",
+    "latin": "terrĕo, -ēre, -ŭi, -ĭtum, 2, v.",
+    "headword": "terrĕo",
+    "searchLatin": "terreo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "korkutmak, dehşete düşürmek",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "t"
+  },
+  {
+    "id": "lat_457_totus",
+    "latin": "tōtus, -a, -um (gen. totīus)",
+    "headword": "tōtus",
+    "searchLatin": "totus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "bütün, tüm, tamamı (UNUS NAUTA)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_458_traho",
+    "latin": "trăho, trahĕre, traxi, tractum, 3, v.",
+    "headword": "trăho",
+    "searchLatin": "traho",
+    "pos": "fiil",
+    "gender": null,
+    "group": "3. Grup Fiil (-ere)",
+    "meaningTr": "çekmek, çekip götürmek",
+    "lessons": [
+      9
+    ],
+    "firstLesson": 9,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_459_traicio",
+    "latin": "trāĭcĭo (transĭcĭo), -icere, -iēci, -iectum, 5, v.",
+    "headword": "trāĭcĭo",
+    "searchLatin": "traicio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "-io’lu Fiil (3. Karma)",
+    "meaningTr": "atmak, fırlatmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_460_tu",
+    "latin": "tu, tui",
+    "headword": "tu",
+    "searchLatin": "tu",
+    "pos": "zamir",
+    "gender": null,
+    "group": "Şahıs Zamiri",
+    "meaningTr": "sen (2. tekil şahıs zamiri)",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_461_tum",
+    "latin": "tum",
+    "headword": "tum",
+    "searchLatin": "tum",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "o zaman, bunun üzerine, sonra",
+    "lessons": [
+      12,
+      13
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_462_turba",
+    "latin": "turba, -ae, f.",
+    "headword": "turba",
+    "searchLatin": "turba",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "kalabalık",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "t"
+  },
+  {
+    "id": "lat_463_turris",
+    "latin": "turris, turris, f.",
+    "headword": "turris",
+    "searchLatin": "turris",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "kule",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_464_tussis",
+    "latin": "tussis, tussis, f.",
+    "headword": "tussis",
+    "searchLatin": "tussis",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "öksürük",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_465_tuus",
+    "latin": "tuus, -a, -um",
+    "headword": "tuus",
+    "searchLatin": "tuus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Mülkiyet Sıfatı",
+    "meaningTr": "senin, sana ait",
+    "lessons": [
+      5,
+      13
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "t"
+  },
+  {
+    "id": "lat_466_tyrannus",
+    "latin": "tyrannus, -i, m.",
+    "headword": "tyrannus",
+    "searchLatin": "tyrannus",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "tiran",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "t"
+  },
+  {
+    "id": "lat_467_ubi",
+    "latin": "ubi, adv.",
+    "headword": "ubi",
+    "searchLatin": "ubi",
+    "pos": "zarf",
+    "gender": null,
+    "group": "Zarf",
+    "meaningTr": "nerede?",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "u"
+  },
+  {
+    "id": "lat_468_ullus",
+    "latin": "ūllus, -a, -um (gen. ullīus)",
+    "headword": "ūllus",
+    "searchLatin": "ullus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "herhangi bir (UNUS NAUTA)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "u"
+  },
+  {
+    "id": "lat_469_umbra",
+    "latin": "umbra, -ae, f.",
+    "headword": "umbra",
+    "searchLatin": "umbra",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "gölge",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "u"
+  },
+  {
+    "id": "lat_470_unus",
+    "latin": "ūnus, -a, -um (gen. unīus)",
+    "headword": "ūnus",
+    "searchLatin": "unus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "bir, tek (UNUS NAUTA düzensiz sıfatı)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "u"
+  },
+  {
+    "id": "lat_471_urbs",
+    "latin": "urbs, urbis, f.",
+    "headword": "urbs",
+    "searchLatin": "urbs",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "kent",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "u"
+  },
+  {
+    "id": "lat_472_uter",
+    "latin": "uter, utra, utrum",
+    "headword": "uter",
+    "searchLatin": "uter",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Zamir Değerli Sıfat",
+    "meaningTr": "ikisinden hangisi? (UNUS NAUTA)",
+    "lessons": [
+      10
+    ],
+    "firstLesson": 10,
+    "examPeriod": "final",
+    "letter": "u"
+  },
+  {
+    "id": "lat_473_uxor",
+    "latin": "uxor, -oris, f.",
+    "headword": "uxor",
+    "searchLatin": "uxor",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "eş, zevce",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "u"
+  },
+  {
+    "id": "lat_474_valeo",
+    "latin": "vălĕo, -ēre, -ŭi, -ĭtum, 2, v.",
+    "headword": "vălĕo",
+    "searchLatin": "valeo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "güçlü olmak, sağlıklı olmak",
+    "lessons": [
+      2,
+      3,
+      5,
+      14
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_475_valetudo",
+    "latin": "valetudo, -inis, f.",
+    "headword": "valetudo",
+    "searchLatin": "valetudo",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "sağlık",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_476_varius",
+    "latin": "varius, -a, -um, adj.",
+    "headword": "varius",
+    "searchLatin": "varius",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "değişken, çeşitli",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_477_venia",
+    "latin": "venia, -ae, f.",
+    "headword": "venia",
+    "searchLatin": "venia",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "merhamet, iyilik",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_478_verbum",
+    "latin": "verbum, -i, n.",
+    "headword": "verbum",
+    "searchLatin": "verbum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "kelime",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_479_verus",
+    "latin": "verus, -a, -um, adj.",
+    "headword": "verus",
+    "searchLatin": "verus",
+    "pos": "sifat",
+    "gender": null,
+    "group": "1.–2. Grup Sıfat",
+    "meaningTr": "doğru, gerçek, hakiki",
+    "lessons": [
+      4,
+      14
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_480_vesper",
+    "latin": "vesper, vesperi, m.",
+    "headword": "vesper",
+    "searchLatin": "vesper",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "akşam, akşam yıldızı;",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_481_vester",
+    "latin": "vester, vestra, vestrum",
+    "headword": "vester",
+    "searchLatin": "vester",
+    "pos": "sifat",
+    "gender": null,
+    "group": "Mülkiyet Sıfatı",
+    "meaningTr": "sizin, size ait",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_482_vestio",
+    "latin": "vestĭo, -īre, -īvi (-ĭi), -ītum, 4, v.",
+    "headword": "vestĭo",
+    "searchLatin": "vestio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "giydirmek",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_483_via",
+    "latin": "via, -ae, f.",
+    "headword": "via",
+    "searchLatin": "via",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "yol",
+    "lessons": [
+      2
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_484_video",
+    "latin": "vĭdĕo, -ēre, vīdi, vīsum, 2, v.",
+    "headword": "vĭdĕo",
+    "searchLatin": "video",
+    "pos": "fiil",
+    "gender": null,
+    "group": "2. Grup Fiil (-ēre)",
+    "meaningTr": "görmek",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_485_vincio",
+    "latin": "vincĭo, -īre, vinxi, vinctum, 4, v.",
+    "headword": "vincĭo",
+    "searchLatin": "vincio",
+    "pos": "fiil",
+    "gender": null,
+    "group": "4. Grup Fiil (-īre)",
+    "meaningTr": "bağlamak, zincire vurmak",
+    "lessons": [
+      12
+    ],
+    "firstLesson": 12,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_486_vinum",
+    "latin": "vinum, -i, n.",
+    "headword": "vinum",
+    "searchLatin": "vinum",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "şarap",
+    "lessons": [
+      3,
+      5
+    ],
+    "firstLesson": 3,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_487_vir",
+    "latin": "vir, viri, m.",
+    "headword": "vir",
+    "searchLatin": "vir",
+    "pos": "isim",
+    "gender": "m",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "erkek, adam",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_488_virgo",
+    "latin": "virgo, virginis, f.",
+    "headword": "virgo",
+    "searchLatin": "virgo",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "genç kız, bâkire",
+    "lessons": [
+      11
+    ],
+    "firstLesson": 11,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_489_virtus",
+    "latin": "virtus, -tutis, f.",
+    "headword": "virtus",
+    "searchLatin": "virtus",
+    "pos": "isim",
+    "gender": "f",
+    "group": "3. Grup İsim (-is)",
+    "meaningTr": "cesaret; erdem",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_490_virus",
+    "latin": "virus, -ī, n.",
+    "headword": "virus",
+    "searchLatin": "virus",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "zehir",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_491_vita",
+    "latin": "vita, -ae, f.",
+    "headword": "vita",
+    "searchLatin": "vita",
+    "pos": "isim",
+    "gender": "f",
+    "group": "1. Grup İsim (-ae)",
+    "meaningTr": "yaşam, hayat",
+    "lessons": [
+      1,
+      2,
+      5
+    ],
+    "firstLesson": 1,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_492_vitium",
+    "latin": "vitium, -ii, n.",
+    "headword": "vitium",
+    "searchLatin": "vitium",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "suç, kabahat, kusur",
+    "lessons": [
+      14
+    ],
+    "firstLesson": 14,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_493_vito",
+    "latin": "vito, -āre, -āvi, -ātum, 1, v.",
+    "headword": "vito",
+    "searchLatin": "vito",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "kaçınmak, sakınmak (vita kelimesiyle karıştırılmamalı)",
+    "lessons": [
+      5
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_494_voco",
+    "latin": "vŏco, -āre, -āvi, -ātum, 1, v.",
+    "headword": "vŏco",
+    "searchLatin": "voco",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "çağırmak, seslenmek",
+    "lessons": [
+      2,
+      3,
+      5
+    ],
+    "firstLesson": 2,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_495_volo",
+    "latin": "volo, -āre, -āvi, -ātum, 1, v.",
+    "headword": "volo",
+    "searchLatin": "volo",
+    "pos": "fiil",
+    "gender": null,
+    "group": "1. Grup Fiil (-āre)",
+    "meaningTr": "uçmak, uçar gibi hızlı hareket etmek, hızla yayılmak",
+    "lessons": [
+      5,
+      13
+    ],
+    "firstLesson": 5,
+    "examPeriod": "vize",
+    "letter": "v"
+  },
+  {
+    "id": "lat_496_vos",
+    "latin": "vos, vestri / vestrum",
+    "headword": "vos",
+    "searchLatin": "vos",
+    "pos": "zamir",
+    "gender": null,
+    "group": "Şahıs Zamiri",
+    "meaningTr": "siz (2. çoğul şahıs zamiri)",
+    "lessons": [
+      13
+    ],
+    "firstLesson": 13,
+    "examPeriod": "final",
+    "letter": "v"
+  },
+  {
+    "id": "lat_497_vulgus",
+    "latin": "vulgus, -ī, n.",
+    "headword": "vulgus",
+    "searchLatin": "vulgus",
+    "pos": "isim",
+    "gender": "n",
+    "group": "2. Grup İsim (-i)",
+    "meaningTr": "halk",
+    "lessons": [
+      4
+    ],
+    "firstLesson": 4,
+    "examPeriod": "vize",
+    "letter": "v"
+  }
+]

@@ -1,0 +1,1361 @@
+[
+  {
+    "id": "lat2tr_1",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Vergilius est poeta.",
+    "turkish": "Vergilius bir şairdir."
+  },
+  {
+    "id": "lat2tr_2",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Vergilius est magnus.",
+    "turkish": "Vergilius büyüktür (büyük bir insandır.)"
+  },
+  {
+    "id": "lat2tr_3",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Fama Vergilii est magna.",
+    "turkish": "Vergilius’un şöhreti büyüktür. (Vergilius’un büyük bir şöhreti vardır.)"
+  },
+  {
+    "id": "lat2tr_4",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Amicae sunt bonae.",
+    "turkish": "Kız arkadaşlar iyidir."
+  },
+  {
+    "id": "lat2tr_5",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Pueri debent esse boni.",
+    "turkish": "Çocuklar iyi olmalıdır. (Çocukların iyi olması gerekir.)"
+  },
+  {
+    "id": "lat2tr_6",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Puer et puella sunt boni.",
+    "turkish": "Erkek ve kız çocuklar iyidir(ler)."
+  },
+  {
+    "id": "lat2tr_7",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Donum est magnum.",
+    "turkish": "Hediye büyüktür."
+  },
+  {
+    "id": "lat2tr_8",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Dona sunt magna.",
+    "turkish": "Hediyeler büyüktür(ler)."
+  },
+  {
+    "id": "lat2tr_9",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Sumus Romani.",
+    "turkish": "Biz Romalıyız. (Romalı erkekleriz.)"
+  },
+  {
+    "id": "lat2tr_10",
+    "direction": "lat2tr",
+    "lesson": 4,
+    "sourceDeck": "4.2",
+    "examPeriod": "vize",
+    "latin": "Sumus Romanae.",
+    "turkish": "Biz Romalıyız. (Romalı kadınlarız.)"
+  },
+  {
+    "id": "lat2tr_11",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Servi sunt miseri.",
+    "turkish": "Köleler zavallıdır(lar)."
+  },
+  {
+    "id": "lat2tr_12",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Poeta est clarus.",
+    "turkish": "Şair meşhurdur."
+  },
+  {
+    "id": "lat2tr_13",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Roma in Italia est.",
+    "turkish": "Roma İtalya’dadır."
+  },
+  {
+    "id": "lat2tr_14",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Italia in Europa est.",
+    "turkish": "İtalya, Avrupa’dadır."
+  },
+  {
+    "id": "lat2tr_15",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Gallia non in Africa est.",
+    "turkish": "Gallia Afrika’da değildir."
+  },
+  {
+    "id": "lat2tr_16",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Syria non est in Europa, sed in Asia.",
+    "turkish": "Syria, Avrupa’da değildir, ama/aksine Asya’dadır."
+  },
+  {
+    "id": "lat2tr_17",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Germania non in Asia, sed in Europa est.",
+    "turkish": "Germania Asya’da değil, aksine Avrupa’dadır."
+  },
+  {
+    "id": "lat2tr_18",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Britannia quoque in Europa est.",
+    "turkish": "Britannia da Avrupa’dadır. (Britannia da Avrupa’da bulunur/yer alır.)"
+  },
+  {
+    "id": "lat2tr_19",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Hispania et Italia et Graecia in Europa sunt.",
+    "turkish": "İspanya, İtalya ve Yunanistan Avrupa’dadır."
+  },
+  {
+    "id": "lat2tr_20",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Bonas saepe laudant.",
+    "turkish": "İyileri (iyi kadınları) sürekli överler."
+  },
+  {
+    "id": "lat2tr_21",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Multi sunt stulti.",
+    "turkish": "Çoğu insan aptaldır. (Çoğu erkek aptaldır.)"
+  },
+  {
+    "id": "lat2tr_22",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Pueri mala non amant.",
+    "turkish": "Çocuklar kötü şeyleri sevmezler."
+  },
+  {
+    "id": "lat2tr_23",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Pauci de periculo cogitant.",
+    "turkish": "Çok az kişi (çok az insan) tehlike hakkında düşünüyor."
+  },
+  {
+    "id": "lat2tr_24",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Infinitus est numerus stultorum.",
+    "turkish": "Aptalların sayısı sınırsızdır."
+  },
+  {
+    "id": "lat2tr_25",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Remedium irae est mora.",
+    "turkish": "Öfkenin çaresi ertelemedir."
+  },
+  {
+    "id": "lat2tr_26",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Salve, O amice, vir bonus es.",
+    "turkish": "Selam ey dostum, sen iyi bir insansın."
+  },
+  {
+    "id": "lat2tr_27",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Bonus Daphnis, amicus meus, otium et vitam agricolae amat.",
+    "turkish": "İyi Daphnis, benim arkadaşım, bir çiftçinin yaşamını ve boş vaktini sever."
+  },
+  {
+    "id": "lat2tr_28",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Mone me, amabo te, si erro.",
+    "turkish": "amabo te, (deyim olarak) lütfen"
+  },
+  {
+    "id": "lat2tr_29",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Saepe peccamus.",
+    "turkish": "Sık sık hata yaparız (yapıyoruz)."
+  },
+  {
+    "id": "lat2tr_30",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Fortuna est caeca.",
+    "turkish": "Talih kördür."
+  },
+  {
+    "id": "lat2tr_31",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Otium est bonum, sed otium multorum est parvum.",
+    "turkish": "Boş vakit iyidir, ama çoğu insanın boş vakti kısadır / kısa sürelidir."
+  },
+  {
+    "id": "lat2tr_32",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Rumor volat.",
+    "turkish": "Dedikodu çabucak yayılır."
+  },
+  {
+    "id": "lat2tr_33",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Quid debemus cogitare?",
+    "turkish": "Ne düşünmeliyiz? (Ne düşünmemiz gerekir? Ne düşünmek zorundayız?)"
+  },
+  {
+    "id": "lat2tr_34",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Me non amat. Beni sevmez (sevmiyor).",
+    "turkish": "Rumor volat. Dedikodu çabucak yayılır."
+  },
+  {
+    "id": "lat2tr_35",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.1",
+    "examPeriod": "vize",
+    "latin": "Bis das, si cito das.",
+    "turkish": "Eğer çabuk verirsen, iki kere verirsin."
+  },
+  {
+    "id": "lat2tr_36",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Selam sana ey vatan!",
+    "turkish": "Şöhret ve söz çabuk yayılır."
+  },
+  {
+    "id": "lat2tr_37",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Salve, Ō patria! Fama et sententia volant.",
+    "turkish": "Selam sana ey vatan! Şöhret ve söz çabuk yayılır."
+  },
+  {
+    "id": "lat2tr_38",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Da veniam puellae, amabo te.",
+    "turkish": "Kız çocuğuna merhamet göster, lütfen."
+  },
+  {
+    "id": "lat2tr_39",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Clementia tua multas vitas servat. Multam pecuniam deportat.",
+    "turkish": "Senin hoşgörün pek çok yaşamı kurtarıyor. Bir sürü / bolca para taşıyor."
+  },
+  {
+    "id": "lat2tr_40",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Fortunam et vitam antiquae patriae saepe laudas, sed recusas.",
+    "turkish": "Eski vatanın talihini ve yaşantısını sıklıkla övüyorsun, ama (dönmeyi) reddediyorsun."
+  },
+  {
+    "id": "lat2tr_41",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Me vitare turbam iubes.",
+    "turkish": "Bana kalabalıktan kaçınmamı emrediyorsun."
+  },
+  {
+    "id": "lat2tr_42",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Me philosophiae do.",
+    "turkish": "Kendimi felsefeye adıyorum."
+  },
+  {
+    "id": "lat2tr_43",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Philosophia est ars vitae.",
+    "turkish": "Felsefe bir yaşam sanatıdır."
+  },
+  {
+    "id": "lat2tr_44",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Sanam formam vitae conservate.",
+    "turkish": "Sağlıklı yaşam biçimini koruyunuz."
+  },
+  {
+    "id": "lat2tr_45",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Immodica ira creat insaniam.",
+    "turkish": "Ölçüsüz öfke/hiddet deliliğe yol açar."
+  },
+  {
+    "id": "lat2tr_46",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Quid cogitas?",
+    "turkish": "Ne düşünüyorsun?"
+  },
+  {
+    "id": "lat2tr_47",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Nulla avaritia sine poena est.",
+    "turkish": "Hiçbir açgözlülük cezasız kalmaz."
+  },
+  {
+    "id": "lat2tr_48",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Me saevis catenis onerat.",
+    "turkish": "Beni sert / acı veren zincirlere vuruyor."
+  },
+  {
+    "id": "lat2tr_49",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Si ira valet, Ō mi filii, saepe erramus et poenas damus.",
+    "turkish": "poenas dare: cezasını çekmek, bedelini ödemek"
+  },
+  {
+    "id": "lat2tr_50",
+    "direction": "lat2tr",
+    "lesson": 5,
+    "sourceDeck": "5.2",
+    "examPeriod": "vize",
+    "latin": "Multi viri et feminae philosophiam antiquam conservant.",
+    "turkish": "Pek çok adam ve kadın eski/kadim felsefeyi sürdürüyor/muhafaza ediyor."
+  },
+  {
+    "id": "lat2tr_51",
+    "direction": "lat2tr",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Libellus meus et sententiae meae vitas virorum monent.",
+    "turkish": "de: (+ abl.) hakkında, konusunda"
+  },
+  {
+    "id": "lat2tr_55",
+    "direction": "lat2tr",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Nulla copia pecuniae avarum virum satiat.",
+    "turkish": "paucus, -a, -um, az, biraz, birkaç;"
+  },
+  {
+    "id": "tr2lat_62",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Quid videt.",
+    "turkish": "Ne görüyor?"
+  },
+  {
+    "id": "tr2lat_63",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Nihil dant.",
+    "turkish": "Hiçbir şey vermiyorlar."
+  },
+  {
+    "id": "tr2lat_64",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Non debes laudare me.",
+    "turkish": "Beni övmemelisin. / Beni övmen gerekmiyor. / Beni övmek zorunda değilsin."
+  },
+  {
+    "id": "tr2lat_65",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Si erro, me saepe monet.",
+    "turkish": "Eğer bir hata yaparsam, genellikle beni uyarır."
+  },
+  {
+    "id": "tr2lat_66",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Si me amas, serva me, amabo te.",
+    "turkish": "Eğer beni seviyorsan, beni kurtar lütfen!"
+  },
+  {
+    "id": "tr2lat_67",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Puellae pulchrae vitam poetae boni servant.",
+    "turkish": "Güzel kızlar iyi şairin hayatını kurtarıyorlar."
+  },
+  {
+    "id": "tr2lat_68",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Poenas irae saepe damus.",
+    "turkish": "Öfkenin cezasını genelde öderiz."
+  },
+  {
+    "id": "tr2lat_69",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Porta antiqua magna et longa est.",
+    "turkish": "Eski kapı büyük ve uzundur."
+  },
+  {
+    "id": "tr2lat_70",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Sine paucis amicis vita non valet.",
+    "turkish": "Birkaç arkadaş olmadan yaşam sağlıklı değildir (sağlıklı olmaz)."
+  },
+  {
+    "id": "tr2lat_71",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Hodie multam famam habes in patria tua.",
+    "turkish": "Ülkende bugün çok fazla üne sahipsin."
+  },
+  {
+    "id": "tr2lat_72",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "In vitis filiarum tuarum, O amice, magnam fortunam videmus.",
+    "turkish": "Ey dostum, senin kızlarının yaşamlarında büyük bir talih görüyoruz."
+  },
+  {
+    "id": "tr2lat_73",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.1",
+    "examPeriod": "vize",
+    "latin": "Filiis filiabusque meis rosas semper dant.",
+    "turkish": "Kızlarıma ve oğullarıma her zaman güller verirler."
+  },
+  {
+    "id": "tr2lat_74",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "In magno periculo es.",
+    "turkish": "Büyük bir tehlike içindesin."
+  },
+  {
+    "id": "tr2lat_75",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Sententiae filii mei saepe stultae sunt.",
+    "turkish": "Oğlumun düşünceleri genelde aptalcadır."
+  },
+  {
+    "id": "tr2lat_76",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Filii filiaeque virorum feminarumque magnorum non semper magni sunt.",
+    "turkish": "Büyük adamların ve kadınların oğulları ve kızları her zaman büyük olmaz."
+  },
+  {
+    "id": "tr2lat_77",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Sine philosophia saepe erramus et poenas damus.",
+    "turkish": "Felsefe olmadan çoğunlukla başıboş dolaşırız ve bedelini öderiz."
+  },
+  {
+    "id": "tr2lat_78",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Si patria tua valet, nihil nautas terret et magnam fortunam tuam laudare debes.",
+    "turkish": "Eğer vatanın güçlüyse, denzicileri hiçbir şey korkutmaz ve büyük talihini övmen gerekir!"
+  },
+  {
+    "id": "tr2lat_79",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Sine sapientia fortuna bona nautarum nihil est.",
+    "turkish": "Denizcilerin iyi talihi bilgelik olmadan bir hiçtir."
+  },
+  {
+    "id": "tr2lat_80",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Satiatne pecunia virum avarum?",
+    "turkish": "Para açgözlü adamı tatmin eder mi?"
+  },
+  {
+    "id": "tr2lat_81",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Manebuntne semper bellum et exitium in patria tua?",
+    "turkish": "Savaş ve yıkım yurdunda hep kalacak mı?"
+  },
+  {
+    "id": "tr2lat_82",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "In Graecia multae insulae sunt parvae et magnae.",
+    "turkish": "Yunanistan’da küçük ve büyük pek çok ada vardır (mevcuttur / bulunur)."
+  },
+  {
+    "id": "tr2lat_83",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Epicuri sententiae verae sunt.",
+    "turkish": "Epikuros’un düşünceleri doğrudur."
+  },
+  {
+    "id": "tr2lat_84",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Tulliam, Marci Tullii filiam, videmus.",
+    "turkish": "Tullia’yı, Marcus Tullius’un kızını görüyoruz."
+  },
+  {
+    "id": "tr2lat_85",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "In insula Creta habitabat.",
+    "turkish": "Girit adasında yaşıyordu."
+  },
+  {
+    "id": "tr2lat_86",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Fama est nihil sine fortuna.",
+    "turkish": "Talih olmadan şöhret bir hiçtir (hiçbir işe yaramaz)."
+  },
+  {
+    "id": "tr2lat_87",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Vitam meam pecunia tua conservas.",
+    "turkish": "Paranla benim yaşamımı kurtarıyorsun (ayakta tutuyorsun)."
+  },
+  {
+    "id": "tr2lat_88",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Vita paucis viris famam dat, O filii.",
+    "turkish": "Yaşam pek az kişiye şöhret verir, ey oğlum."
+  },
+  {
+    "id": "tr2lat_89",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Amicus meus de philosophia semper cogitat.",
+    "turkish": "Arkadaşım her zaman felsefe hakkında düşünür."
+  },
+  {
+    "id": "tr2lat_90",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Viri magni paucos amicos saepe habent.",
+    "turkish": "Büyük adamlar genelde pek az dosta sahiptir (büyük adamların dostu az olur)."
+  },
+  {
+    "id": "tr2lat_91",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Philosophiam, sapientiam magnorum virorum, semper laudare debetis.",
+    "turkish": "Felsefeyi, büyük insanların bilgeliğini, her zaman yüceltmeniz gerekir."
+  },
+  {
+    "id": "tr2lat_92",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Oculi puellae poetae sunt belli.",
+    "turkish": "Şairin kızlarının gözleri güzeldir."
+  },
+  {
+    "id": "tr2lat_93",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Porta antiqua non est magna, sed bella est.",
+    "turkish": "Eski kapı büyük değildir, ama güzeldir."
+  },
+  {
+    "id": "tr2lat_94",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Da parvum basium filiae bellae tuae, O amice!",
+    "turkish": "Güzel kızına küçük bir öpücük ver, ey dostum!"
+  },
+  {
+    "id": "tr2lat_95",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Vitae magnorum non sunt sine multis periculis.",
+    "turkish": "Büyüklerin (büyük adamların) yaşamları pek çok tehlike olmadan olmaz (tehlikeden yoksun değildir)."
+  },
+  {
+    "id": "tr2lat_96",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Si consilium bonum non habes, in magno periculo sumus.",
+    "turkish": "Eğer iyi bir kararın yoksa, büyük bir tehlike içindeyiz."
+  },
+  {
+    "id": "tr2lat_97",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Si oculi tui hodie sunt sani, bellos agros meos sine mora videre debes.",
+    "turkish": "Bugün gözlerin sağlıklıysa, benim güzel tarlalarımı gecikmeksizin görmek zorundasın."
+  },
+  {
+    "id": "tr2lat_98",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Multas culpas humanas habemus et semper habebimus.",
+    "turkish": "İnsana özgü pek çok kusura sahibiz ve her zaman sahip olacağız."
+  },
+  {
+    "id": "tr2lat_99",
+    "direction": "tr2lat",
+    "lesson": 6,
+    "sourceDeck": "6.2",
+    "examPeriod": "vize",
+    "latin": "Pella et puer cras errabunt.",
+    "turkish": "Oğlan ve kız yarın gezip dolaşacak."
+  },
+  {
+    "id": "lat2tr_100",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.1",
+    "examPeriod": "final",
+    "latin": "Bella sunt mala et multa pericula habent.",
+    "turkish": "Savaşlar kötüdür ve bir sürü tehlikeleri vardır (pek çok tehlike barındırır)."
+  },
+  {
+    "id": "lat2tr_101",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.1",
+    "examPeriod": "final",
+    "latin": "Officium nautam de otio hodie vocat.",
+    "turkish": "Görev / vazife bugün denizciyi inzivasından çağırıyor."
+  },
+  {
+    "id": "lat2tr_102",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.1",
+    "examPeriod": "final",
+    "latin": "Si multam pecuniam habetis, saepe non estis sine curis.",
+    "turkish": "Eğer çok paranız varsa, genelde başınız dertten kurtulmaz."
+  },
+  {
+    "id": "lat2tr_103",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.1",
+    "examPeriod": "final",
+    "latin": "Puellae magistram de consilio malo sine mora monent.",
+    "turkish": "Kızlar öğretmeni kötü karar hakkında hiç gecikmeden uyarıyorlar."
+  },
+  {
+    "id": "lat2tr_104",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.1",
+    "examPeriod": "final",
+    "latin": "O magne poeta, sumus veri amici; me iuva, amabo te.",
+    "turkish": "Ey büyük şair, bizler gerçek dostuz; bana yardım et lütfen!"
+  },
+  {
+    "id": "lat2tr_105",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.1",
+    "examPeriod": "final",
+    "latin": "Feminae portam agricolae vident.",
+    "turkish": "Kadınlar çiftçinin kapısını görüyorlar."
+  },
+  {
+    "id": "lat2tr_106",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.1",
+    "examPeriod": "final",
+    "latin": "In magno periculo estis.",
+    "turkish": "Büyük bir tehlike içindesiniz."
+  },
+  {
+    "id": "lat2tr_107",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.1",
+    "examPeriod": "final",
+    "latin": "Si pericula sunt vera, infortunatus es.",
+    "turkish": "Eğer tehlikeler gerçekse, talihsizsindir!"
+  },
+  {
+    "id": "lat2tr_108",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Nihil est omnino beatum.",
+    "turkish": "omnino, adv. bütünüyle, tamamen"
+  },
+  {
+    "id": "lat2tr_109",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Non bella est fama filii tui.",
+    "turkish": "Oğlunun şöhreti iyi değildir (Oğlunun iyi bir şöhreti yoktur)."
+  },
+  {
+    "id": "lat2tr_110",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Errare est humanum.",
+    "turkish": "Hata yapmak insani bir şeydir (insana özgüdür)."
+  },
+  {
+    "id": "lat2tr_111",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Magistri parvis pueris crustula et dona saepe dant.",
+    "turkish": "Öğretmenler küçük çocuklara sık sık kurabiyeler ve hediyeler verirler."
+  },
+  {
+    "id": "lat2tr_112",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Amicam meam magis quam oculos meos amo.",
+    "turkish": "Kız arkadaşımı gözlerimden daha çok seviyorum."
+  },
+  {
+    "id": "lat2tr_113",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Catullus Marco Tullio Ciceroni magnas gratias agit.",
+    "turkish": "Catullus, Marcus Tullius Cicero’ya çok teşekkür eder."
+  },
+  {
+    "id": "lat2tr_114",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Ratio me ducet, non fortuna.",
+    "turkish": "Akıl bana kılavuzluk edecek, talih değil."
+  },
+  {
+    "id": "lat2tr_115",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Magister pueros malos sine mora vocabit.",
+    "turkish": "Öğretmen kötü öğrencileri vakit kaybetmeden çağıracak."
+  },
+  {
+    "id": "lat2tr_116",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Nautam monebam. Nautam saepe monebatis.",
+    "turkish": "Denziciyi uyarıyordum. Denizciyi sık sık uyarırdınız."
+  },
+  {
+    "id": "lat2tr_117",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Poetae vitam agricolae laudabant.",
+    "turkish": "Şairler çiftçinin yaşamını övüyorlardı."
+  },
+  {
+    "id": "lat2tr_118",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Magister pueros vocabat.",
+    "turkish": "Öğretmen öğrencileri çağırıyordu."
+  },
+  {
+    "id": "lat2tr_119",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Officium liberos viros semper vocabat.",
+    "turkish": "Görev her zaman özgür adamları çağırırdı."
+  },
+  {
+    "id": "lat2tr_120",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Habebimusne multos viros et feminas magnorum animorum?",
+    "turkish": "Çok cesur (büyük cesaret sahibi) pek çok erkek ve kadına sahip olacak mıyız?"
+  },
+  {
+    "id": "lat2tr_121",
+    "direction": "lat2tr",
+    "lesson": 9,
+    "sourceDeck": "9.2",
+    "examPeriod": "final",
+    "latin": "Pericula belli non sunt parva, sed patria tua te vocabit et agricolae adiuvabunt.",
+    "turkish": "Savaşın tehlikeleri az değildir, ama senin vatanın seni çağıracak ve çiftçiler yardım edecek."
+  },
+  {
+    "id": "lat2tr_122",
+    "direction": "lat2tr",
+    "lesson": 10,
+    "sourceDeck": "10.1",
+    "examPeriod": "final",
+    "latin": "Mali sunt in nostro numero et de exitio bonorum virorum cogitant. Bonos adiuvate, conservate populum Romanum.",
+    "turkish": "Aramızda kötüler var ve iyi insanların yıkımını tasarlıyorlar. İyi insanlara /iyilere yardım ediniz; Roma halkını koruyunuz."
+  },
+  {
+    "id": "lat2tr_123",
+    "direction": "lat2tr",
+    "lesson": 10,
+    "sourceDeck": "10.1",
+    "examPeriod": "final",
+    "latin": "Propter culpas malorum patria nostra non valebit.",
+    "turkish": "Kötülerin / kötü insanların suçları nedeniyle vatanımız güçlü olmayacak."
+  },
+  {
+    "id": "lat2tr_124",
+    "direction": "lat2tr",
+    "lesson": 10,
+    "sourceDeck": "10.1",
+    "examPeriod": "final",
+    "latin": "Mora animos nostros superabat et remedium non habebamus.",
+    "turkish": "Gecikme cesaretimizi alt ediyordu / kırıyordu ve çaremiz yoktu?"
+  },
+  {
+    "id": "lat2tr_125",
+    "direction": "lat2tr",
+    "lesson": 10,
+    "sourceDeck": "10.1",
+    "examPeriod": "final",
+    "latin": "Multi in agris heri manebant et Romanos iuvabant.",
+    "turkish": "Pek çok kişi dün tarlalarda kalıyordu ve Romalılara yardım ediyordu."
+  },
+  {
+    "id": "lat2tr_126",
+    "direction": "lat2tr",
+    "lesson": 11,
+    "sourceDeck": "11.1",
+    "examPeriod": "final",
+    "latin": "Pauci viri de cura animi cogitabant.",
+    "turkish": "Pek az kişi ruha duyulan özen hakkında düşünüyordu."
+  },
+  {
+    "id": "lat2tr_127",
+    "direction": "lat2tr",
+    "lesson": 11,
+    "sourceDeck": "11.1",
+    "examPeriod": "final",
+    "latin": "Propter iram in culpa estis et cras poenas dabitis.",
+    "turkish": "Öfkeniz yüzünden suçlusunuz ve yarın bedelini ödeyeceksiniz."
+  },
+  {
+    "id": "lat2tr_128",
+    "direction": "lat2tr",
+    "lesson": 11,
+    "sourceDeck": "11.1",
+    "examPeriod": "final",
+    "latin": "Verum otium non habes, vir stulte.",
+    "turkish": "Gerçek huzura sahip değilsin, ey budala adam!"
+  },
+  {
+    "id": "lat2tr_129",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Oculi nostri non valebant, quare agros bellos videre non poteramus.",
+    "turkish": "quare, adv., bundan dolayı, dolayısıyla"
+  },
+  {
+    "id": "lat2tr_130",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Multi libri antiqui propter sapientiam consiliumque erant magni.",
+    "turkish": "quando, adv., ne zaman"
+  },
+  {
+    "id": "lat2tr_131",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Filiae vestrae de libris magni poetae saepe cogitabant.",
+    "turkish": "Kızlarınız büyük şairin kitapları hakkında sık sık düşünüyorlardı."
+  },
+  {
+    "id": "lat2tr_132",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Quando satis sapientiae habebimus?",
+    "turkish": "Ne zaman yeterince bilgeliğe sahip olacağız?"
+  },
+  {
+    "id": "lat2tr_133",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Possuntne pecunia otiumque curas vitae humanae superare?",
+    "turkish": "Para ve huzur insan yaşamının kaygılarını alt edebilir mi?"
+  },
+  {
+    "id": "lat2tr_134",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Gloria bonorum librorum semper manebit.",
+    "turkish": "İyi kitapların şanı her zaman varlığını sürdürecektir."
+  },
+  {
+    "id": "lat2tr_135",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Vitia vera, igitur, tyranni semper non videre possumus.",
+    "turkish": "Bu nedenle bir tiranın gerçek kusurlarını her zaman göremeyiz."
+  },
+  {
+    "id": "lat2tr_136",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Dionysius tum erat tyrannus Syracusanorum.",
+    "turkish": "Dionysius o zamanlar Syracusaelıların tiranı idi."
+  },
+  {
+    "id": "lat2tr_137",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Optasne meam vitam fortunamque gustare?",
+    "turkish": "Benim yaşamımı ve talihimi tatmak ister misin?"
+  },
+  {
+    "id": "lat2tr_138",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Poteruntne Romani, Ō di, in malis insidiis et magno exitio esse salvi?",
+    "turkish": "possum, posse, potui, -ebilmek, gücü olmak, muktedir olmak"
+  },
+  {
+    "id": "lat2tr_139",
+    "direction": "lat2tr",
+    "lesson": 13,
+    "sourceDeck": "13.2",
+    "examPeriod": "final",
+    "latin": "Propter curam meam in perpetuo periculo non eritis.",
+    "turkish": "Benim gayretim sayesinde devamlı tehlike içinde olmayacaksınız."
+  },
+  {
+    "id": "lat2tr_140",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Propter vitia tua multi te culpant et nihil te in patria tua delectare nunc potest.",
+    "turkish": "Senin kusurlarından ötürü pek çok kişi seni suçluyor ve artık vatanındaki hiçbir şey seni memnun edemez."
+  },
+  {
+    "id": "lat2tr_141",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Fortuna Punici belli secundi varia erat.",
+    "turkish": "İkinci Kartaca Savaşının gidişatı değişkendi."
+  },
+  {
+    "id": "lat2tr_142",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Patria Romanorum erat plena Graecorum librorum statuarumque pulchrarum.",
+    "turkish": "Romalıların vatanı Yunanlıların kitapları ve güzel heykelleriyle doluydu."
+  },
+  {
+    "id": "lat2tr_143",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Sine dis et deabus in caelo animus non potest sanus esse.",
+    "turkish": "Gökteki tanrılar ve tanrıçalar olmadan ruh sağlıklı olamaz."
+  },
+  {
+    "id": "lat2tr_144",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Ubi leges valent, ibi populus liber potest valere.",
+    "turkish": "Nerede yasalar güçlüyse, orada özgür halk güçlü olabilir."
+  },
+  {
+    "id": "lat2tr_145",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Hoc tantum possum dicere: non amo te.",
+    "turkish": "Sabidius, sevmiyorum seni, ama neden ötürü sevmediğimi söyleyemem."
+  },
+  {
+    "id": "lat2tr_146",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Secundas litteras discipulae heri videbas et de verbis tum cogitabas.",
+    "turkish": "secundus, -a, -um, ikinci; uygun, elverişli"
+  },
+  {
+    "id": "lat2tr_147",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Feminae sine mora civitatem de insidiis et exitio malo monebunt.",
+    "turkish": "Kadınlar, tuzaklar ve makus felaket konusunda devleti gecikmeksizin uyaracaklar."
+  },
+  {
+    "id": "lat2tr_148",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Rex et regina igitur cras non audebunt ibi remanere.",
+    "turkish": "Kral ve kraliçe bu nedenle yarın burada kalmaya cesaret etmeyecek."
+  },
+  {
+    "id": "lat2tr_149",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Mores Graecorum non erant sine culpis vitiisque.",
+    "turkish": "Yunanlıların âdetleri kabahatlerden ve kusurlardan azade değildi."
+  },
+  {
+    "id": "lat2tr_150",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Quando homines satis virtutis habebunt?",
+    "turkish": "quando, adv., ne zaman?"
+  },
+  {
+    "id": "lat2tr_151",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Corpora vestra sunt sana et animi sunt pleni sapientiae.",
+    "turkish": "Bedenleriniz sağlıklıdır ve ruhlarınız bilgelikle doludur."
+  },
+  {
+    "id": "lat2tr_152",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Propter mores humanos pacem veram non habebimus.",
+    "turkish": "İnsani alışanlıklar (insanların alışkanlıkları) yüzünden gerçek barışa sahip olmayacağız."
+  },
+  {
+    "id": "lat2tr_153",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.1",
+    "examPeriod": "final",
+    "latin": "Poteritne civitas pericula temporum nostrorum superare?",
+    "turkish": "Devlet bizim zamanımızın tehlikelerini alt edebilecek mi?"
+  },
+  {
+    "id": "lat2tr_154",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.2",
+    "examPeriod": "final",
+    "latin": "Officia sapientiamque oculis animi possumus videre.",
+    "turkish": "İşleri ve bilgeliği ruhun gözleriyle görebiliriz."
+  },
+  {
+    "id": "lat2tr_155",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.2",
+    "examPeriod": "final",
+    "latin": "Romani erant viri liberi.",
+    "turkish": "Onurlu bir adam olan Marcus Tullius İtalya’da yaşıyordu."
+  },
+  {
+    "id": "lat2tr_156",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.2",
+    "examPeriod": "final",
+    "latin": "Fidi sunt amici vestri.",
+    "turkish": "Sizin arkadaşlarınız sadakatlidir."
+  },
+  {
+    "id": "lat2tr_157",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.2",
+    "examPeriod": "final",
+    "latin": "Liberi mei in schola manent.",
+    "turkish": "Pek çok güzel kadın bizim kasabamızda yaşıyor."
+  },
+  {
+    "id": "lat2tr_158",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.2",
+    "examPeriod": "final",
+    "latin": "Multae et pulchrae feminae in oppido nostro habitant.",
+    "turkish": "Pek çok sadık müttefike sahipsiniz."
+  },
+  {
+    "id": "lat2tr_159",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.2",
+    "examPeriod": "final",
+    "latin": "Multas feminas pulchras in oppido vestro videbitis.",
+    "turkish": "İyi insanları ve onurlu kadınları her zaman öveceğiz."
+  },
+  {
+    "id": "lat2tr_160",
+    "direction": "lat2tr",
+    "lesson": 14,
+    "sourceDeck": "14.2",
+    "examPeriod": "final",
+    "latin": "Spectantne nautae saepe lunam et stellas?",
+    "turkish": "Çiftçinin güzel hediyeleri neredeydi?"
+  }
+]

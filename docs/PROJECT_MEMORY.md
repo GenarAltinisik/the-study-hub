@@ -7,8 +7,9 @@
 ## 1. Kimlik & Konsept
 - **Proje Adı:** **TheStudyHub**
 - **Eski Yunanca Asistanı:** **Athena** (`Athena · Eski Yunanca`)
-- **Yakında Eklenecek 2. Dil:** **Latince** (bkz. `docs/LATIN_ROADMAP.md`)
+- **Latince Asistanı:** **Minerva** (`Minerva · Latince`)
 - **Müfredat (Eski Yunanca):** İstanbul Üniversitesi Klasik Filoloji — *Athenaze Book I* (Ders 1–5), sınıf PDF'leri ve sözlük listeleri.
+- **Müfredat (Latince 1. Dönem):** *LINGUA LATINA* 26 sunum (560 slayt, 133 tablo) — **Vize (Ders 1–6)** ve **Final (Ders 9–14)** ayrımıyla (Hafta 7–8 = vize haftası).
 - **Canlı Adresler:**
   - Repo: `https://github.com/GenarAltinisik/the-study-hub` (`main` + `gh-pages`)
   - Canlı Site (PWA): `https://genaraltinisik.github.io/the-study-hub/`
@@ -37,10 +38,9 @@
 ---
 
 ## 3. Pedagojik & Sınav Kuralları
-- **Sözlük Renk Ayrımı (Eski Yunanca):**
-  - PDF'lerde **turuncu** yazılan kelimeler sınavda çıkmıyor (`inFinalExam: false`, `pdfColor: 'orange'`).
-  - Turuncu kelimeler **ASLA** `★ Final` kategorisine, Final Flashcard'larına veya Final Pratik quiz havuzuna girmez.
-  - Siyah olup içinde turuncu ek not barındıran karma maddeler (`pdfColor: 'mixed'`, ör. `μετά`) siyah sınav anlamını ana alanda, turuncu notu ayrı kutuda (`orangeNoteTr`) gösterir.
+- **Sözlük Renk / Dönem Ayrımı:**
+  - **Eski Yunanca:** PDF'lerde **turuncu** yazılan kelimeler sınavda çıkmıyor (`inFinalExam: false`, `pdfColor: 'orange'`); asla `★ Final` havuzlarına girmez. Karma maddelerde (`mixed`) siyah sınav anlamı + ayrı turuncu not gösterilir.
+  - **Latince 1. Dönem:** Slaytlarda sınav dışı renk ayrımı yok; bunun yerine **★ Vize (Ders 1–6: 271 kelime, 3 metin)** ve **◆ Final Yeni (Ders 9–14: 226 kelime, 7 metin)** dönem filtresi tüm sözlük, flashcard, metin, çekim/vurgu, çeviri ve pratik modüllerinde aktif.
 - **Basit ve Derinleştirilebilir Anlatım:**
   - Ders anlatımları karmaşıklaştırmadan sade verilir; teknik terimlerin üzerine gelince **Athena** pop-up'ı (`HoverPopup`) açılıp detaylı açıklama + örnek gösterir.
 - **Çözümleme Odaklı Okuma:**

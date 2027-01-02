@@ -1,8 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { AmbientCanvas } from './visual/AmbientCanvas';
 import { EXAM_WORDS } from './data/dictionary';
+import { LATIN_DICTIONARY } from './data/latin/dictionary';
 import type { ThemePalette } from './data/types';
 import { useStudyProgress } from './hooks/useStudyProgress';
+import { useLatinProgress } from './hooks/useLatinProgress';
 import { usePwaInstall } from './hooks/usePwaInstall';
 import { ReadingModule } from './modules/ReadingModule';
 import { DictionaryModule } from './modules/DictionaryModule';
@@ -10,6 +12,12 @@ import { GrammarModule } from './modules/GrammarModule';
 import { TransliterationModule } from './modules/TransliterationModule';
 import { QuizModule } from './modules/QuizModule';
 import { ProsodyModule } from './modules/ProsodyModule';
+import { LatinReadingModule } from './modules/latin/LatinReadingModule';
+import { LatinDictionaryModule } from './modules/latin/LatinDictionaryModule';
+import { LatinGrammarModule } from './modules/latin/LatinGrammarModule';
+import { LatinProsodyModule } from './modules/latin/LatinProsodyModule';
+import { LatinTranslationModule } from './modules/latin/LatinTranslationModule';
+import { LatinQuizModule } from './modules/latin/LatinQuizModule';
 import {
   IconBook,
   IconDownload,
@@ -21,9 +29,10 @@ import {
   IconXRay,
 } from './components/Icons';
 
+type CourseLang = 'greek' | 'latin';
 type TabId = 'reading' | 'dict' | 'grammar' | 'prosody' | 'translit' | 'quiz';
 
-const TABS: { id: TabId; Icon: React.FC<{ size?: number }>; label: string }[] = [
+const GREEK_TABS: { id: TabId; Icon: React.FC<{ size?: number }>; label: string }[] = [
   { id: 'reading', Icon: IconXRay, label: 'Metinler' },
   { id: 'dict', Icon: IconBook, label: 'Sözlük' },
   { id: 'grammar', Icon: IconLayers, label: 'Dersler' },
@@ -32,11 +41,22 @@ const TABS: { id: TabId; Icon: React.FC<{ size?: number }>; label: string }[] = 
   { id: 'quiz', Icon: IconTrophy, label: 'Pratik' },
 ];
 
+const LATIN_TABS: { id: TabId; Icon: React.FC<{ size?: number }>; label: string }[] = [
+  { id: 'reading', Icon: IconXRay, label: 'Metinler' },
+  { id: 'dict', Icon: IconBook, label: 'Sözlük' },
+  { id: 'grammar', Icon: IconLayers, label: 'Dersler' },
+  { id: 'prosody', Icon: IconWave, label: 'Çekim & Vurgu' },
+  { id: 'translit', Icon: IconPen, label: 'Çeviri' },
+  { id: 'quiz', Icon: IconTrophy, label: 'Pratik' },
+];
+
 const PALETTES: { id: ThemePalette; label: string; dot: string }[] = [
   { id: 'obsidian', label: 'Obsidyen', dot: '#c084fc' },
   { id: 'emerald', label: 'Zümrüt', dot: '#34d399' },
   { id: 'crimson', label: 'Bordo', dot: '#f472b6' },
 ];
+
+const LANG_KEY = 'thestudyhub_lang_v1';
 
 export const App: React.FC = () => {
   const {
@@ -48,6 +68,17 @@ export const App: React.FC = () => {
     updateVisual,
   } = useStudyProgress();
 
+  const latin = useLatinProgress();
+
+  const [lang, setLang] = useState<CourseLang>(() => {
+    try {
+      const saved = localStorage.getItem(LANG_KEY);
+      return saved === 'latin' ? 'latin' : 'greek';
+    } catch {
+      return 'greek';
+    }
+  });
+
   const [tab, setTab] = useState<TabId>('reading');
   const [celebrateSignal, setCelebrateSignal] = useState(0);
   const [glitchSignal, setGlitchSignal] = useState(0);
@@ -56,6 +87,19 @@ export const App: React.FC = () => {
   const { canNativeInstall, canShowIosGuide, promptInstall } = usePwaInstall();
 
   const { visual } = progress;
+  const activeTabs = lang === 'latin' ? LATIN_TABS : GREEK_TABS;
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(LANG_KEY, lang);
+    } catch {
+      // ignore
+    }
+    document.title =
+      lang === 'latin'
+        ? 'TheStudyHub · Minerva — İnteraktif Latince'
+        : 'TheStudyHub · Athena — İnteraktif Eski Yunanca';
+  }, [lang]);
 
   useEffect(() => {
     document.body.classList.remove('theme-emerald', 'theme-crimson');
@@ -82,19 +126,22 @@ export const App: React.FC = () => {
         return;
       }
       if (e.key >= '1' && e.key <= '6' && !e.ctrlKey && !e.altKey && !e.metaKey) {
-        const t = TABS[Number(e.key) - 1];
+        const t = activeTabs[Number(e.key) - 1];
         if (t) setTab(t.id);
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, []);
+  }, [activeTabs]);
 
   const celebrate = () => setCelebrateSignal((n) => n + 1);
   const glitch = () => setGlitchSignal((n) => n + 1);
 
   const finalMastered = progress.masteredIds.filter((id) =>
     EXAM_WORDS.some((w) => w.id === id)
+  ).length;
+  const latinMastered = latin.progress.masteredIds.filter((id) =>
+    LATIN_DICTIONARY.some((w) => w.id === id)
   ).length;
 
   const cyclePalette = () => {
@@ -115,18 +162,39 @@ export const App: React.FC = () => {
 
       <div className="hub-shell">
         <header className="hub-header">
-          <div className="hub-brand">
-            <div className="brand-orb" aria-hidden="true">
-              <IconSpark size={18} />
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexShrink: 0 }}>
+            <div className="hub-brand">
+              <div className="brand-orb" aria-hidden="true">
+                <IconSpark size={18} />
+              </div>
+              <div>
+                <div className="brand-title">TheStudyHub</div>
+                <div className="brand-sub">
+                  {lang === 'latin' ? 'Minerva · Latince' : 'Athena · Eski Yunanca'}
+                </div>
+              </div>
             </div>
-            <div>
-              <div className="brand-title">TheStudyHub</div>
-              <div className="brand-sub">Athena · Eski Yunanca</div>
+
+            <div className="lang-switch" role="group" aria-label="Ders Dili">
+              <button
+                type="button"
+                className={`lang-btn ${lang === 'greek' ? 'active-greek' : ''}`}
+                onClick={() => setLang('greek')}
+              >
+                Yunanca
+              </button>
+              <button
+                type="button"
+                className={`lang-btn ${lang === 'latin' ? 'active-latin' : ''}`}
+                onClick={() => setLang('latin')}
+              >
+                Latince
+              </button>
             </div>
           </div>
 
           <nav className="hub-nav" aria-label="Ana Bölümler">
-            {TABS.map((t) => {
+            {activeTabs.map((t) => {
               const Icon = t.Icon;
               return (
                 <button
@@ -166,13 +234,15 @@ export const App: React.FC = () => {
               onClick={() =>
                 updateVisual({ greekStyle: visual.greekStyle === 'serif' ? 'sans' : 'serif' })
               }
-              title={`Yunanca yazı tipi: ${visual.greekStyle === 'serif' ? 'Alegreya (Klasik)' : 'Noto Sans (Modern)'} — değiştirmek için tıkla`}
+              title={`Yazı tipi: ${visual.greekStyle === 'serif' ? 'Alegreya (Klasik)' : 'Noto Sans (Modern)'} — değiştirmek için tıkla`}
             >
-              <span className="greek" style={{ fontSize: 13.5 }}>Αα</span>
+              <span className="greek" style={{ fontSize: 13.5 }}>
+                {lang === 'latin' ? 'Aa' : 'Αα'}
+              </span>
             </button>
 
             <span className="pill-tag pill-exam" style={{ fontSize: 11, padding: '3px 7px' }}>
-              ★ {finalMastered}/{EXAM_WORDS.length}
+              ★ {lang === 'latin' ? `${latinMastered}/${LATIN_DICTIONARY.length}` : `${finalMastered}/${EXAM_WORDS.length}`}
             </span>
 
             {(canNativeInstall || canShowIosGuide) && (
@@ -215,47 +285,96 @@ export const App: React.FC = () => {
         )}
 
         <main className="hub-main">
-          {tab === 'reading' && (
-            <ReadingModule
-              completedSentences={progress.completedSentences}
-              struggledIds={progress.struggledIds}
-              onToggleSentenceDone={toggleSentenceDone}
-              onToggleStruggled={toggleStruggled}
-              onCelebrate={celebrate}
-              onGlitch={glitch}
-            />
-          )}
+          {lang === 'greek' ? (
+            <>
+              {tab === 'reading' && (
+                <ReadingModule
+                  completedSentences={progress.completedSentences}
+                  struggledIds={progress.struggledIds}
+                  onToggleSentenceDone={toggleSentenceDone}
+                  onToggleStruggled={toggleStruggled}
+                  onCelebrate={celebrate}
+                  onGlitch={glitch}
+                />
+              )}
 
-          {tab === 'dict' && (
-            <DictionaryModule
-              masteredIds={progress.masteredIds}
-              struggledIds={progress.struggledIds}
-              onToggleMastered={toggleMastered}
-              onToggleStruggled={toggleStruggled}
-              onCelebrate={celebrate}
-            />
-          )}
+              {tab === 'dict' && (
+                <DictionaryModule
+                  masteredIds={progress.masteredIds}
+                  struggledIds={progress.struggledIds}
+                  onToggleMastered={toggleMastered}
+                  onToggleStruggled={toggleStruggled}
+                  onCelebrate={celebrate}
+                />
+              )}
 
-          {tab === 'grammar' && <GrammarModule />}
+              {tab === 'grammar' && <GrammarModule />}
 
-          {tab === 'prosody' && (
-            <ProsodyModule onCelebrate={celebrate} onGlitch={glitch} />
-          )}
+              {tab === 'prosody' && (
+                <ProsodyModule onCelebrate={celebrate} onGlitch={glitch} />
+              )}
 
-          {tab === 'translit' && (
-            <TransliterationModule onCelebrate={celebrate} onGlitch={glitch} />
-          )}
+              {tab === 'translit' && (
+                <TransliterationModule onCelebrate={celebrate} onGlitch={glitch} />
+              )}
 
-          {tab === 'quiz' && (
-            <QuizModule
-              struggledIds={progress.struggledIds}
-              quizHistory={progress.quizHistory}
-              streak={progress.streak}
-              onRecordQuiz={recordQuiz}
-              onToggleStruggled={toggleStruggled}
-              onCelebrate={celebrate}
-              onGlitch={glitch}
-            />
+              {tab === 'quiz' && (
+                <QuizModule
+                  struggledIds={progress.struggledIds}
+                  quizHistory={progress.quizHistory}
+                  streak={progress.streak}
+                  onRecordQuiz={recordQuiz}
+                  onToggleStruggled={toggleStruggled}
+                  onCelebrate={celebrate}
+                  onGlitch={glitch}
+                />
+              )}
+            </>
+          ) : (
+            <>
+              {tab === 'reading' && (
+                <LatinReadingModule
+                  completedSentences={latin.progress.completedSentences}
+                  struggledIds={latin.progress.struggledIds}
+                  onToggleSentenceDone={latin.toggleSentenceDone}
+                  onToggleStruggled={latin.toggleStruggled}
+                  onCelebrate={celebrate}
+                  onGlitch={glitch}
+                />
+              )}
+
+              {tab === 'dict' && (
+                <LatinDictionaryModule
+                  masteredIds={latin.progress.masteredIds}
+                  struggledIds={latin.progress.struggledIds}
+                  onToggleMastered={latin.toggleMastered}
+                  onToggleStruggled={latin.toggleStruggled}
+                  onCelebrate={celebrate}
+                />
+              )}
+
+              {tab === 'grammar' && <LatinGrammarModule />}
+
+              {tab === 'prosody' && (
+                <LatinProsodyModule onCelebrate={celebrate} onGlitch={glitch} />
+              )}
+
+              {tab === 'translit' && (
+                <LatinTranslationModule onCelebrate={celebrate} onGlitch={glitch} />
+              )}
+
+              {tab === 'quiz' && (
+                <LatinQuizModule
+                  struggledIds={latin.progress.struggledIds}
+                  quizHistory={latin.progress.quizHistory}
+                  streak={latin.progress.streak}
+                  onRecordQuiz={latin.recordQuiz}
+                  onToggleStruggled={latin.toggleStruggled}
+                  onCelebrate={celebrate}
+                  onGlitch={glitch}
+                />
+              )}
+            </>
           )}
         </main>
       </div>

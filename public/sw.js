@@ -1,5 +1,5 @@
-/* TheStudyHub · Athena — Progressive Web App Service Worker (GitHub Pages subpath-safe) */
-const CACHE_NAME = 'thestudyhub-athena-v1';
+/* TheStudyHub · Athena & Minerva — Progressive Web App Service Worker (GitHub Pages subpath-safe) */
+const CACHE_NAME = 'thestudyhub-athena-v2';
 
 const PRECACHE_REL = [
   './',

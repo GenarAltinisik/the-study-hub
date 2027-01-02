@@ -1,4 +1,5 @@
 import { DICTIONARY } from './dictionary';
+import { LATIN_DICT_BY_ID } from './latin/dictionary';
 import type { SyntaxToken } from './types';
 
 export type DecodeVerdict = 'correct' | 'close' | 'wrong' | 'empty';
@@ -238,8 +239,8 @@ const DICT_MAP = new Map(DICTIONARY.map((d) => [d.id, d]));
  * öğrenciyi 6 kez "o" yazmaya zorlamadan gerçek anlamlı kelimelere odaklanır.
  */
 export function isCoreDecodeTarget(tok: SyntaxToken): boolean {
-  if (tok.role === 'artikel') return false;
-  if (tok.lemma === 'ὦ') return false;
+  if (tok.role === 'artikel' && tok.roleLabel === 'ARTİKEL') return false;
+  if (tok.lemma === 'ὦ' || tok.lemma === 'O') return false;
   return true;
 }
 
@@ -248,6 +249,8 @@ function extractAcceptedPhrases(tok: SyntaxToken): string[] {
   if (tok.dictId) {
     const dict = DICT_MAP.get(tok.dictId);
     if (dict) rawList.push(dict.meaningTr);
+    const latDict = LATIN_DICT_BY_ID[tok.dictId];
+    if (latDict) rawList.push(latDict.meaningTr);
   }
   const extra = EXTRA_SYNONYMS[tok.lemma];
   if (extra) rawList.push(...extra);
